@@ -18,9 +18,11 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / 'site'
 FPS = 30
-SCENES = [('title', 150), ('map', 240), ('senses', 240), ('wayout', 270), ('damage', 660), ('body', 780),
-          ('sugar', 300), ('control', 210), ('outro', 390)]          # must match make_mnd_film.py
-HERO = (260, 70, 1400, 760)
+sys.path.insert(0, str(ROOT / 'src'))
+from narration_script import schedule  # noqa: E402
+
+SCENES, _ = schedule()                 # the same scene lengths as the film
+HERO = (260, 30, 1400, 790)            # the brain without the words under it
 PAIR_R = (980, 190, 900, 500)
 
 
@@ -101,11 +103,12 @@ def media():
     h264 = lambda crf: ['-c:v', 'libx264', '-preset', 'slow', '-crf', str(crf), '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-an']
     t = lambda scene, f=0: f'{(start(scene) + f) / FPS:.3f}'
 
-    # opening loop: the healthy brain with its senses on
-    run('-ss', t('senses', 100), '-t', '4.4', '-i', film, '-vf', crop(HERO) + ',scale=1280:-2', *h264(25), M / 'hero.mp4')
-    run('-ss', t('senses', 200), '-i', film, '-frames:v', '1', '-vf', crop(HERO) + ',scale=1280:-2', '-q:v', '3', M / 'hero.jpg')
-    for name, scene, f in (('map', 'map', 200), ('wayout', 'wayout', 215), ('control', 'control', 160)):
-        run('-ss', t(scene, f), '-i', film, '-frames:v', '1', '-vf', crop(HERO) + ',scale=1400:-2', '-q:v', '3', M / f'{name}.jpg')
+    # stills: the whole brain face on, and the close view of the output neurons
+    run('-ss', t('map', 30), '-i', film, '-frames:v', '1', '-vf', crop(HERO) + ',scale=1400:-2', '-q:v', '3', M / 'map.jpg')
+    n_way = dict(SCENES)['wayout']
+    run('-ss', t('wayout', n_way - 45), '-i', film, '-frames:v', '1', '-vf', 'crop=1920:850:0:0,scale=1400:-2', '-q:v', '3', M / 'wayout.jpg')
+    for old in ('hero.mp4', 'hero.jpg', 'control.jpg'):              # from the first version of the page
+        (M / old).unlink(missing_ok=True)
     # the damaged brain at every level (2 s each)
     for li in range(11):
         run('-ss', t('damage', li * 60 + 6), '-t', '1.8', '-i', film, '-vf', crop(PAIR_R) + ',scale=720:400', *h264(27), M / f'damage_{li * 10:03d}.mp4')
@@ -117,13 +120,18 @@ def media():
     for name in ('sugar_healthy', 'sugar_40', 'sugar_80'):
         run('-i', B / f'{name}.mp4', '-vf', 'scale=640:360', *h264(25), M / f'{name}.mp4')
         run('-ss', '3.8', '-i', B / f'{name}.mp4', '-frames:v', '1', '-vf', 'scale=640:360', '-q:v', '4', M / f'{name}.jpg')
-    # the whole film, web size, with its sound
+    # the whole film, web size, with its sound, and its cover
     full = V / 'mnd_film_16x9.mp4'
     if full.exists():
         run('-i', full, '-vf', 'scale=1280:720', '-c:v', 'libx264', '-preset', 'slow', '-crf', '23', '-pix_fmt', 'yuv420p',
             '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', M / 'film.mp4')
-        run('-ss', t('body', 430), '-i', full, '-frames:v', '1', '-vf', 'scale=1280:720', '-q:v', '3', M / 'film.jpg')
-        run('-ss', t('body', 430), '-i', full, '-frames:v', '1', '-vf', 'scale=1200:-2', '-q:v', '3', SITE / 'og.jpg')
+    thumb = V / 'mnd_thumbnail_16x9.png'
+    if thumb.exists():
+        run('-i', thumb, '-vf', 'scale=1280:720', '-q:v', '3', M / 'film.jpg')
+        run('-i', thumb, '-vf', 'scale=1200:-2', '-q:v', '3', SITE / 'og.jpg')
+    shot = ROOT / 'work' / 'github' / 'repo.png'
+    if shot.exists():
+        run('-i', shot, '-vf', 'scale=1400:-2', '-q:v', '3', M / 'github.jpg')
     tot = sum(f.stat().st_size for f in M.iterdir())
     print('wrote site/media:', len(list(M.iterdir())), 'files,', round(tot / 1e6, 1), 'MB')
 

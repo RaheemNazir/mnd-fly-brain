@@ -726,7 +726,7 @@ class Film:
         a = window(f, 0, n, 25)
         self.set_cam(F, yaw=0.5 - 1.0 * f / n, pitch=0.16)
         c = self.canvas()
-        self.brain(c, self.L['full'], a=0.20 * a, trace=self.tr, hl=self.out_mask,
+        self.brain(c, self.L['full'], a=0.30 * a, trace=self.tr, hl=self.out_mask,
                    dmg=torch.from_numpy(self.dmg_m[9]).to(self.dev), zoom=self.Z * (0.95 + 0.10 * f / n), feather=80)
         ly = Layer((self.W, self.H))
         wd = self.L['out_w']
@@ -820,7 +820,7 @@ class Film:
         ff = imageio_ffmpeg.get_ffmpeg_exe()
         out.parent.mkdir(parents=True, exist_ok=True)
         cmd = [ff, '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{self.W}x{self.H}', '-r', str(FPS), '-i', '-',
-               '-c:v', 'libx264', '-preset', 'slow', '-crf', '17', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', str(out)]
+               '-c:v', 'libx264', '-preset', 'slow', '-crf', '19', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', str(out)]
         pr = subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=subprocess.DEVNULL)
         for k, im in enumerate(self.frames()):
             pr.stdin.write(im.tobytes())

@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I simulated the damage pattern of motor neuron disease in a fruit fly's brain</title>
+<meta name="description" content="A whole fruit fly brain, simulated neuron by neuron, with the neurons that carry orders to the body silenced step by step. Inside, the brain carries on. The body never hears it.">
+<meta property="og:title" content="I simulated the damage pattern of motor neuron disease in a fruit fly's brain">
+<meta property="og:description" content="A whole brain that keeps working but can no longer reach its body. Film, interactive results, method, code and data.">
+<meta property="og:image" content="og.jpg">
+<script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}</script>
+<style>
+:root{
+  --bg:#ffffff; --card:#f6f5f2; --ink:#1b1a19; --ink2:#5c5956; --ink3:#8b8784; --edge:rgba(0,0,0,.13); --grid:#e2dfdb;
+  --accent:#c33d27; --mark:#fff0c2; --s1:#2a78d6; --s2:#d95f1e; --s3:#008f74; --ctx:#8b8784; --cyan:#0f8fb5;
+  --serif:Charter,"Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+}
+[data-theme=dark]{
+  --bg:#0c0c0d; --card:#151517; --ink:#f1ede9; --ink2:#b4adaa; --ink3:#7d7775; --edge:rgba(255,255,255,.14); --grid:#2c2c30;
+  --accent:#ff8a7a; --mark:#4a3d12; --s1:#338ced; --s2:#e76624; --s3:#00a888; --ctx:#9c9c9c; --cyan:#46d7ff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:20px/1.62 var(--serif);-webkit-font-smoothing:antialiased;transition:background .2s,color .2s}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+#bar{position:fixed;left:0;top:0;height:3px;width:0;background:var(--accent);z-index:30}
+.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--edge)}
+.top div{max-width:1040px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:14px;font:600 14px/1.3 var(--sans)}
+.top span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top a{font-weight:500;text-decoration:none;color:var(--ink2);white-space:nowrap}
+main{padding:0 22px 40px}
+.col{max-width:700px;margin:0 auto}
+.wide{max-width:1040px;margin-left:auto;margin-right:auto}
+.kicker{font:600 13px/1.5 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:56px 0 14px}
+h1{font:800 clamp(32px,5.2vw,48px)/1.12 var(--sans);letter-spacing:-.02em;margin:0 0 16px;text-wrap:balance}
+.sub{font:400 clamp(19px,2.6vw,23px)/1.45 var(--sans);color:var(--ink2);margin:0 0 22px}
+.by{font:15px/1.5 var(--sans);color:var(--ink2);padding:14px 0;border-top:1px solid var(--edge);border-bottom:1px solid var(--edge);margin-bottom:34px}
+.by b{color:var(--ink);font-weight:600}
+h2{font:700 clamp(25px,3.6vw,31px)/1.2 var(--sans);letter-spacing:-.015em;margin:2.3em 0 .55em;text-wrap:balance}
+h3{font:600 13px/1.5 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);margin:2em 0 .6em}
+p{margin:0 0 1.1em}
+mark{background:var(--mark);color:inherit;padding:1px 3px;border-radius:3px}
+.note{border-left:3px solid var(--accent);padding:2px 0 2px 18px;color:var(--ink2);font:17px/1.6 var(--sans)}
+.pull{font:italic 400 clamp(26px,4vw,34px)/1.3 var(--serif);border-left:3px solid var(--accent);padding:4px 0 4px 22px;margin:1.6em 0}
+figure{margin:36px auto}
+figure img,figure video{display:block;width:100%;height:auto;border-radius:8px;background:#000}
+figcaption{font:14.5px/1.55 var(--sans);color:var(--ink2);margin:12px auto 0;max-width:700px}
+.card{background:var(--card);border:1px solid var(--edge);border-radius:12px;padding:24px}
+.keys{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0 0 6px;padding:0;list-style:none;font:14px var(--sans);color:var(--ink2)}
+.keys i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:8px;vertical-align:-1px}
+/* the three numbers that carry the story */
+.finds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:30px auto 8px}
+.find{background:var(--card);border:1px solid var(--edge);border-radius:12px;padding:20px 20px 18px}
+.find b{display:block;font:800 clamp(28px,4vw,40px)/1.1 var(--sans);letter-spacing:-.02em}
+.find b em{font-style:normal;color:var(--accent)}
+.find span{display:block;font:15px/1.45 var(--sans);color:var(--ink2);margin-top:8px}
+.cap{font:600 11.5px/1.5 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
+/* damage explorer */
+.explore{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:26px;align-items:center}
+.big{font:800 64px/1 var(--sans);letter-spacing:-.03em}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.tile{border-top:1px solid var(--edge);padding-top:12px}
+.tile b{display:block;font:800 34px/1.1 var(--sans);letter-spacing:-.02em}
+.tile.bad b{color:var(--accent)}
+.tile small{display:block;font:13px/1.4 var(--sans);color:var(--ink3);margin-top:4px;min-height:18px}
+input[type=range]{width:100%;accent-color:var(--accent);height:28px;margin:10px 0 0}
+.ticks{display:flex;justify-content:space-between;font:12px var(--sans);color:var(--ink3)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+button,.btn{font:600 13px/1 var(--sans);color:var(--ink);background:transparent;border:1px solid var(--edge);border-radius:999px;padding:9px 14px;cursor:pointer;text-decoration:none;display:inline-block}
+button:hover,.btn:hover{border-color:var(--accent);color:var(--ink)}
+button[aria-pressed=true],button.on{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.btn.solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.solid:hover{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--s1);outline-offset:3px}
+/* charts */
+.chart-title{font:700 18px/1.4 var(--sans);margin:0 0 2px}
+.chart-sub{font:14.5px/1.5 var(--sans);color:var(--ink2);margin:0 0 14px}
+.chart-wrap{position:relative}
+.chart-wrap svg{display:block;width:100%;height:auto;overflow:visible;font-family:var(--sans)}
+.g-grid{stroke:var(--grid)} .g-txt{fill:var(--ink2)} .g-strong{fill:var(--ink)} .g-ref{stroke:var(--ink3)} .g-cross{stroke:var(--ink)}
+.g-ring{stroke:var(--card)} .g-mark{stroke:var(--accent)}
+.tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--edge);border-radius:8px;padding:10px 12px;font:13px/1.5 var(--sans);min-width:210px;opacity:0;transition:opacity .12s;z-index:5;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+.tip b{font-weight:600}
+.tip div{display:flex;justify-content:space-between;gap:16px}
+.tip i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px}
+.tabletoggle{margin-top:14px}
+table{border-collapse:collapse;width:100%;font:14px/1.5 var(--sans);margin-top:14px}
+th,td{text-align:right;padding:6px 10px;border-bottom:1px solid var(--edge)}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--ink2);font-weight:600}
+.scroll{overflow-x:auto}
+/* walk player */
+.sides{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:16px}
+.side h4{font:700 19px/1.2 var(--sans);margin:0}
+.side .cap{margin:3px 0 10px}
+.meter{display:grid;grid-template-columns:1fr 52px;gap:10px;align-items:center;margin:5px 0}
+.meter span.track{height:8px;border-radius:4px;background:var(--grid);overflow:hidden}
+.meter span.fill{display:block;height:100%;background:var(--cyan);border-radius:4px}
+.meter em{font:600 15px var(--sans);font-style:normal;text-align:right}
+.walked{font:800 32px/1.1 var(--sans);letter-spacing:-.02em;margin-top:10px}
+.controls{display:flex;gap:12px;align-items:center;margin-top:14px}
+.controls input{margin:0}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.trio h4{font:700 17px/1.25 var(--sans);margin:12px 0 2px}
+.trio b{display:block;font:800 30px/1.1 var(--sans);letter-spacing:-.02em;margin-top:6px}
+.trio .bad b{color:var(--accent)}
+.trio small{font:13px var(--sans);color:var(--ink3)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:18px 0}
+.two .big{font-size:54px}
+details{border-top:1px solid var(--edge);padding:14px 0;font-family:var(--sans)}
+details:last-of-type{border-bottom:1px solid var(--edge)}
+summary{cursor:pointer;font:600 17px/1.4 var(--sans);list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-weight:400;font-size:22px;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p,details li{font-size:16px;line-height:1.6;color:var(--ink2)}
+details p:first-of-type{margin-top:12px}
+code{font:14px/1.5 ui-monospace,Consolas,monospace;background:var(--card);border:1px solid var(--edge);border-radius:4px;padding:1px 6px}
+ul{padding-left:1.2em;margin:0 0 1.1em}
+li{margin:.4em 0}
+.disclaimer{border:1px solid var(--accent);border-radius:12px;padding:20px 22px;font:17px/1.6 var(--sans);margin:36px 0}
+.shot{border:1px solid var(--edge);border-radius:10px;overflow:hidden}
+.shot img{border-radius:0}
+footer{border-top:1px solid var(--edge);margin-top:70px;padding:34px 22px 60px;color:var(--ink2);font:14.5px/1.7 var(--sans)}
+footer .col p{margin-bottom:.8em}
+.sig{font:700 20px/1.2 var(--sans);color:var(--ink)}
+@media (max-width:760px){
+  body{font-size:18px}
+  .explore,.trio,.finds{grid-template-columns:1fr}
+  .tiles{grid-template-columns:1fr 1fr}
+  .big{font-size:52px}
+  .card{padding:18px}
+  .top a{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}body{transition:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<nav class="top"><div>
+  <span>Motor neuron disease: its damage pattern in a fly's brain</span>
+  <a class="repo" href="#">Code on GitHub</a>
+  <button id="themeBtn" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+</div></nav>
+
+<main>
+<article>
+<header class="col">
+  <p class="kicker">A whole-brain simulation</p>
+  <h1>I simulated the damage pattern of motor neuron disease in a fruit fly's brain</h1>
+  <p class="sub">A whole brain, run neuron by neuron on a computer. I cut it off from its body one step at a time, and watched what happened on both sides of the cut.</p>
+  <p class="by"><b>Abdul Raheem Nazir</b> &middot; 31 December 2026 &middot; 6 minute read</p>
+</header>
+
+<figure class="wide">
+  <video controls preload="none" poster="media/film.jpg" src="media/film.mp4"></video>
+  <figcaption>The film: 2 minutes 45 seconds, narrated. Everything in it is drawn from the simulation.</figcaption>
+</figure>
+
+<div class="wide finds" aria-label="The three main results">
+  <div class="find"><b>99%</b><span>of normal brain activity remained, even with every output neuron silenced.</span></div>
+  <div class="find"><b>100% <em>&rarr; 14%</em></b><span>how often the brain's message could still be read at its output. 14% is pure guessing.</span></div>
+  <div class="find"><b>104 mm <em>vs 45 mm</em></b><span>walked by a simulated fly with the healthy brain, and by one with the damaged brain.</span></div>
+</div>
+
+<div class="col" id="start">
+  <p style="margin-top:1.8em">This is my last project of 2026. It takes the complete wiring map of a real fruit fly brain, runs it as a simulation, and cuts the brain off from its body step by step.</p>
+  <p>This year I kept coming back to two things: how the body is put together, and how quickly AI is changing the way we study it. The idea that ties them together is the digital twin, a working copy of a living system that you can test in ways you never could with the real thing.</p>
+  <p>Then I read the fruit fly work. In 2024 the FlyWire project published the wiring of an entire adult fly brain, neuron by neuron. The same year a team led by Philip Shiu showed that a simple simulation built on that map could predict real feeding and grooming behaviour. A whole brain that you can run on a computer already exists.</p>
+  <p>So in 2026 I applied it to one question. <mark>If you silence only the neurons that carry orders out of the brain, the pattern of damage associated with motor neuron disease, what does the rest of the brain do?</mark> And what does a body do when it is connected to that brain?</p>
+  <p class="note">This is a simulated damage pattern in a model of insect wiring. It is not a model of the disease and it says nothing about people. The limits are further down, and they matter.</p>
+
+  <h2>1. A whole brain you can run</h2>
+  <p>The model has <mark>138,639 neurons joined by 15 million connections</mark>. Each neuron follows one simple rule: add up what arrives, and fire when it passes a threshold. Nothing about the wiring is invented. It is the map.</p>
+</div>
+
+<figure class="wide">
+  <img src="media/map.jpg" alt="The whole fly brain drawn as a cloud of red points. Two large lobes at the sides, a smaller central part between them." loading="lazy">
+  <figcaption>Every point is part of one neuron, placed where it sits in the real brain. The two large lobes handle sight. Smell, taste, learning and memory sit in the middle.</figcaption>
+</figure>
+
+<div class="col">
+  <h2>2. One percent of the brain is the way out</h2>
+  <p>A brain can only act on the world through a small set of cells. In the fly, <mark>1,409 neurons, about 1% of the brain</mark>, carry its orders to the legs, wings and mouth.</p>
+</div>
+
+<figure class="wide">
+  <img src="media/wayout.jpg" alt="A close view of the middle of the brain with the output neurons shown in cyan and everything else dimmed." loading="lazy">
+  <figcaption>The output neurons, in cyan. These are the only cells the damage pattern touches.</figcaption>
+</figure>
+
+<div class="col">
+  <h2>3. Turn the damage up yourself</h2>
+  <p>Move the slider to silence more of those output neurons. The brain gets exactly the same senses every time. Watch the one number that changes.</p>
+</div>
+
+<figure class="wide card" id="explorer">
+  <div class="explore">
+    <div>
+      <video id="dmgVid" muted loop playsinline preload="metadata" poster="media/damage_000.jpg" src="media/damage_000.mp4"></video>
+      <ul class="keys" style="margin-top:12px">
+        <li><i style="background:#a11a24"></i>resting</li><li><i style="background:#e9d5bd"></i>firing</li>
+        <li><i style="background:#46d7ff"></i>output neuron, working</li><li><i style="background:#56617e"></i>output neuron, silenced</li>
+      </ul>
+    </div>
+    <div>
+      <div class="cap">Output neurons silenced</div>
+      <div class="big"><span id="dmgPct">0</span>%</div>
+      <div style="font:14px var(--sans);color:var(--ink2)"><span id="dmgN">0</span> of 1,409 neurons</div>
+      <label for="dmgRange" class="cap" style="display:block;margin-top:18px">Damage level</label>
+      <input id="dmgRange" type="range" min="0" max="10" step="1" value="0" aria-valuetext="0 percent">
+      <div class="ticks"><span>0%</span><span>50%</span><span>100%</span></div>
+      <div class="tiles">
+        <div class="tile" id="tAct"><b>100%</b><span class="cap">Brain activity</span><small>of healthy</small></div>
+        <div class="tile" id="tIn"><b>100%</b><span class="cap">Read from inside</span><small></small></div>
+        <div class="tile" id="tOut"><b>100%</b><span class="cap">Read from the output</span><small></small></div>
+      </div>
+    </div>
+  </div>
+  <figcaption><b>How to read it.</b> A simple reader learns what the firing looks like for 7 different stimuli, then has to name the stimulus from the damaged brain. "Inside" listens in the middle of the brain. "The output" listens only to the 1,409 output neurons. Guessing scores 14%.</figcaption>
+</figure>
+
+<div class="col">
+  <p class="pull">Inside, nothing changes. At the output, the message falls apart.</p>
+</div>
+
+<figure class="wide card">
+  <p class="chart-title">The brain still knows. The output no longer says.</p>
+  <p class="chart-sub">How often the stimulus is named correctly, by where the reader listens.</p>
+  <ul class="keys" id="c1keys"></ul>
+  <div class="chart-wrap" id="chart1"></div>
+  <button class="tabletoggle" data-table="t1" aria-expanded="false">Show the numbers</button>
+  <div class="scroll" id="t1" hidden></div>
+</figure>
+
+<div class="col">
+  <h2>4. Give the brain a body</h2>
+  <p>A number on a chart is easy to shrug off, so I connected each brain to NeuroMechFly, a physics model of a real fly. The link is one plain rule that I set: <mark>the legs step as strongly as the signal still leaving the brain</mark>.</p>
+  <p>Press play. Both flies get the same senses. The left one keeps its healthy brain. In the right one, another 10% of the output neurons is silenced every two seconds.</p>
+</div>
+
+<figure class="wide card player" id="walk">
+  <video id="walkVid" muted playsinline preload="metadata" poster="media/walk.jpg" src="media/walk.mp4"></video>
+  <div class="controls">
+    <button id="walkPlay" class="on" aria-label="Play or pause the two flies">Play</button>
+    <input id="walkSeek" type="range" min="0" max="1000" value="0" aria-label="Position in the clip">
+  </div>
+  <div class="chips" id="walkChips" role="group" aria-label="Jump to a damage level"></div>
+  <div class="sides">
+    <div class="side">
+      <h4>Healthy brain</h4><div class="cap">Signal reaching the legs</div>
+      <div class="meter"><span class="track"><span class="fill" id="hS"></span></span><em id="hSt">100%</em></div>
+      <div class="walked"><span id="hD">0.0</span> mm</div><div class="cap">Walked so far</div>
+    </div>
+    <div class="side">
+      <h4>MND-type damage, <span id="wLv">0</span>%</h4><div class="cap">Signal reaching the legs</div>
+      <div class="meter"><span class="track"><span class="fill" id="dS"></span></span><em id="dSt">100%</em></div>
+      <div class="walked"><span id="dD">0.0</span> mm</div><div class="cap">Walked so far</div>
+    </div>
+  </div>
+  <h3 style="margin-top:1.6em">Paths seen from above</h3>
+  <ul class="keys"><li><i style="background:var(--ink)"></i>healthy brain</li><li><i style="background:var(--accent)"></i>MND-type damage</li></ul>
+  <div id="pathBox"></div>
+  <figcaption>The clip runs at 0.3 of real speed. Distances and paths are read from the physics simulation.</figcaption>
+</figure>
+
+<div class="col">
+  <p>The healthy fly walks 104 mm in a straight line. The damaged fly slows, bends away as one side weakens before the other, and stands still after 45 mm. <mark>Its brain is as active as it was at the start.</mark></p>
+  <details><summary>The numbers behind the walk</summary>
+    <p class="chart-sub" style="margin-top:14px">Signal reaching the legs and walking speed of the damaged fly, as a share of the healthy fly.</p>
+    <ul class="keys" id="c2keys"></ul>
+    <div class="chart-wrap" id="chart2"></div>
+    <button class="tabletoggle" data-table="t2" aria-expanded="false">Show the numbers</button>
+    <div class="scroll" id="t2" hidden></div>
+  </details>
+
+  <h2>5. A drop of sugar</h2>
+  <p>Sugar on the tongue makes one motor neuron fire, and the fly reaches out with its mouthpart to feed. Once that neuron is silenced, nothing moves.</p>
+</div>
+
+<figure class="wide">
+  <div class="trio">
+    <div><video class="loop" muted loop playsinline preload="metadata" poster="media/sugar_healthy.jpg" src="media/sugar_healthy.mp4"></video>
+      <h4>Healthy brain</h4><b id="s0ex"></b><span class="cap">Mouth extension</span><br><small>feeding neuron <span id="s0hz"></span></small></div>
+    <div><video class="loop" muted loop playsinline preload="metadata" poster="media/sugar_40.jpg" src="media/sugar_40.mp4"></video>
+      <h4>MND-type damage, 40%</h4><b id="s1ex"></b><span class="cap">Mouth extension</span><br><small>feeding neuron <span id="s1hz"></span></small></div>
+    <div class="bad"><video class="loop" muted loop playsinline preload="metadata" poster="media/sugar_80.jpg" src="media/sugar_80.mp4"></video>
+      <h4>MND-type damage, 80%</h4><b id="s2ex"></b><span class="cap">Mouth extension</span><br><small>feeding neuron <span id="s2hz"></span></small></div>
+  </div>
+  <figcaption>This map version contains one feeding neuron (MN9), so feeding is all or nothing. In the damage order shown here it survives until the 80% step.</figcaption>
+</figure>
+
+<div class="col">
+  <h2>6. Is it only because neurons were removed?</h2>
+  <p>I ran the same test with 1,409 neurons silenced at random across the whole brain.</p>
+  <div class="two">
+    <div><div class="big" id="rAcc">100%</div><div class="cap">Read from the output</div></div>
+    <div><div class="big" id="rAct">97%</div><div class="cap">Brain activity</div></div>
+  </div>
+  <p>Nothing breaks. <mark>What matters is where the damage falls, not how much.</mark></p>
+
+  <p class="pull">The brain still knew. The body never heard it.</p>
+
+  <h2>What this is, and what it is not</h2>
+  <ul>
+    <li><b>It is a fly, not a person.</b> Nothing here describes how any human disease starts, spreads or feels.</li>
+    <li><b>It is a pattern, not the disease.</b> I silence output neurons at random. Real motor neuron disease is a slow biological process with causes and stages this model does not contain.</li>
+    <li><b>The brain-to-leg link is a rule I chose.</b> The wiring map stops at the neck. A different rule would give a different walk.</li>
+    <li><b>The brain model is deliberately simple.</b> No learning, no chemical modulation, no repair. A real brain might adapt. This one cannot.</li>
+  </ul>
+  <details><summary>More limits</summary>
+    <ul>
+      <li><b>Nothing flows back.</b> The body never tells the brain what happened, so the fly cannot react to its own stumbling.</li>
+      <li><b>The reader is simple too.</b> A reader that only looks at the pattern among the surviving output neurons still scores 86% at 90% damage, so the information fades more slowly than the main chart suggests. At 100% there is nothing left to read either way.</li>
+      <li><b>One fly, a handful of runs.</b> The map comes from a single animal. Each level was tested on 35 trials across 5 damage orders. The film and the body clips show one of those orders.</li>
+      <li><b>The feeding test rests on one neuron.</b> Across five damage orders its average firing fell gradually (68% of healthy at 20% damage, 24% at 80%, none from 90%).</li>
+    </ul>
+  </details>
+
+  <div class="disclaimer">This is a computational model using insect neural wiring. It demonstrates how different damage patterns affect network function. It is not a clinical tool and does not make claims about human disease progression.</div>
+
+  <h2>How it was done</h2>
+  <details><summary>The wiring and the neuron model</summary>
+    <p>The wiring is the FlyWire map of the adult female fly brain, in the version used by the published model (138,639 neurons, 15,091,983 connections). The neuron model is the leaky integrate-and-fire model of Shiu et al. 2024 with their published settings, unchanged. A connection excites or inhibits according to the transmitter predicted for the sending neuron.</p>
+  </details>
+  <details><summary>A faster engine, checked against the original</summary>
+    <p>The original code runs one trial at a time. To run thousands, I rewrote the simulation to run on a graphics card and then checked it against the original before trusting it.</p>
+    <ul>
+      <li>On a 300-neuron test network with identical input, both produced exactly 2,602 spikes.</li>
+      <li>On the whole brain with sugar input: 8,933 spikes per second against 9,032 in the original, with a 0.998 match in firing rate neuron by neuron.</li>
+      <li>The feeding neuron MN9 fired at 61.5 Hz against 65.0 Hz in the original.</li>
+    </ul>
+  </details>
+  <details><summary>The senses, the damage and the control</summary>
+    <p>Seven stimuli were used: sugar, water, touch on the antenna, the smell of vinegar, light on the eyes, light on the three simple eyes, and all senses at once. Each drives its sensory neurons at 100 Hz.</p>
+    <p>The output neurons are 1,299 descending neurons, which run down through the neck, and 110 motor neurons of the head and mouth. The damage pattern silences a share of them, from 10% to 100% in steps of 10%. Neurons are lost in a random order, and each level contains the one before. The control silences the same number of neurons chosen at random from the whole brain.</p>
+  </details>
+  <details><summary>The accuracy test (read-out)</summary>
+    <p>For each stimulus the reader stores the average firing pattern of the healthy brain. Given a new trial, it picks the stored pattern that is closest. On healthy trials it had never seen, it scored 100%. Chance is 1 in 7, about 14%. "Inside" reads 12,211 neurons in the middle of the brain.</p>
+    <p>I repeated the main runs with the connection strength set 9% lower and 9% higher. The picture was the same each time: inside read-out 100%, output read-out at 50% damage of 43%, 57% and 52%, and chance at 100%.</p>
+  </details>
+  <details><summary>The body</summary>
+    <p>The body is NeuroMechFly, built by the Ramdya lab, run in the MuJoCo physics engine through the flygym package. Its own walking controller is used unchanged: six legs in a tripod rhythm at 12 steps per second, each replaying a step recorded from a real fly. The signal from the brain sets the size of the step on each side, not its rhythm.</p>
+    <p>The brain output is the number of spikes leaving through each side's descending neurons, counted in 20 millisecond frames, averaged over 100 milliseconds and divided by the healthy value. The mouthpart follows the firing of MN9 in the same way. The mouthpart angles at full extension were set by eye.</p>
+    <p>The brain is run first and the body second. A healthy fly in this setup walks at about 14 mm per second.</p>
+  </details>
+  <details><summary>The film, its voice and its sound</summary>
+    <p>Every flash in the film is a spike from the simulation, drawn at the position of its neuron. The narrator is a computer-generated voice (the open Kokoro model). The background sound has no instruments and no melody. It is shaped noise made from the simulation: a low room tone, a very quiet crackle that follows the activity of the whole brain, and soft clicks that follow the output neurons and stop as they are silenced.</p>
+  </details>
+
+  <h2>Open to everyone</h2>
+  <p>The code, every result table and this page are public, so anyone can rerun the simulation, check a number or try a different rule for the body.</p>
+</div>
+
+<figure class="wide shot">
+  <a class="repo" href="#"><img src="media/github.jpg" alt="The project's public repository on GitHub, showing its folders and its description." loading="lazy"></a>
+</figure>
+
+<div class="col">
+  <p><a class="repo btn solid" href="#">Open the repository on GitHub</a></p>
+  <ul>
+    <li><code>src/</code> the simulation engine, the damage patterns, the analysis, the body link and the film</li>
+    <li><code>results/data/</code> every table behind the numbers on this page</li>
+    <li><code>src/drive_rule.py</code> the brain-to-body rule, in about ten lines. Change it and see what the fly does.</li>
+  </ul>
+</div>
+</article>
+</main>
+
+<footer>
+  <div class="col">
+    <p class="sig">Abdul Raheem Nazir</p>
+    <p>31 December 2026</p>
+    <p><b>Built on the work of others.</b> Wiring map: the FlyWire project (Dorkenwald et al. 2024; Schlegel et al. 2024, <i>Nature</i>). Brain model: Shiu et al. 2024, <i>Nature</i>. Body model: NeuroMechFly (Lobato-Rios et al. 2022; Wang-Chen et al. 2024, <i>Nature Methods</i>), through the flygym package. Physics: MuJoCo. The idea of testing damage against size-matched random controls follows StrokeSim.</p>
+    <p>This is a computational model using insect neural wiring. It demonstrates how different damage patterns affect network function. It is not a clinical tool and does not make claims about human disease progression.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script>
+(function(){
+'use strict';
+var REPO_URL = 'https://github.com/RaheemNazir/mnd-fly-brain';
+var D = window.FLY, $ = function(id){return document.getElementById(id);};
+var pct = function(v, d){return (v*100).toFixed(d||0)+'%';};
+var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+[].forEach.call(document.querySelectorAll('a.repo'), function(a){ a.href = REPO_URL; });
+// light and dark
+var tb = $('themeBtn'), root = document.documentElement;
+function label(){ tb.textContent = root.dataset.theme === 'dark' ? 'Light mode' : 'Dark mode'; }
+tb.addEventListener('click', function(){ root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+  try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {} label(); });
+label();
+
+// reading progress
+addEventListener('scroll', function(){
+  var h = document.documentElement; $('bar').style.width = (h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+}, {passive:true});
+
+// play looping clips only while they are on screen
+var loops = [].slice.call(document.querySelectorAll('video.loop')).concat([$('dmgVid')]);
+if (reduce) { loops.forEach(function(v){ v.controls = true; }); }
+else if ('IntersectionObserver' in window) {
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){
+    if (e.isIntersecting) { var p = e.target.play(); if (p && p.catch) p.catch(function(){}); } else e.target.pause();
+  }); }, {threshold:0.25});
+  loops.forEach(function(v){ io.observe(v); });
+}
+
+// ---------------------------------------------------------------- charts
+function lineChart(box, keys, cfg){
+  var narrow=box.clientWidth<560;   // on a phone the chart is drawn at its true size and the key above names the lines
+  var W=narrow?Math.max(box.clientWidth,280):760,H=narrow?320:380,m=narrow?{l:44,r:12,t:14,b:46}:{l:52,r:214,t:14,b:46}, pw=W-m.l-m.r, ph=H-m.t-m.b, ns='http://www.w3.org/2000/svg';
+  var X=function(i){return m.l+pw*i/(cfg.x.length-1);}, Y=function(v){return m.t+ph*(1-v/cfg.yMax);};
+  var el=function(n,a,t){var e=document.createElementNS(ns,n);for(var k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e;};
+  var svg=el('svg',{viewBox:'0 0 '+W+' '+H,role:'img','aria-label':cfg.aria});
+  cfg.yTicks.forEach(function(v){
+    svg.appendChild(el('line',{x1:m.l,x2:m.l+pw,y1:Y(v),y2:Y(v),'class':'g-grid','stroke-width':1}));
+    svg.appendChild(el('text',{x:m.l-10,y:Y(v)+4,'text-anchor':'end','class':'g-txt','font-size':12},v+'%'));
+  });
+  cfg.x.forEach(function(v,i){ if(i%2===0) svg.appendChild(el('text',{x:X(i),y:H-m.b+20,'text-anchor':'middle','class':'g-txt','font-size':12},v+'%')); });
+  svg.appendChild(el('text',{x:m.l+pw/2,y:H-6,'text-anchor':'middle','class':'g-txt','font-size':12},cfg.xLabel));
+  if (cfg.ref){
+    svg.appendChild(el('line',{x1:m.l,x2:m.l+pw,y1:Y(cfg.ref.y),y2:Y(cfg.ref.y),'class':'g-ref','stroke-width':1,'stroke-dasharray':'2 5'}));
+    svg.appendChild(el('text',{x:m.l+6,y:Y(cfg.ref.y)-6,'class':'g-txt','font-size':12},cfg.ref.label));
+  }
+  var marker=el('line',{y1:m.t,y2:m.t+ph,'class':'g-mark','stroke-width':1,opacity:0}); svg.appendChild(marker);
+  cfg.series.forEach(function(s){
+    var d=s.values.map(function(v,i){return (i?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1);}).join(' ');
+    svg.appendChild(el('path',{d:d,fill:'none',style:'stroke:'+s.color,'stroke-width':2,'stroke-linejoin':'round','stroke-linecap':'round','stroke-dasharray':s.dash||''}));
+  });
+  // direct labels at the line ends, pushed apart where they would collide
+  var ends=cfg.series.map(function(s,i){return {i:i,y:Y(s.values[s.values.length-1])};}).sort(function(a,b){return a.y-b.y;});
+  for(var k=1;k<ends.length;k++) if(ends[k].y-ends[k-1].y<34) ends[k].y=ends[k-1].y+34;
+  var over=ends[ends.length-1].y-(m.t+ph-14);
+  if(over>0){ends[ends.length-1].y-=over; for(k=ends.length-2;k>=0;k--) if(ends[k+1].y-ends[k].y<34) ends[k].y=ends[k+1].y-34;}
+  if(!narrow) ends.forEach(function(e){
+    var s=cfg.series[e.i], x=m.l+pw+12;
+    svg.appendChild(el('circle',{cx:x+5,cy:e.y-4,r:5,style:'fill:'+s.color}));
+    svg.appendChild(el('text',{x:x+18,y:e.y,'class':'g-strong','font-size':13,'font-weight':600},s.short));
+    svg.appendChild(el('text',{x:x+18,y:e.y+16,'class':'g-txt','font-size':12},s.values[s.values.length-1].toFixed(0)+'% at full damage'));
+  });
+  var cross=el('line',{y1:m.t,y2:m.t+ph,'class':'g-cross','stroke-width':1,opacity:0}); svg.appendChild(cross);
+  var dots=cfg.series.map(function(s){var c=el('circle',{r:5,style:'fill:'+s.color,'class':'g-ring','stroke-width':2,opacity:0});svg.appendChild(c);return c;});
+  var hit=el('rect',{x:m.l-10,y:m.t,width:pw+20,height:ph,fill:'transparent'}); svg.appendChild(hit);
+  var tip=document.createElement('div'); tip.className='tip';
+  box.appendChild(svg); box.appendChild(tip);
+  function show(i){
+    cross.setAttribute('x1',X(i)); cross.setAttribute('x2',X(i)); cross.setAttribute('opacity',.5);
+    cfg.series.forEach(function(s,j){dots[j].setAttribute('cx',X(i));dots[j].setAttribute('cy',Y(s.values[i]));dots[j].setAttribute('opacity',1);});
+    tip.innerHTML='<b>'+cfg.x[i]+'% damage</b>'+cfg.series.map(function(s){return '<div><span><i style="background:'+s.color+'"></i>'+s.short+'</span><b>'+s.values[i].toFixed(0)+'%</b></div>';}).join('');
+    var r=box.getBoundingClientRect(), px=X(i)/W*r.width;
+    tip.style.left=Math.min(Math.max(px+14,0),r.width-225)+'px'; tip.style.top='8px'; tip.style.opacity=1;
+  }
+  function hide(){cross.setAttribute('opacity',0);dots.forEach(function(c){c.setAttribute('opacity',0);});tip.style.opacity=0;}
+  function at(ev){var r=svg.getBoundingClientRect(), x=(ev.clientX-r.left)/r.width*W; return Math.max(0,Math.min(cfg.x.length-1,Math.round((x-m.l)/pw*(cfg.x.length-1))));}
+  hit.addEventListener('pointermove',function(ev){show(at(ev));});
+  hit.addEventListener('pointerdown',function(ev){show(at(ev));});
+  hit.addEventListener('pointerleave',hide);
+  keys.innerHTML=cfg.series.map(function(s){return '<li><i style="background:'+s.color+'"></i>'+s.name+'</li>';}).join('');
+  return {mark:function(i){marker.setAttribute('x1',X(i));marker.setAttribute('x2',X(i));marker.setAttribute('opacity',.9);}};
+}
+function table(id, head, rows){
+  $(id).innerHTML='<table><thead><tr>'+head.map(function(h){return '<th scope="col">'+h+'</th>';}).join('')+'</tr></thead><tbody>'+
+    rows.map(function(r){return '<tr>'+r.map(function(c){return '<td>'+c+'</td>';}).join('')+'</tr>';}).join('')+'</tbody></table>';
+}
+[].forEach.call(document.querySelectorAll('.tabletoggle'),function(b){
+  b.addEventListener('click',function(){var t=$(b.dataset.table);t.hidden=!t.hidden;b.setAttribute('aria-expanded',String(!t.hidden));b.textContent=t.hidden?'Show the numbers':'Hide the numbers';});
+});
+var p100=function(a){return a.map(function(v){return v*100;});};
+var c1=lineChart($('chart1'),$('c1keys'),{x:D.levels,yMax:100,yTicks:[0,25,50,75,100],xLabel:'Output neurons silenced',
+  aria:'Line chart. Read-out accuracy from inside the brain stays at 100 percent at every damage level. Read-out from the output neurons falls from 100 percent to 14 percent, which is chance. With random damage of the same size the output read-out stays at 100 percent.',
+  ref:{y:D.chance*100,label:'Guessing: 14%'},
+  series:[{name:'Listening inside the brain',short:'Inside the brain',color:'var(--s1)',values:p100(D.readInside)},
+          {name:'Listening at the output neurons',short:'At the output',color:'var(--s2)',values:p100(D.readOutput)},
+          {name:'Same amount of random damage, listening at the output',short:'Random damage',color:'var(--ctx)',dash:'5 6',values:p100(D.randOutput)}]});
+table('t1',['Damage','Inside the brain','At the output','Random damage, at the output','Brain activity'],
+  D.levels.map(function(l,i){return [l+'%',pct(D.readInside[i]),pct(D.readOutput[i]),pct(D.randOutput[i]),pct(D.activity[i],1)];}));
+var sp=D.speedDamaged.map(function(v,i){return Math.min(100,v/D.speedHealthy[i]*100);});
+// the second chart sits inside a closed section, so it is drawn when that section is first opened
+var c2done=false, c2box=$('chart2').closest('details');
+c2box.addEventListener('toggle',function(){ if(c2box.open&&!c2done){ c2done=true;
+  lineChart($('chart2'),$('c2keys'),{x:D.levels,yMax:100,yTicks:[0,25,50,75,100],xLabel:'Output neurons silenced',
+  aria:'Line chart. As more output neurons are silenced, the signal reaching the left and right legs and the walking speed of the damaged fly all fall from about 100 percent of healthy to zero.',
+  series:[{name:'Signal reaching the left legs',short:'Left legs',color:'var(--s1)',values:p100(D.legLeft)},
+          {name:'Signal reaching the right legs',short:'Right legs',color:'var(--s2)',values:p100(D.legRight)},
+          {name:'Walking speed',short:'Walking speed',color:'var(--s3)',values:sp}]});
+}});
+table('t2',['Damage','Left legs','Right legs','Speed, damaged fly (mm/s)','Speed, healthy fly (mm/s)'],
+  D.levels.map(function(l,i){return [l+'%',pct(D.legLeft[i]),pct(D.legRight[i]),D.speedDamaged[i].toFixed(1),D.speedHealthy[i].toFixed(1)];}));
+
+// ---------------------------------------------------------------- damage explorer
+function setDamage(i){
+  var v=$('dmgVid'), n=('00'+D.levels[i]).slice(-3);
+  v.poster='media/damage_'+n+'.jpg'; v.src='media/damage_'+n+'.mp4';
+  if(!reduce){var p=v.play(); if(p&&p.catch)p.catch(function(){});}
+  $('dmgPct').textContent=D.levels[i]; $('dmgN').textContent=D.silenced[i].toLocaleString('en-GB');
+  $('dmgRange').setAttribute('aria-valuetext',D.levels[i]+' percent');
+  $('tAct').querySelector('b').textContent=pct(D.activity[i]);
+  $('tIn').querySelector('b').textContent=pct(D.readInside[i]);
+  $('tIn').querySelector('small').textContent='named correctly every time';
+  var o=D.readOutput[i], t=$('tOut');
+  t.querySelector('b').textContent=pct(o); t.classList.toggle('bad',o<0.5);
+  t.querySelector('small').textContent=o<=D.chance+0.001?'no better than guessing':(o<0.5?'mostly wrong':(o<1?'starting to slip':'named correctly every time'));
+  c1.mark(i);
+}
+$('dmgRange').addEventListener('input',function(e){setDamage(+e.target.value);});
+setDamage(0); $('dmgVid').pause();
+
+// ---------------------------------------------------------------- the two flies
+var wv=$('walkVid'), W=D.walk, nB=W.walk_healthy.left.length, perLevel=D.framesPerLevel/2;
+var chips=$('walkChips');
+D.levels.forEach(function(l,i){var b=document.createElement('button');b.textContent=l+'%';b.setAttribute('aria-label','Jump to '+l+' percent damage');
+  b.addEventListener('click',function(){wv.currentTime=i*D.framesPerLevel/D.walkFps+0.05;update();});chips.appendChild(b);});
+// path picture
+(function(){
+  var ns='http://www.w3.org/2000/svg', all=W.walk_healthy.x.concat(W.walk_damaged.x), ys=W.walk_healthy.y.concat(W.walk_damaged.y);
+  var x0=Math.min.apply(0,all), x1=Math.max.apply(0,all), y0=Math.min.apply(0,ys), y1=Math.max.apply(0,ys);
+  var w=1000, sc=(w-40)/(x1-x0), h=Math.max(60,(y1-y0)*sc+40);
+  var svg=document.createElementNS(ns,'svg'); svg.setAttribute('viewBox','0 0 '+w+' '+h); svg.setAttribute('role','img');
+  svg.setAttribute('aria-label','Paths of the two flies seen from above. The healthy fly walks straight for 104 millimetres. The damaged fly bends away and stops after 45 millimetres.');
+  svg.style.cssText='display:block;width:100%;height:auto';
+  var P=function(x,y){return [20+(x-x0)*sc, h/2-(y-(y0+y1)/2)*sc];};
+  function mk(key,col){var pl=document.createElementNS(ns,'polyline');pl.setAttribute('fill','none');pl.style.stroke=col;pl.setAttribute('stroke-width',2.5);
+    var c=document.createElementNS(ns,'circle');c.setAttribute('r',6);c.style.fill=col;c.setAttribute('class','g-ring');c.setAttribute('stroke-width',2);svg.appendChild(pl);svg.appendChild(c);
+    return function(n){var pts=[];for(var i=0;i<=n;i++){pts.push(P(W[key].x[i],W[key].y[i]).map(function(v){return v.toFixed(1);}).join(','));}
+      pl.setAttribute('points',pts.join(' '));var e=P(W[key].x[n],W[key].y[n]);c.setAttribute('cx',e[0]);c.setAttribute('cy',e[1]);};}
+  var sl=document.createElementNS(ns,'line');sl.setAttribute('x1',20);sl.setAttribute('x2',20+10*sc);sl.setAttribute('y1',h-8);sl.setAttribute('y2',h-8);sl.setAttribute('class','g-ref');svg.appendChild(sl);
+  var st=document.createElementNS(ns,'text');st.setAttribute('x',26+10*sc);st.setAttribute('y',h-4);st.setAttribute('class','g-txt');st.setAttribute('font-size',13);st.textContent='10 mm';svg.appendChild(st);
+  window._paths=[mk('walk_healthy','var(--ink)'),mk('walk_damaged','var(--accent)')];
+  $('pathBox').appendChild(svg);
+})();
+function bar(id,a,b){var v=(a+b)/2;$(id).style.width=(v*100)+'%';$(id).style.background=v<0.02?'transparent':'';$(id+'t').textContent=pct(v);}
+function update(){
+  var i=Math.max(0,Math.min(nB-1,Math.floor(wv.currentTime*D.walkFps/2)));
+  var lv=Math.min(D.levelsInClip-1,Math.floor(i/perLevel));
+  bar('hS',W.walk_healthy.left[i],W.walk_healthy.right[i]);bar('dS',W.walk_damaged.left[i],W.walk_damaged.right[i]);
+  $('hD').textContent=W.walk_healthy.dist[i].toFixed(1);$('dD').textContent=W.walk_damaged.dist[i].toFixed(1);
+  $('wLv').textContent=D.levels[lv];
+  window._paths[0](i);window._paths[1](i);
+  [].forEach.call(chips.children,function(b,k){b.classList.toggle('on',k===lv);});
+  if(wv.duration) $('walkSeek').value=Math.round(wv.currentTime/wv.duration*1000);
+}
+function loop(){update(); if(!wv.paused&&!wv.ended) requestAnimationFrame(loop);}
+$('walkPlay').addEventListener('click',function(){ if(wv.paused||wv.ended){ if(wv.ended) wv.currentTime=0; wv.play(); } else wv.pause(); });
+wv.addEventListener('play',function(){$('walkPlay').textContent='Pause';loop();});
+wv.addEventListener('pause',function(){$('walkPlay').textContent='Play';});
+wv.addEventListener('ended',function(){$('walkPlay').textContent='Play again';update();});
+wv.addEventListener('seeked',update);
+wv.addEventListener('click',function(){$('walkPlay').click();});
+$('walkSeek').addEventListener('input',function(e){ if(wv.duration){wv.currentTime=e.target.value/1000*wv.duration;update();} });
+update();
+
+// ---------------------------------------------------------------- sugar and control
+var hz=[D.mn9HealthyHz,D.mn9Hz[4],D.mn9Hz[8]], ex=[D.sugarExtension.sugar_healthy,D.sugarExtension.sugar_40,D.sugarExtension.sugar_80];
+for(var k=0;k<3;k++){ $('s'+k+'ex').textContent=pct(ex[k]); $('s'+k+'hz').textContent=hz[k].toFixed(0)+' Hz'; }
+$('rAcc').textContent=pct(D.randOutput[10]); $('rAct').textContent=pct(D.randActivity[10]);
+})();
+</script>
+</body>
+</html>
