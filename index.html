@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,8 +7,11 @@
 <meta name="description" content="A whole fruit fly brain, simulated neuron by neuron, with the neurons that carry orders to the body silenced step by step. Inside, the brain carries on. The body never hears it.">
 <meta property="og:title" content="I simulated the damage pattern of motor neuron disease in a fruit fly's brain">
 <meta property="og:description" content="A whole brain that keeps working but can no longer reach its body. Film, interactive results, method, code and data.">
-<meta property="og:image" content="og.jpg">
-<script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}</script>
+<meta property="og:image" content="https://raheemnazir.github.io/mnd-fly-brain/og.jpg">
+<meta property="og:url" content="https://raheemnazir.github.io/mnd-fly-brain/">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('theme2');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}</script>
 <style>
 :root{
   --bg:#ffffff; --card:#f6f5f2; --ink:#1b1a19; --ink2:#5c5956; --ink3:#8b8784; --edge:rgba(0,0,0,.13); --grid:#e2dfdb;
@@ -68,6 +71,11 @@ figcaption{font:14.5px/1.55 var(--sans);color:var(--ink2);margin:12px auto 0;max
 input[type=range]{width:100%;accent-color:var(--accent);height:28px;margin:10px 0 0}
 .ticks{display:flex;justify-content:space-between;font:12px var(--sans);color:var(--ink3)}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.auto{display:flex;align-items:center;gap:12px}
+.auto input{flex:1;min-width:0}
+.auto button{flex:none;min-width:76px;padding:7px 14px;border-radius:999px;border:1px solid var(--edge);background:var(--ink);color:var(--bg);font:600 13px/1 system-ui,-apple-system,"Segoe UI",sans-serif;cursor:pointer}
+.filmwrap{position:relative}
+#filmSound{position:absolute;top:14px;right:14px;padding:9px 16px;border-radius:999px;border:0;background:var(--accent);color:#111;font:600 14px/1 system-ui,-apple-system,"Segoe UI",sans-serif;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.4)}
 button,.btn{font:600 13px/1 var(--sans);color:var(--ink);background:transparent;border:1px solid var(--edge);border-radius:999px;padding:9px 14px;cursor:pointer;text-decoration:none;display:inline-block}
 button:hover,.btn:hover{border-color:var(--accent);color:var(--ink)}
 button[aria-pressed=true],button.on{background:var(--accent);border-color:var(--accent);color:var(--bg)}
@@ -155,8 +163,9 @@ footer .col p{margin-bottom:.8em}
 </header>
 
 <figure class="wide">
-  <video controls preload="none" poster="media/film.jpg" src="media/film.mp4"></video>
-  <figcaption>The film: 2 minutes 45 seconds, narrated. Everything in it is drawn from the simulation.</figcaption>
+  <div class="filmwrap"><video id="filmVid" controls playsinline preload="metadata" poster="media/film.jpg" src="media/film.mp4"></video>
+  <button id="filmSound" type="button" hidden>Turn the sound on</button></div>
+  <figcaption>The film: 2 minutes 46 seconds, narrated. Everything in it is drawn from the simulation.</figcaption>
 </figure>
 
 <div class="wide finds" aria-label="The three main results">
@@ -210,7 +219,8 @@ footer .col p{margin-bottom:.8em}
       <div class="big"><span id="dmgPct">0</span>%</div>
       <div style="font:14px var(--sans);color:var(--ink2)"><span id="dmgN">0</span> of 1,409 neurons</div>
       <label for="dmgRange" class="cap" style="display:block;margin-top:18px">Damage level</label>
-      <input id="dmgRange" type="range" min="0" max="10" step="1" value="0" aria-valuetext="0 percent">
+      <div class="auto"><button id="dmgPlay" type="button" aria-label="Pause or play the damage steps">Pause</button>
+      <input id="dmgRange" type="range" min="0" max="10" step="1" value="0" aria-valuetext="0 percent"></div>
       <div class="ticks"><span>0%</span><span>50%</span><span>100%</span></div>
       <div class="tiles">
         <div class="tile" id="tAct"><b>100%</b><span class="cap">Brain activity</span><small>of healthy</small></div>
@@ -307,7 +317,7 @@ footer .col p{margin-bottom:.8em}
   <ul>
     <li><b>It is a fly, not a person.</b> Nothing here describes how any human disease starts, spreads or feels.</li>
     <li><b>It is a pattern, not the disease.</b> I silence output neurons at random. Real motor neuron disease is a slow biological process with causes and stages this model does not contain.</li>
-    <li><b>The brain-to-leg link is a rule I chose.</b> The wiring map stops at the neck. A different rule would give a different walk.</li>
+    <li><b>The brain-to-leg link is a simple rule I set, based on the brain's activity.</b> The wiring map stops at the neck. A different rule would give a different walk. The rule is written out in full in the <a class="repo" href="#">README on GitHub</a>.</li>
     <li><b>The brain model is deliberately simple.</b> No learning, no chemical modulation, no repair. A real brain might adapt. This one cannot.</li>
   </ul>
   <details><summary>More limits</summary>
@@ -391,7 +401,7 @@ var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var tb = $('themeBtn'), root = document.documentElement;
 function label(){ tb.textContent = root.dataset.theme === 'dark' ? 'Light mode' : 'Dark mode'; }
 tb.addEventListener('click', function(){ root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
-  try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {} label(); });
+  try { localStorage.setItem('theme2', root.dataset.theme); } catch (e) {} label(); });
 label();
 
 // reading progress
@@ -408,6 +418,29 @@ else if ('IntersectionObserver' in window) {
   }); }, {threshold:0.25});
   loops.forEach(function(v){ io.observe(v); });
 }
+// run fn(true) when el comes on screen and fn(false) when it leaves
+function onScreen(el, fn, th){
+  if (!('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function(es){ es.forEach(function(e){ fn(e.isIntersecting); }); }, {threshold: th || 0.5}).observe(el);
+}
+// the film starts when you scroll to it and stops when you scroll past. A browser may only allow that with the
+// sound off, so in that case a button offers to turn it on.
+(function(){
+  var fv = $('filmVid'), sb = $('filmSound'), auto = false, stopped = false, seen = false;
+  if (reduce) return;
+  sb.addEventListener('click', function(){ fv.muted = false; sb.hidden = true; var p = fv.play(); if (p && p.catch) p.catch(function(){}); });
+  fv.addEventListener('volumechange', function(){ if (!fv.muted) sb.hidden = true; });
+  fv.addEventListener('pause', function(){ if (seen && !auto && !fv.ended) stopped = true; });   // paused by hand: leave it
+  fv.addEventListener('play', function(){ stopped = false; });
+  onScreen(fv, function(on){
+    seen = on;
+    if (on) {
+      if (stopped || fv.ended || !fv.paused) return;
+      var p = fv.play();
+      if (p && p.catch) p.catch(function(){ fv.muted = true; sb.hidden = false; var q = fv.play(); if (q && q.catch) q.catch(function(){}); });
+    } else if (!fv.paused) { auto = true; fv.pause(); setTimeout(function(){ auto = false; }, 0); }
+  }, 0.6);
+})();
 
 // ---------------------------------------------------------------- charts
 function lineChart(box, keys, cfg){
@@ -427,9 +460,13 @@ function lineChart(box, keys, cfg){
     svg.appendChild(el('text',{x:m.l+6,y:Y(cfg.ref.y)-6,'class':'g-txt','font-size':12},cfg.ref.label));
   }
   var marker=el('line',{y1:m.t,y2:m.t+ph,'class':'g-mark','stroke-width':1,opacity:0}); svg.appendChild(marker);
+  var cid='clip'+(lineChart.n=(lineChart.n||0)+1), defs=el('defs',{}), cp=el('clipPath',{id:cid}), cr=el('rect',{x:m.l-6,y:0,width:reduce?pw+12:0,height:H});
+  cp.appendChild(cr); defs.appendChild(cp); svg.appendChild(defs);
+  var lines=el('g',{'clip-path':'url(#'+cid+')'}); svg.appendChild(lines);
+  var endsG=el('g',{style:'transition:opacity .5s;opacity:'+(reduce?1:0)});
   cfg.series.forEach(function(s){
     var d=s.values.map(function(v,i){return (i?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1);}).join(' ');
-    svg.appendChild(el('path',{d:d,fill:'none',style:'stroke:'+s.color,'stroke-width':2,'stroke-linejoin':'round','stroke-linecap':'round','stroke-dasharray':s.dash||''}));
+    lines.appendChild(el('path',{d:d,fill:'none',style:'stroke:'+s.color,'stroke-width':2,'stroke-linejoin':'round','stroke-linecap':'round','stroke-dasharray':s.dash||''}));
   });
   // direct labels at the line ends, pushed apart where they would collide
   var ends=cfg.series.map(function(s,i){return {i:i,y:Y(s.values[s.values.length-1])};}).sort(function(a,b){return a.y-b.y;});
@@ -438,10 +475,11 @@ function lineChart(box, keys, cfg){
   if(over>0){ends[ends.length-1].y-=over; for(k=ends.length-2;k>=0;k--) if(ends[k+1].y-ends[k].y<34) ends[k].y=ends[k+1].y-34;}
   if(!narrow) ends.forEach(function(e){
     var s=cfg.series[e.i], x=m.l+pw+12;
-    svg.appendChild(el('circle',{cx:x+5,cy:e.y-4,r:5,style:'fill:'+s.color}));
-    svg.appendChild(el('text',{x:x+18,y:e.y,'class':'g-strong','font-size':13,'font-weight':600},s.short));
-    svg.appendChild(el('text',{x:x+18,y:e.y+16,'class':'g-txt','font-size':12},s.values[s.values.length-1].toFixed(0)+'% at full damage'));
+    endsG.appendChild(el('circle',{cx:x+5,cy:e.y-4,r:5,style:'fill:'+s.color}));
+    endsG.appendChild(el('text',{x:x+18,y:e.y,'class':'g-strong','font-size':13,'font-weight':600},s.short));
+    endsG.appendChild(el('text',{x:x+18,y:e.y+16,'class':'g-txt','font-size':12},s.values[s.values.length-1].toFixed(0)+'% at full damage'));
   });
+  svg.appendChild(endsG);
   var cross=el('line',{y1:m.t,y2:m.t+ph,'class':'g-cross','stroke-width':1,opacity:0}); svg.appendChild(cross);
   var dots=cfg.series.map(function(s){var c=el('circle',{r:5,style:'fill:'+s.color,'class':'g-ring','stroke-width':2,opacity:0});svg.appendChild(c);return c;});
   var hit=el('rect',{x:m.l-10,y:m.t,width:pw+20,height:ph,fill:'transparent'}); svg.appendChild(hit);
@@ -460,7 +498,14 @@ function lineChart(box, keys, cfg){
   hit.addEventListener('pointerdown',function(ev){show(at(ev));});
   hit.addEventListener('pointerleave',hide);
   keys.innerHTML=cfg.series.map(function(s){return '<li><i style="background:'+s.color+'"></i>'+s.name+'</li>';}).join('');
-  return {mark:function(i){marker.setAttribute('x1',X(i));marker.setAttribute('x2',X(i));marker.setAttribute('opacity',.9);}};
+  // the lines draw themselves from left to right the first time the chart is on screen
+  var drawn=reduce;
+  function draw(){ if(drawn) return; drawn=true; var t0=null, dur=1800;
+    function step(ts){ if(t0===null) t0=ts; var u=Math.min(1,(ts-t0)/dur), e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;
+      cr.setAttribute('width',(pw+12)*e); if(u<1) requestAnimationFrame(step); else endsG.style.opacity=1; }
+    requestAnimationFrame(step); }
+  onScreen(box,function(on){ if(on) draw(); },0.45);
+  return {mark:function(i){marker.setAttribute('x1',X(i));marker.setAttribute('x2',X(i));marker.setAttribute('opacity',.9);}, draw:draw};
 }
 function table(id, head, rows){
   $(id).innerHTML='<table><thead><tr>'+head.map(function(h){return '<th scope="col">'+h+'</th>';}).join('')+'</tr></thead><tbody>'+
@@ -486,7 +531,7 @@ c2box.addEventListener('toggle',function(){ if(c2box.open&&!c2done){ c2done=true
   aria:'Line chart. As more output neurons are silenced, the signal reaching the left and right legs and the walking speed of the damaged fly all fall from about 100 percent of healthy to zero.',
   series:[{name:'Signal reaching the left legs',short:'Left legs',color:'var(--s1)',values:p100(D.legLeft)},
           {name:'Signal reaching the right legs',short:'Right legs',color:'var(--s2)',values:p100(D.legRight)},
-          {name:'Walking speed',short:'Walking speed',color:'var(--s3)',values:sp}]});
+          {name:'Walking speed',short:'Walking speed',color:'var(--s3)',values:sp}]}).draw();
 }});
 table('t2',['Damage','Left legs','Right legs','Speed, damaged fly (mm/s)','Speed, healthy fly (mm/s)'],
   D.levels.map(function(l,i){return [l+'%',pct(D.legLeft[i]),pct(D.legRight[i]),D.speedDamaged[i].toFixed(1),D.speedHealthy[i].toFixed(1)];}));
@@ -506,8 +551,15 @@ function setDamage(i){
   t.querySelector('small').textContent=o<=D.chance+0.001?'no better than guessing':(o<0.5?'mostly wrong':(o<1?'starting to slip':'named correctly every time'));
   c1.mark(i);
 }
-$('dmgRange').addEventListener('input',function(e){setDamage(+e.target.value);});
-setDamage(0); $('dmgVid').pause();
+// it steps through the damage levels by itself while it is on screen. Pause stops it, and so does moving the slider.
+var dmgOn=!reduce, dmgSeen=false, dmgTimer=null, STEP_MS=2500;
+function dmgLabel(){ $('dmgPlay').textContent=dmgOn?'Pause':'Play'; }
+function dmgTick(){ var r=$('dmgRange'), i=(+r.value+1)%D.levels.length; r.value=i; setDamage(i); }
+function dmgRun(){ clearInterval(dmgTimer); dmgTimer=null; if(dmgOn&&dmgSeen) dmgTimer=setInterval(dmgTick,STEP_MS); }
+$('dmgPlay').addEventListener('click',function(){ dmgOn=!dmgOn; dmgLabel(); if(dmgOn) dmgTick(); dmgRun(); });
+$('dmgRange').addEventListener('input',function(e){ dmgOn=false; dmgLabel(); dmgRun(); setDamage(+e.target.value); });
+onScreen($('explorer'),function(on){ dmgSeen=on; dmgRun(); },0.35);
+setDamage(0); $('dmgVid').pause(); dmgLabel();
 
 // ---------------------------------------------------------------- the two flies
 var wv=$('walkVid'), W=D.walk, nB=W.walk_healthy.left.length, perLevel=D.framesPerLevel/2;
@@ -552,6 +604,16 @@ wv.addEventListener('seeked',update);
 wv.addEventListener('click',function(){$('walkPlay').click();});
 $('walkSeek').addEventListener('input',function(e){ if(wv.duration){wv.currentTime=e.target.value/1000*wv.duration;update();} });
 update();
+(function(){
+  var auto=false, stopped=false, seen=false;
+  if(reduce) return;
+  wv.addEventListener('pause',function(){ if(seen&&!auto&&!wv.ended) stopped=true; });
+  wv.addEventListener('play',function(){ stopped=false; });
+  onScreen(wv,function(on){ seen=on;
+    if(on){ if(!stopped&&!wv.ended&&wv.paused){ var p=wv.play(); if(p&&p.catch)p.catch(function(){}); } }
+    else if(!wv.paused){ auto=true; wv.pause(); setTimeout(function(){auto=false;},0); }
+  },0.5);
+})();
 
 // ---------------------------------------------------------------- sugar and control
 var hz=[D.mn9HealthyHz,D.mn9Hz[4],D.mn9Hz[8]], ex=[D.sugarExtension.sugar_healthy,D.sugarExtension.sugar_40,D.sugarExtension.sugar_80];
