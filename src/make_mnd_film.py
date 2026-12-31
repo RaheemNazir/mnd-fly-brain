@@ -710,7 +710,7 @@ class Film:
             card = crop.resize((bw, bh), Image.LANCZOS)
             if a < 1:
                 card = Image.eval(card, lambda v: int(v * a))
-            x0, y0 = (self.W - bw) // 2, 90 if self.land else 150
+            x0, y0 = (self.W - bw) // 2, 90 if self.land else 330
             im.paste(card, (x0, y0))
             ly.dr.rectangle((x0 - 1, y0 - 1, x0 + bw, y0 + bh), outline=(255, 255, 255, int(70 * a)), width=1)
         self.title(ly, 'Open to everyone', (url.replace('https://', '').upper() + ' \u00b7 METHOD \u00b7 CODE \u00b7 DATA') if url
@@ -760,7 +760,8 @@ class Film:
         return self.finish(c, ly)
 
     def thumbnail(self, out):
-        """A still for the video's cover: the half-silenced brain, still firing, with the title."""
+        """A still for the video's cover: the half-silenced brain, still firing, above the fly that has stopped."""
+        import imageio_ffmpeg
         self.tr = self.zero.clone()
         d = torch.from_numpy(self.dmg_m[5]).to(self.dev)
         for i in range(60):
@@ -768,25 +769,56 @@ class Film:
         self.set_cam(0, yaw=-0.42, pitch=0.2)
         c = self.canvas()
         if self.land:
-            box, z = (560, 0, 1360, self.H), 1.02
+            box, z = (600, -150, 1800, 1080), 0.93
+            fw, fx, fy = 640, 1180, 716
         else:
-            box, z = (0, 330, self.W, 900), 1.0
-        self.brain(c, box, trace=self.tr, hl=self.out_mask, dmg=d, zoom=z, hl_gain=3.4, dmg_gain=2.0, feather=90, exposure=1.3)
+            box, z = (0, 150, self.W, 720), 1.06
+            fw, fx, fy = 520, 280, 800
+        # drawn on a larger sheet so the brain can run off the edge of the cover
+        pad = 500
+        big = torch.zeros((self.H + 2 * pad, self.W + 2 * pad, 3), device=self.dev)
+        self.brain(big, (box[0] + pad, box[1] + pad, box[2], box[3]), trace=self.tr, hl=self.out_mask, dmg=d, zoom=z,
+                   hl_gain=3.6, dmg_gain=2.0, exposure=1.45)
+        c = big[pad:pad + self.H, pad:pad + self.W]
+        im = self.to_pil(c)
+        # the fly driven by the damaged brain, at the moment it has stopped
+        clip = ROOT / 'work' / 'body' / 'walk_damaged.mp4'
+        if clip.exists():
+            gen = imageio_ffmpeg.read_frames(str(clip))
+            size = next(gen)['size']
+            raw = None
+            for raw in gen:
+                pass
+            fly = Image.frombytes('RGB', size, raw)
+            fh = int(fw * size[1] / size[0])
+            fly = fly.resize((fw, fh), Image.LANCZOS)
+            yy, xx = np.mgrid[0:fh, 0:fw]
+            r = np.sqrt(((xx - fw / 2) / (fw / 2)) ** 2 + ((yy - fh * 0.52) / (fh / 2)) ** 2)
+            m = np.clip((1.0 - r) / 0.45, 0, 1) ** 1.3 * 0.82
+            im.paste(fly, (fx, fy), Image.fromarray((m * 255).astype(np.uint8), 'L'))
         ly = Layer((self.W, self.H))
+        # the cut between them: a line that leaves the brain and does not arrive
+        cx = fx + fw // 2
+        y0, y1 = fy - (70 if self.land else 56), fy + (40 if self.land else 30)
+        for k, yv in enumerate(range(y0, y1, 9)):
+            al = int(230 * max(0.0, 1 - k / ((y1 - y0) / 9 * 0.62)))
+            if al > 0:
+                ly.dr.line((cx, yv, cx, yv + 4), fill=CORAL + (al,), width=3)
+        ly.spaced(cx + 22, y0 + 4, 'SIGNAL LOST', font('semi', 22 if self.land else 19), CORAL, 1.0, sp=5, align='l')
         if self.land:
-            x, y = 96, 300
+            x, y = 90, 214
             for k, wd_ in enumerate(('MOTOR', 'NEURON', 'DISEASE')):
-                ly.spaced(x, y + k * 118, wd_, font('serif', 112), INK, 1.0, sp=14, align='l')
-            ly.text((x, y + 376), 'The brain still fires.', font('italic', 56), INK)
-            ly.text((x, y + 444), 'The body never hears it.', font('italic', 56), CORAL)
-            ly.spaced(x, y + 540, 'A DAMAGE PATTERN \u00b7 SIMULATED IN A FRUIT FLY\u2019S BRAIN', font('semi', 20), DIM, 1.0, sp=4, align='l')
+                ly.spaced(x, y + k * 136, wd_, font('serif', 132), INK, 1.0, sp=14, align='l')
+            ly.text((x, y + 440), 'The brain still fires.', font('italic', 66), INK)
+            ly.text((x, y + 520), 'The body never hears it.', font('italic', 66), CORAL)
+            ly.spaced(x, y + 636, 'SIMULATED IN A FRUIT FLY\u2019S BRAIN', font('semi', 24), DIM, 1.0, sp=5, align='l')
         else:
-            ly.spaced(self.W / 2 + 7, 90, 'MOTOR NEURON', font('serif', 88), INK, 1.0, sp=14)
-            ly.spaced(self.W / 2 + 7, 196, 'DISEASE', font('serif', 88), INK, 1.0, sp=14)
-            ly.text((self.W / 2, 1090), 'The brain still fires.', font('italic', 58), INK, anchor='ma')
-            ly.text((self.W / 2, 1160), 'The body never hears it.', font('italic', 58), CORAL, anchor='ma')
-            ly.spaced(self.W / 2, 1262, 'A DAMAGE PATTERN \u00b7 SIMULATED IN A FRUIT FLY\u2019S BRAIN', font('semi', 17), DIM, 1.0, sp=3)
-        im = self.finish(c, ly)
+            ly.spaced(self.W / 2 + 7, 60, 'MOTOR NEURON', font('serif', 96), INK, 1.0, sp=12)
+            ly.spaced(self.W / 2 + 7, 172, 'DISEASE', font('serif', 96), INK, 1.0, sp=12)
+            ly.text((self.W / 2, 1108), 'The brain still fires.', font('italic', 64), INK, anchor='ma')
+            ly.text((self.W / 2, 1184), 'The body never hears it.', font('italic', 64), CORAL, anchor='ma')
+            ly.spaced(self.W / 2, 1288, 'SIMULATED IN A FRUIT FLY\u2019S BRAIN', font('semi', 19), DIM, 1.0, sp=4)
+        im = ly.onto(im)
         im.save(out)
         print('wrote', out)
 
