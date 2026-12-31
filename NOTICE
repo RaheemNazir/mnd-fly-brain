@@ -1,0 +1,38 @@
+Motor neuron disease: its damage pattern, simulated in a fruit fly's brain
+Copyright 2026 Abdul Raheem Nazir
+
+The code in src/ and site/ is licensed under the Apache License 2.0 (see LICENSE).
+The result tables, charts, films and text in results/ and site/ are offered under CC BY 4.0,
+with the attributions below.
+
+This project includes or is derived from the following third-party works. None of the raw
+data and none of the third-party code is copied into this repository. Download them from
+their own sources (see README.md).
+
+- FlyWire connectome, version 783 (Dorkenwald et al. 2024, Nature; Zenodo record 10676866).
+  Licensed under CC BY 4.0. The tables in results/data/ are derived from it.
+- FlyWire neuron annotations (Schlegel et al. 2024, Nature; github.com/flyconnectome/flywire_annotations).
+  The repository states no licence and asks to be cited. The FlyWire terms of service place
+  community annotations under CC BY-NC 4.0. The neuron ID lists in results/data/populations/
+  are derived from these annotations. If you plan any commercial use, check the terms with
+  the FlyWire team first.
+- Neurotransmitter predictions: Eckstein et al. 2024, Cell (distributed with the FlyWire data).
+- Drosophila brain model (Shiu et al. 2024, Nature; github.com/philshiu/Drosophila_brain_model).
+  MIT License, Copyright (c) 2023 Philip Shiu and Nico Spiller. The simulation engine in
+  src/engine.py is a new implementation of that model and is checked against it.
+- NeuroMechFly body model through the flygym package (Lobato-Rios et al. 2022 and
+  Wang-Chen et al. 2024, Nature Methods; github.com/NeLy-EPFL/flygym). Apache License 2.0,
+  Copyright 2023-2026 The NeuroMechFly v2 Authors. The fly shown in the films is rendered from
+  that model. The model files themselves are not included here.
+- MuJoCo physics engine (Google DeepMind). Apache License 2.0.
+- Kokoro text-to-speech model (hexgrad/Kokoro-82M, Apache License 2.0), run with kokoro-onnx (MIT).
+  The narrator in the film is a computer-generated voice made with it. The model is not included here.
+- StrokeSim (github.com/UditAkhourii/StrokeSim). MIT License. Only the idea of comparing
+  damage with size-matched random controls is taken from it. No code is used.
+
+This project is independent. It is not affiliated with or endorsed by FlyWire, the authors of
+the brain model, or the authors of NeuroMechFly.
+
+This is a computational model using insect neural wiring. It demonstrates how different damage
+patterns affect network function. It is not a clinical tool and does not make claims about
+human disease progression.

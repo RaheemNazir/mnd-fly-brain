@@ -1,0 +1,1205 @@
+pattern,stimulus,region,region_name,healthy_spikes_per_s,active_when_healthy,first_level_lost_50pct,first_level_gained_200pct,first_level_recruited,ratio_at_20,ratio_at_50,ratio_at_80,ratio_at_100
+dopamine,taste_sugar,AL,antennal lobe (smell),0.0,False,,,,,,,
+dopamine,taste_sugar,AME,accessory medulla,0.0,False,,,,,,,
+dopamine,taste_sugar,AMMC,antennal mechanosensory and motor centre,0.0,False,,,,,,,
+dopamine,taste_sugar,AOTU,anterior optic tubercle,0.0,False,,,,,,,
+dopamine,taste_sugar,ATL,antler,0.0,False,,,,,,,
+dopamine,taste_sugar,AVLP,anterior ventrolateral protocerebrum,0.0,False,,,,,,,
+dopamine,taste_sugar,BU,bulb,0.0,False,,,,,,,
+dopamine,taste_sugar,CAN,cantle,0.0,False,,,,,,,
+dopamine,taste_sugar,CRE,crepine,0.0,False,,,,,,,
+dopamine,taste_sugar,EB,ellipsoid body (heading),0.0,False,,,,,,,
+dopamine,taste_sugar,EPA,epaulette,0.0,False,,,,,,,
+dopamine,taste_sugar,FB,fan-shaped body (navigation),0.0,False,,,,,,,
+dopamine,taste_sugar,FLA,flange,0.0,False,,,,,,,
+dopamine,taste_sugar,GA,gall,0.0,False,,,,,,,
+dopamine,taste_sugar,GNG,"gnathal ganglia (taste, feeding, motor output)",5147.5,True,,,,0.9670000076293945,1.059000015258789,0.9860000014305115,0.9710000157356262
+dopamine,taste_sugar,GOR,gorget,0.0,False,,,,,,,
+dopamine,taste_sugar,IB,inferior bridge,0.0,False,,,,,,,
+dopamine,taste_sugar,ICL,inferior clamp,0.0,False,,,,,,,
+dopamine,taste_sugar,IPS,inferior posterior slope (steering),3.4666667,False,,,,1.1540000438690186,2.0190000534057617,0.5770000219345093,1.25
+dopamine,taste_sugar,LA,lamina (vision),0.0,False,,,,,,,
+dopamine,taste_sugar,LAL,lateral accessory lobe (steering),3.2,False,,,,0.10400000214576721,0.31200000643730164,0.9380000233650208,0.625
+dopamine,taste_sugar,LH,lateral horn (innate smell),0.0,False,,,,,,,
+dopamine,taste_sugar,LO,lobula (vision),1.6,False,,,,1.25,2.2920000553131104,0.625,1.4579999446868896
+dopamine,taste_sugar,LOP,lobula plate (motion vision),0.0,False,,,,,,,
+dopamine,taste_sugar,MB_CA,mushroom body calyx (memory input),0.0,False,,,,,,,
+dopamine,taste_sugar,MB_ML,mushroom body medial lobe (memory),0.0,False,,,,,,,
+dopamine,taste_sugar,MB_PED,mushroom body pedunculus,0.0,False,,,,,,,
+dopamine,taste_sugar,MB_VL,mushroom body vertical lobe (memory),0.0,False,,,,,,,
+dopamine,taste_sugar,ME,medulla (vision),0.0,False,,,,,,,
+dopamine,taste_sugar,NO,noduli,0.0,False,,,,,,,
+dopamine,taste_sugar,OCG,ocellar ganglion,0.0,False,,,,,,,
+dopamine,taste_sugar,PB,protocerebral bridge,0.0,False,,,,,,,
+dopamine,taste_sugar,PLP,posterior lateral protocerebrum,0.0,False,,,,,,,
+dopamine,taste_sugar,PRW,"prow (taste, feeding)",282.23334,True,,,,0.9639999866485596,1.0329999923706055,1.0720000267028809,0.9700000286102295
+dopamine,taste_sugar,PVLP,posterior ventrolateral protocerebrum,0.0,False,,,,,,,
+dopamine,taste_sugar,SAD,"saddle (antennal touch, hearing)",0.0,False,,,,,,,
+dopamine,taste_sugar,SCL,superior clamp,0.0,False,,,,,,,
+dopamine,taste_sugar,SIP,superior intermediate protocerebrum,0.0,False,,,,,,,
+dopamine,taste_sugar,SLP,superior lateral protocerebrum,0.0,False,,,,,,,
+dopamine,taste_sugar,SMP,superior medial protocerebrum,1.4333333,False,,,,1.628000020980835,0.9300000071525574,1.628000020980835,1.3949999809265137
+dopamine,taste_sugar,SPS,superior posterior slope (steering),12.533334,False,,,,1.0640000104904175,1.5160000324249268,1.090000033378601,1.1169999837875366
+dopamine,taste_sugar,VES,vest,4.233333,False,,,,0.9449999928474426,0.9449999928474426,1.180999994277954,0.7870000004768372
+dopamine,taste_sugar,WED,wedge,0.0,False,,,,,,,
+dopamine,taste_water,AL,antennal lobe (smell),0.0,False,,,,,,,
+dopamine,taste_water,AME,accessory medulla,0.0,False,,,,,,,
+dopamine,taste_water,AMMC,antennal mechanosensory and motor centre,0.0,False,,,,,,,
+dopamine,taste_water,AOTU,anterior optic tubercle,0.0,False,,,,,,,
+dopamine,taste_water,ATL,antler,0.0,False,,,,,,,
+dopamine,taste_water,AVLP,anterior ventrolateral protocerebrum,0.0,False,,,,,,,
+dopamine,taste_water,BU,bulb,0.0,False,,,,,,,
+dopamine,taste_water,CAN,cantle,0.0,False,,,,,,,
+dopamine,taste_water,CRE,crepine,0.0,False,,,,,,,
+dopamine,taste_water,EB,ellipsoid body (heading),0.0,False,,,,,,,
+dopamine,taste_water,EPA,epaulette,0.0,False,,,,,,,
+dopamine,taste_water,FB,fan-shaped body (navigation),0.0,False,,,,,,,
+dopamine,taste_water,FLA,flange,0.0,False,,,,,,,
+dopamine,taste_water,GA,gall,0.0,False,,,,,,,
+dopamine,taste_water,GNG,"gnathal ganglia (taste, feeding, motor output)",851.73334,True,,,,1.003999948501587,0.9850000143051147,0.9800000190734863,1.0420000553131104
+dopamine,taste_water,GOR,gorget,0.0,False,,,,,,,
+dopamine,taste_water,IB,inferior bridge,0.0,False,,,,,,,
+dopamine,taste_water,ICL,inferior clamp,0.06666667,False,,,,0.0,0.0,0.0,0.0
+dopamine,taste_water,IPS,inferior posterior slope (steering),0.0,False,,,,,,,
+dopamine,taste_water,LA,lamina (vision),0.0,False,,,,,,,
+dopamine,taste_water,LAL,lateral accessory lobe (steering),0.0,False,,,,,,,
+dopamine,taste_water,LH,lateral horn (innate smell),179.33333,True,,,,1.0069999694824219,0.9649999737739563,0.9810000061988831,1.0260000228881836
+dopamine,taste_water,LO,lobula (vision),0.0,False,,,,,,,
+dopamine,taste_water,LOP,lobula plate (motion vision),0.0,False,,,,,,,
+dopamine,taste_water,MB_CA,mushroom body calyx (memory input),0.0,False,,,,,,,
+dopamine,taste_water,MB_ML,mushroom body medial lobe (memory),0.0,False,,,,,,,
+dopamine,taste_water,MB_PED,mushroom body pedunculus,0.0,False,,,,,,,
+dopamine,taste_water,MB_VL,mushroom body vertical lobe (memory),0.0,False,,,,,,,
+dopamine,taste_water,ME,medulla (vision),0.0,False,,,,,,,
+dopamine,taste_water,NO,noduli,0.0,False,,,,,,,
+dopamine,taste_water,OCG,ocellar ganglion,0.0,False,,,,,,,
+dopamine,taste_water,PB,protocerebral bridge,0.0,False,,,,,,,
+dopamine,taste_water,PLP,posterior lateral protocerebrum,0.0,False,,,,,,,
+dopamine,taste_water,PRW,"prow (taste, feeding)",43.8,True,,,,0.9589999914169312,0.9589999914169312,0.9670000076293945,1.0199999809265137
+dopamine,taste_water,PVLP,posterior ventrolateral protocerebrum,0.0,False,,,,,,,
+dopamine,taste_water,SAD,"saddle (antennal touch, hearing)",0.0,False,,,,,,,
+dopamine,taste_water,SCL,superior clamp,76.9,True,,,,1.031999945640564,0.9580000042915344,0.996999979019165,1.0529999732971191
+dopamine,taste_water,SIP,superior intermediate protocerebrum,0.0,False,,,,,,,
+dopamine,taste_water,SLP,superior lateral protocerebrum,16.433332,False,,,,1.0140000581741333,1.1360000371932983,1.0140000581741333,0.9330000281333923
+dopamine,taste_water,SMP,superior medial protocerebrum,0.0,False,,,,,,,
+dopamine,taste_water,SPS,superior posterior slope (steering),0.0,False,,,,,,,
+dopamine,taste_water,VES,vest,0.0,False,,,,,,,
+dopamine,taste_water,WED,wedge,0.0,False,,,,,,,
+dopamine,touch,AL,antennal lobe (smell),52.366665,True,,,,1.00600004196167,0.9990000128746033,0.9869999885559082,0.9739999771118164
+dopamine,touch,AME,accessory medulla,0.0,False,,,,,,,
+dopamine,touch,AMMC,antennal mechanosensory and motor centre,5.6,False,,,,1.0119999647140503,0.8330000042915344,0.9520000219345093,1.13100004196167
+dopamine,touch,AOTU,anterior optic tubercle,0.0,False,,,,,,,
+dopamine,touch,ATL,antler,0.0,False,,,,,,,
+dopamine,touch,AVLP,anterior ventrolateral protocerebrum,95.26667,True,,,,0.9340000152587891,0.8640000224113464,0.902999997138977,0.8889999985694885
+dopamine,touch,BU,bulb,0.0,False,,,,,,,
+dopamine,touch,CAN,cantle,0.0,False,,,,,,,
+dopamine,touch,CRE,crepine,0.0,False,,,,,,,
+dopamine,touch,EB,ellipsoid body (heading),0.0,False,,,,,,,
+dopamine,touch,EPA,epaulette,0.0,False,,,,,,,
+dopamine,touch,FB,fan-shaped body (navigation),0.0,False,,,,,,,
+dopamine,touch,FLA,flange,0.0,False,,,,,,,
+dopamine,touch,GA,gall,0.0,False,,,,,,,
+dopamine,touch,GNG,"gnathal ganglia (taste, feeding, motor output)",595.86664,True,,,,0.9950000047683716,0.9290000200271606,0.8939999938011169,0.8980000019073486
+dopamine,touch,GOR,gorget,0.0,False,,,,,,,
+dopamine,touch,IB,inferior bridge,0.0,False,,,,,,,
+dopamine,touch,ICL,inferior clamp,4.5666666,False,,,,0.8029999732971191,0.8759999871253967,0.7300000190734863,0.9490000009536743
+dopamine,touch,IPS,inferior posterior slope (steering),118.4,True,,,,1.0670000314712524,0.996999979019165,0.9570000171661377,0.9850000143051147
+dopamine,touch,LA,lamina (vision),0.0,False,,,,,,,
+dopamine,touch,LAL,lateral accessory lobe (steering),0.13333334,False,,,,2.5,0.0,0.0,0.0
+dopamine,touch,LH,lateral horn (innate smell),0.0,False,,,,,,,
+dopamine,touch,LO,lobula (vision),0.6333333,False,,,,2.1050000190734863,1.0529999732971191,0.5260000228881836,2.1050000190734863
+dopamine,touch,LOP,lobula plate (motion vision),0.0,False,,,,,,,
+dopamine,touch,MB_CA,mushroom body calyx (memory input),0.0,False,,,,,,,
+dopamine,touch,MB_ML,mushroom body medial lobe (memory),0.0,False,,,,,,,
+dopamine,touch,MB_PED,mushroom body pedunculus,0.0,False,,,,,,,
+dopamine,touch,MB_VL,mushroom body vertical lobe (memory),0.0,False,,,,,,,
+dopamine,touch,ME,medulla (vision),107.8,True,,,,0.9929999709129333,1.0390000343322754,1.0140000581741333,0.8939999938011169
+dopamine,touch,NO,noduli,0.0,False,,,,,,,
+dopamine,touch,OCG,ocellar ganglion,0.0,False,,,,,,,
+dopamine,touch,PB,protocerebral bridge,0.0,False,,,,,,,
+dopamine,touch,PLP,posterior lateral protocerebrum,3.3666666,False,,,,0.890999972820282,0.890999972820282,0.3959999978542328,0.1979999989271164
+dopamine,touch,PRW,"prow (taste, feeding)",0.0,False,,,,,,,
+dopamine,touch,PVLP,posterior ventrolateral protocerebrum,57.2,True,,,,1.0609999895095825,0.949999988079071,0.996999979019165,0.9620000123977661
+dopamine,touch,SAD,"saddle (antennal touch, hearing)",1750.1666,True,,,,0.9959999918937683,1.003999948501587,1.0099999904632568,0.9959999918937683
+dopamine,touch,SCL,superior clamp,0.0,False,,,,,,,
+dopamine,touch,SIP,superior intermediate protocerebrum,0.0,False,,,,,,,
+dopamine,touch,SLP,superior lateral protocerebrum,0.0,False,,,,,,,
+dopamine,touch,SMP,superior medial protocerebrum,0.16666667,False,,,,2.0,0.0,0.0,0.0
+dopamine,touch,SPS,superior posterior slope (steering),125.066666,True,,,,1.0130000114440918,1.0149999856948853,0.9509999752044678,1.0069999694824219
+dopamine,touch,VES,vest,66.166664,True,,,,1.0429999828338623,0.9169999957084656,0.8820000290870667,0.8920000195503235
+dopamine,touch,WED,wedge,205.36667,True,,,,0.996999979019165,0.949999988079071,1.0130000114440918,0.9750000238418579
+dopamine,smell,AL,antennal lobe (smell),77543.93,True,,,,0.9679999947547913,0.921999990940094,0.8870000243186951,0.8650000095367432
+dopamine,smell,AME,accessory medulla,16.333334,False,,,,0.8569999933242798,0.6729999780654907,0.49000000953674316,0.20399999618530273
+dopamine,smell,AMMC,antennal mechanosensory and motor centre,20.166666,True,,,,0.9750000238418579,1.0080000162124634,0.8759999871253967,0.8759999871253967
+dopamine,smell,AOTU,anterior optic tubercle,263.16666,True,,,,0.9789999723434448,0.9419999718666077,0.9010000228881836,0.8550000190734863
+dopamine,smell,ATL,antler,1037.9,True,,,,0.8730000257492065,0.7829999923706055,0.7080000042915344,0.6959999799728394
+dopamine,smell,AVLP,anterior ventrolateral protocerebrum,3887.2666,True,,,,0.9589999914169312,0.8820000290870667,0.8460000157356262,0.8230000138282776
+dopamine,smell,BU,bulb,0.0,False,,,,,,,
+dopamine,smell,CAN,cantle,0.0,False,,,,,,,
+dopamine,smell,CRE,crepine,11031.866,True,,,,0.8849999904632568,0.765999972820282,0.6650000214576721,0.6159999966621399
+dopamine,smell,EB,ellipsoid body (heading),0.0,False,,,,,,,
+dopamine,smell,EPA,epaulette,0.0,False,,,,,,,
+dopamine,smell,FB,fan-shaped body (navigation),734.4667,True,0.5,,,0.7110000252723694,0.4300000071525574,0.14300000667572021,0.08900000154972076
+dopamine,smell,FLA,flange,18.9,False,,,,0.8640000224113464,0.7409999966621399,0.4059999883174896,0.31700000166893005
+dopamine,smell,GA,gall,0.0,False,,,,,,,
+dopamine,smell,GNG,"gnathal ganglia (taste, feeding, motor output)",4203.967,True,,,,0.9580000042915344,0.9309999942779541,0.8960000276565552,0.8600000143051147
+dopamine,smell,GOR,gorget,22.833334,True,,,,0.8610000014305115,0.8759999871253967,0.8029999732971191,0.7300000190734863
+dopamine,smell,IB,inferior bridge,386.26666,True,,,,0.8799999952316284,0.7400000095367432,0.6079999804496765,0.6010000109672546
+dopamine,smell,ICL,inferior clamp,259.13333,True,,,,0.9660000205039978,0.9290000200271606,0.8489999771118164,0.8579999804496765
+dopamine,smell,IPS,inferior posterior slope (steering),478.96667,True,,,,1.0080000162124634,0.9829999804496765,0.9670000076293945,0.953000009059906
+dopamine,smell,LA,lamina (vision),0.8666667,False,,,,0.0,1.1540000438690186,0.0,0.0
+dopamine,smell,LAL,lateral accessory lobe (steering),5068.6,True,,,,0.9580000042915344,0.9070000052452087,0.8510000109672546,0.8330000042915344
+dopamine,smell,LH,lateral horn (innate smell),107459.87,True,,,,0.9739999771118164,0.9340000152587891,0.8989999890327454,0.878000020980835
+dopamine,smell,LO,lobula (vision),506.6,True,,,,0.9779999852180481,0.9190000295639038,0.8840000033378601,0.8259999752044678
+dopamine,smell,LOP,lobula plate (motion vision),1.8,False,,,,0.1850000023841858,0.5559999942779541,0.1850000023841858,0.3700000047683716
+dopamine,smell,MB_CA,mushroom body calyx (memory input),55496.566,True,,,,0.9319999814033508,0.8379999995231628,0.7590000033378601,0.7149999737739563
+dopamine,smell,MB_ML,mushroom body medial lobe (memory),83747.8,True,,,,0.8899999856948853,0.7450000047683716,0.6299999952316284,0.5680000185966492
+dopamine,smell,MB_PED,mushroom body pedunculus,1465.7,True,0.8,,,0.9049999713897705,0.652999997138977,0.4819999933242798,0.3970000147819519
+dopamine,smell,MB_VL,mushroom body vertical lobe (memory),5988.2666,True,,,,0.8059999942779541,0.6690000295639038,0.5770000219345093,0.5260000228881836
+dopamine,smell,ME,medulla (vision),915.9,True,,,,0.8769999742507935,0.7409999966621399,0.6259999871253967,0.5249999761581421
+dopamine,smell,NO,noduli,0.0,False,,,,,,,
+dopamine,smell,OCG,ocellar ganglion,0.0,False,,,,,,,
+dopamine,smell,PB,protocerebral bridge,0.0,False,,,,,,,
+dopamine,smell,PLP,posterior lateral protocerebrum,8701.066,True,,,,0.9769999980926514,0.9399999976158142,0.9049999713897705,0.8859999775886536
+dopamine,smell,PRW,"prow (taste, feeding)",201.36667,True,,,,0.7960000038146973,0.6589999794960022,0.5509999990463257,0.5049999952316284
+dopamine,smell,PVLP,posterior ventrolateral protocerebrum,1184.1333,True,,,,0.9879999756813049,0.968999981880188,0.9440000057220459,0.9169999957084656
+dopamine,smell,SAD,"saddle (antennal touch, hearing)",248.36667,True,,,,0.9729999899864197,0.9430000185966492,0.8899999856948853,0.8550000190734863
+dopamine,smell,SCL,superior clamp,720.93335,True,,,,0.9269999861717224,0.8399999737739563,0.7540000081062317,0.718999981880188
+dopamine,smell,SIP,superior intermediate protocerebrum,2641.5334,True,,,,0.8970000147819519,0.8019999861717224,0.718999981880188,0.6690000295639038
+dopamine,smell,SLP,superior lateral protocerebrum,23861.133,True,,,,0.9549999833106995,0.8920000195503235,0.8389999866485596,0.8059999942779541
+dopamine,smell,SMP,superior medial protocerebrum,13133.533,True,,,,0.8899999856948853,0.7770000100135803,0.6819999814033508,0.621999979019165
+dopamine,smell,SPS,superior posterior slope (steering),2244.7,True,,,,0.9700000286102295,0.9599999785423279,0.9259999990463257,0.8980000019073486
+dopamine,smell,VES,vest,2580.0,True,,,,0.9670000076293945,0.9399999976158142,0.8970000147819519,0.871999979019165
+dopamine,smell,WED,wedge,593.3333,True,,,,0.9919999837875366,0.9829999804496765,0.9739999771118164,0.9710000157356262
+dopamine,vision,AL,antennal lobe (smell),0.0,False,,,,,,,
+dopamine,vision,AME,accessory medulla,0.0,False,,,,,,,
+dopamine,vision,AMMC,antennal mechanosensory and motor centre,0.0,False,,,,,,,
+dopamine,vision,AOTU,anterior optic tubercle,0.0,False,,,,,,,
+dopamine,vision,ATL,antler,0.0,False,,,,,,,
+dopamine,vision,AVLP,anterior ventrolateral protocerebrum,0.0,False,,,,,,,
+dopamine,vision,BU,bulb,0.0,False,,,,,,,
+dopamine,vision,CAN,cantle,0.0,False,,,,,,,
+dopamine,vision,CRE,crepine,0.0,False,,,,,,,
+dopamine,vision,EB,ellipsoid body (heading),0.0,False,,,,,,,
+dopamine,vision,EPA,epaulette,0.0,False,,,,,,,
+dopamine,vision,FB,fan-shaped body (navigation),0.0,False,,,,,,,
+dopamine,vision,FLA,flange,0.0,False,,,,,,,
+dopamine,vision,GA,gall,0.0,False,,,,,,,
+dopamine,vision,GNG,"gnathal ganglia (taste, feeding, motor output)",4.4666667,False,,,,0.5220000147819519,1.11899995803833,0.8960000276565552,0.8960000276565552
+dopamine,vision,GOR,gorget,0.0,False,,,,,,,
+dopamine,vision,IB,inferior bridge,0.0,False,,,,,,,
+dopamine,vision,ICL,inferior clamp,0.0,False,,,,,,,
+dopamine,vision,IPS,inferior posterior slope (steering),828.9667,True,,,,0.9929999709129333,1.0130000114440918,1.00600004196167,0.9959999918937683
+dopamine,vision,LA,lamina (vision),19632.1,True,,,,1.0019999742507935,0.9940000176429749,0.996999979019165,0.9929999709129333
+dopamine,vision,LAL,lateral accessory lobe (steering),0.0,False,,,,,,,
+dopamine,vision,LH,lateral horn (innate smell),0.0,False,,,,,,,
+dopamine,vision,LO,lobula (vision),49.0,True,,,,1.0,1.0479999780654907,1.0069999694824219,1.0479999780654907
+dopamine,vision,LOP,lobula plate (motion vision),0.0,False,,,,,,,
+dopamine,vision,MB_CA,mushroom body calyx (memory input),0.0,False,,,,,,,
+dopamine,vision,MB_ML,mushroom body medial lobe (memory),0.0,False,,,,,,,
+dopamine,vision,MB_PED,mushroom body pedunculus,0.0,False,,,,,,,
+dopamine,vision,MB_VL,mushroom body vertical lobe (memory),0.0,False,,,,,,,
+dopamine,vision,ME,medulla (vision),22355.934,True,,,,1.003000020980835,1.003999948501587,0.9980000257492065,0.9990000128746033
+dopamine,vision,NO,noduli,0.0,False,,,,,,,
+dopamine,vision,OCG,ocellar ganglion,128.83333,True,,,,0.9990000128746033,0.9940000176429749,1.003999948501587,1.0190000534057617
+dopamine,vision,PB,protocerebral bridge,0.0,False,,,,,,,
+dopamine,vision,PLP,posterior lateral protocerebrum,8.766666,False,,,,0.9129999876022339,0.875,0.875,1.065000057220459
+dopamine,vision,PRW,"prow (taste, feeding)",0.0,False,,,,,,,
+dopamine,vision,PVLP,posterior ventrolateral protocerebrum,0.0,False,,,,,,,
+dopamine,vision,SAD,"saddle (antennal touch, hearing)",0.0,False,,,,,,,
+dopamine,vision,SCL,superior clamp,0.0,False,,,,,,,
+dopamine,vision,SIP,superior intermediate protocerebrum,0.0,False,,,,,,,
+dopamine,vision,SLP,superior lateral protocerebrum,0.0,False,,,,,,,
+dopamine,vision,SMP,superior medial protocerebrum,0.0,False,,,,,,,
+dopamine,vision,SPS,superior posterior slope (steering),547.3,True,,,,0.9990000128746033,0.9990000128746033,0.9990000128746033,0.9990000128746033
+dopamine,vision,VES,vest,0.0,False,,,,,,,
+dopamine,vision,WED,wedge,0.0,False,,,,,,,
+dopamine,ocelli,AL,antennal lobe (smell),0.0,False,,,,,,,
+dopamine,ocelli,AME,accessory medulla,0.0,False,,,,,,,
+dopamine,ocelli,AMMC,antennal mechanosensory and motor centre,3.1666667,False,,,,0.6320000290870667,0.5260000228881836,1.0529999732971191,0.9470000267028809
+dopamine,ocelli,AOTU,anterior optic tubercle,0.0,False,,,,,,,
+dopamine,ocelli,ATL,antler,0.0,False,,,,,,,
+dopamine,ocelli,AVLP,anterior ventrolateral protocerebrum,6.1,False,,,,0.7099999785423279,0.0,0.0,0.0
+dopamine,ocelli,BU,bulb,0.0,False,,,,,,,
+dopamine,ocelli,CAN,cantle,0.0,False,,,,,,,
+dopamine,ocelli,CRE,crepine,0.0,False,,,,,,,
+dopamine,ocelli,EB,ellipsoid body (heading),0.0,False,,,,,,,
+dopamine,ocelli,EPA,epaulette,0.0,False,,,,,,,
+dopamine,ocelli,FB,fan-shaped body (navigation),0.0,False,,,,,,,
+dopamine,ocelli,FLA,flange,0.0,False,,,,,,,
+dopamine,ocelli,GA,gall,0.0,False,,,,,,,
+dopamine,ocelli,GNG,"gnathal ganglia (taste, feeding, motor output)",61.9,True,,,,0.9259999990463257,0.9419999718666077,1.0019999742507935,0.953000009059906
+dopamine,ocelli,GOR,gorget,0.16666667,False,,,,4.0,2.0,2.0,0.0
+dopamine,ocelli,IB,inferior bridge,0.0,False,,,,,,,
+dopamine,ocelli,ICL,inferior clamp,4.1666665,False,,,,0.7200000286102295,0.800000011920929,0.9599999785423279,1.0399999618530273
+dopamine,ocelli,IPS,inferior posterior slope (steering),323.96667,True,,,,0.9599999785423279,0.9539999961853027,1.0119999647140503,1.0329999923706055
+dopamine,ocelli,LA,lamina (vision),0.0,False,,,,,,,
+dopamine,ocelli,LAL,lateral accessory lobe (steering),0.13333334,False,,,,0.0,0.0,0.0,0.0
+dopamine,ocelli,LH,lateral horn (innate smell),0.0,False,,,,,,,
+dopamine,ocelli,LO,lobula (vision),101.4,True,,,,1.0119999647140503,1.0420000553131104,0.9660000205039978,1.0520000457763672
+dopamine,ocelli,LOP,lobula plate (motion vision),0.0,False,,,,,,,
+dopamine,ocelli,MB_CA,mushroom body calyx (memory input),0.0,False,,,,,,,
+dopamine,ocelli,MB_ML,mushroom body medial lobe (memory),0.0,False,,,,,,,
+dopamine,ocelli,MB_PED,mushroom body pedunculus,0.0,False,,,,,,,
+dopamine,ocelli,MB_VL,mushroom body vertical lobe (memory),0.0,False,,,,,,,
+dopamine,ocelli,ME,medulla (vision),108.066666,True,,,,0.9779999852180481,0.9649999737739563,0.9929999709129333,1.0299999713897705
+dopamine,ocelli,NO,noduli,0.0,False,,,,,,,
+dopamine,ocelli,OCG,ocellar ganglion,0.0,False,,,,,,,
+dopamine,ocelli,PB,protocerebral bridge,0.0,False,,,,,,,
+dopamine,ocelli,PLP,posterior lateral protocerebrum,73.36667,True,,,,0.949999988079071,1.0449999570846558,1.003999948501587,1.090000033378601
+dopamine,ocelli,PRW,"prow (taste, feeding)",0.0,False,,,,,,,
+dopamine,ocelli,PVLP,posterior ventrolateral protocerebrum,2.1333334,False,,,,0.625,0.4690000116825104,0.625,0.9369999766349792
+dopamine,ocelli,SAD,"saddle (antennal touch, hearing)",99.7,True,,,,1.0,1.0329999923706055,1.149999976158142,1.0
+dopamine,ocelli,SCL,superior clamp,0.0,False,,,,,,,
+dopamine,ocelli,SIP,superior intermediate protocerebrum,0.0,False,,,,,,,
+dopamine,ocelli,SLP,superior lateral protocerebrum,0.033333335,False,,,,0.0,0.0,0.0,0.0
+dopamine,ocelli,SMP,superior medial protocerebrum,0.1,False,,,,0.0,0.0,0.0,0.0
+dopamine,ocelli,SPS,superior posterior slope (steering),655.86664,True,,,,0.953000009059906,0.9819999933242798,1.0199999809265137,1.0219999551773071
+dopamine,ocelli,VES,vest,0.16666667,False,,,,0.0,0.0,0.0,0.0
+dopamine,ocelli,WED,wedge,0.0,False,,,,,,,
+dopamine,all_senses,AL,antennal lobe (smell),77520.47,True,,,,0.9710000157356262,0.9229999780654907,0.8859999775886536,0.8659999966621399
+dopamine,all_senses,AME,accessory medulla,12.466666,False,,,,0.8019999861717224,0.5879999995231628,0.18700000643730164,0.1599999964237213
+dopamine,all_senses,AMMC,antennal mechanosensory and motor centre,28.3,True,,,,0.9660000205039978,0.9660000205039978,0.8830000162124634,0.9070000052452087
+dopamine,all_senses,AOTU,anterior optic tubercle,263.33334,True,,,,0.9860000014305115,0.9620000123977661,0.9049999713897705,0.8579999804496765
+dopamine,all_senses,ATL,antler,1028.3334,True,,,,0.8730000257492065,0.7870000004768372,0.7239999771118164,0.7020000219345093
+dopamine,all_senses,AVLP,anterior ventrolateral protocerebrum,4001.9666,True,,,,0.9539999961853027,0.8880000114440918,0.8429999947547913,0.8180000185966492
+dopamine,all_senses,BU,bulb,0.0,False,,,,,,,
+dopamine,all_senses,CAN,cantle,0.0,False,,,,,,,
+dopamine,all_senses,CRE,crepine,10984.767,True,,,,0.8820000290870667,0.7620000243186951,0.6669999957084656,0.6119999885559082
+dopamine,all_senses,EB,ellipsoid body (heading),0.0,False,,,,,,,
+dopamine,all_senses,EPA,epaulette,0.0,False,,,,,,,
+dopamine,all_senses,FB,fan-shaped body (navigation),722.7,True,0.5,,,0.7200000286102295,0.3959999978542328,0.13600000739097595,0.08500000089406967
+dopamine,all_senses,FLA,flange,19.3,False,,,,0.8460000157356262,0.7080000042915344,0.4490000009536743,0.3449999988079071
+dopamine,all_senses,GA,gall,0.0,False,,,,,,,
+dopamine,all_senses,GNG,"gnathal ganglia (taste, feeding, motor output)",7843.9,True,,,,0.9850000143051147,0.9509999752044678,0.9190000295639038,0.9160000085830688
+dopamine,all_senses,GOR,gorget,11.433333,False,,,,1.1660000085830688,0.8159999847412109,0.8159999847412109,1.0789999961853027
+dopamine,all_senses,IB,inferior bridge,381.7,True,,,,0.8790000081062317,0.6980000138282776,0.5989999771118164,0.5809999704360962
+dopamine,all_senses,ICL,inferior clamp,244.56667,True,,,,0.9470000267028809,0.9380000233650208,0.878000020980835,0.8650000095367432
+dopamine,all_senses,IPS,inferior posterior slope (steering),1448.1666,True,,,,1.0190000534057617,0.9900000095367432,0.9800000190734863,0.9879999756813049
+dopamine,all_senses,LA,lamina (vision),19628.0,True,,,,1.0,0.9940000176429749,0.9940000176429749,0.9929999709129333
+dopamine,all_senses,LAL,lateral accessory lobe (steering),5048.1,True,,,,0.9589999914169312,0.9070000052452087,0.8579999804496765,0.8299999833106995
+dopamine,all_senses,LH,lateral horn (innate smell),107414.97,True,,,,0.9739999771118164,0.9340000152587891,0.8989999890327454,0.878000020980835
+dopamine,all_senses,LO,lobula (vision),475.76666,True,,,,0.9679999947547913,0.902999997138977,0.8880000114440918,0.8659999966621399
+dopamine,all_senses,LOP,lobula plate (motion vision),2.6333334,False,,,,1.1390000581741333,0.8859999775886536,0.7590000033378601,0.6330000162124634
+dopamine,all_senses,MB_CA,mushroom body calyx (memory input),55448.934,True,,,,0.9330000281333923,0.8360000252723694,0.7580000162124634,0.7160000205039978
+dopamine,all_senses,MB_ML,mushroom body medial lobe (memory),83633.97,True,,,,0.890999972820282,0.7440000176429749,0.6290000081062317,0.5709999799728394
+dopamine,all_senses,MB_PED,mushroom body pedunculus,1463.8334,True,0.8,,,0.9039999842643738,0.6510000228881836,0.47999998927116394,0.4000000059604645
+dopamine,all_senses,MB_VL,mushroom body vertical lobe (memory),5971.1,True,,,,0.8050000071525574,0.6650000214576721,0.5730000138282776,0.5320000052452087
+dopamine,all_senses,ME,medulla (vision),23276.066,True,,,,0.9980000257492065,0.9909999966621399,0.9900000095367432,0.9879999756813049
+dopamine,all_senses,NO,noduli,0.0,False,,,,,,,
+dopamine,all_senses,OCG,ocellar ganglion,142.6,True,,,,1.0049999952316284,0.984000027179718,0.9750000238418579,1.0099999904632568
+dopamine,all_senses,PB,protocerebral bridge,0.0,False,,,,,,,
+dopamine,all_senses,PLP,posterior lateral protocerebrum,8655.8,True,,,,0.9769999980926514,0.9399999976158142,0.9049999713897705,0.8870000243186951
+dopamine,all_senses,PRW,"prow (taste, feeding)",370.53333,True,,,,0.9179999828338623,0.871999979019165,0.8610000014305115,0.871999979019165
+dopamine,all_senses,PVLP,posterior ventrolateral protocerebrum,1235.7667,True,,,,0.9810000061988831,0.9620000123977661,0.9330000281333923,0.9269999861717224
+dopamine,all_senses,SAD,"saddle (antennal touch, hearing)",2013.1,True,,,,0.9890000224113464,0.9900000095367432,0.9940000176429749,0.9470000267028809
+dopamine,all_senses,SCL,superior clamp,713.06665,True,,,,0.9269999861717224,0.8410000205039978,0.753000020980835,0.7129999995231628
+dopamine,all_senses,SIP,superior intermediate protocerebrum,2624.5,True,,,,0.9020000100135803,0.796999990940094,0.7229999899864197,0.6740000247955322
+dopamine,all_senses,SLP,superior lateral protocerebrum,23850.367,True,,,,0.9549999833106995,0.8920000195503235,0.8389999866485596,0.8090000152587891
+dopamine,all_senses,SMP,superior medial protocerebrum,13115.733,True,,,,0.8920000195503235,0.7749999761581421,0.6850000023841858,0.6240000128746033
+dopamine,all_senses,SPS,superior posterior slope (steering),2879.4666,True,,,,0.9829999804496765,0.9660000205039978,0.9369999766349792,0.9290000200271606
+dopamine,all_senses,VES,vest,2726.8333,True,,,,0.9700000286102295,0.9419999718666077,0.9070000052452087,0.8859999775886536
+dopamine,all_senses,WED,wedge,682.93335,True,,,,0.9890000224113464,0.968999981880188,0.9980000257492065,0.949999988079071
+synapse,taste_sugar,AL,antennal lobe (smell),0.0,False,,,,,,,
+synapse,taste_sugar,AME,accessory medulla,0.0,False,,,,,,,
+synapse,taste_sugar,AMMC,antennal mechanosensory and motor centre,0.0,False,,,,,,,
+synapse,taste_sugar,AOTU,anterior optic tubercle,0.0,False,,,,,,,
+synapse,taste_sugar,ATL,antler,0.0,False,,,,,,,
+synapse,taste_sugar,AVLP,anterior ventrolateral protocerebrum,0.0,False,,,,,,,
+synapse,taste_sugar,BU,bulb,0.0,False,,,,,,,
+synapse,taste_sugar,CAN,cantle,0.0,False,,,,,,,
+synapse,taste_sugar,CRE,crepine,0.0,False,,,,,,,
+synapse,taste_sugar,EB,ellipsoid body (heading),0.0,False,,,,,,,
+synapse,taste_sugar,EPA,epaulette,0.0,False,,,,,,,
+synapse,taste_sugar,FB,fan-shaped body (navigation),0.0,False,,,,,,,
+synapse,taste_sugar,FLA,flange,0.0,False,,,,,,,
+synapse,taste_sugar,GA,gall,0.0,False,,,,,,,
+synapse,taste_sugar,GNG,"gnathal ganglia (taste, feeding, motor output)",5147.5,True,0.5,,,0.9940000176429749,0.2150000035762787,0.0689999982714653,0.012000000104308128
+synapse,taste_sugar,GOR,gorget,0.0,False,,,,,,,
+synapse,taste_sugar,IB,inferior bridge,0.0,False,,,,,,,
+synapse,taste_sugar,ICL,inferior clamp,0.0,False,,,,,,,
+synapse,taste_sugar,IPS,inferior posterior slope (steering),3.4666667,False,,,,1.25,0.0,0.0,0.0
+synapse,taste_sugar,LA,lamina (vision),0.0,False,,,,,,,
+synapse,taste_sugar,LAL,lateral accessory lobe (steering),3.2,False,,,,0.10400000214576721,0.0,0.0,0.0
+synapse,taste_sugar,LH,lateral horn (innate smell),0.0,False,,,,,,,
+synapse,taste_sugar,LO,lobula (vision),1.6,False,,,,0.8330000042915344,0.0,0.0,0.0
+synapse,taste_sugar,LOP,lobula plate (motion vision),0.0,False,,,,,,,
+synapse,taste_sugar,MB_CA,mushroom body calyx (memory input),0.0,False,,,,,,,
+synapse,taste_sugar,MB_ML,mushroom body medial lobe (memory),0.0,False,,,,,,,
+synapse,taste_sugar,MB_PED,mushroom body pedunculus,0.0,False,,,,,,,
+synapse,taste_sugar,MB_VL,mushroom body vertical lobe (memory),0.0,False,,,,,,,
+synapse,taste_sugar,ME,medulla (vision),0.0,False,,,,,,,
+synapse,taste_sugar,NO,noduli,0.0,False,,,,,,,
+synapse,taste_sugar,OCG,ocellar ganglion,0.0,False,,,,,,,
+synapse,taste_sugar,PB,protocerebral bridge,0.0,False,,,,,,,
+synapse,taste_sugar,PLP,posterior lateral protocerebrum,0.0,False,,,,,,,
+synapse,taste_sugar,PRW,"prow (taste, feeding)",282.23334,True,0.5,,,0.9459999799728394,0.10199999809265137,0.0,0.0
+synapse,taste_sugar,PVLP,posterior ventrolateral protocerebrum,0.0,False,,,,,,,
+synapse,taste_sugar,SAD,"saddle (antennal touch, hearing)",0.0,False,,,,,,,
+synapse,taste_sugar,SCL,superior clamp,0.0,False,,,,,,,
+synapse,taste_sugar,SIP,superior intermediate protocerebrum,0.0,False,,,,,,,
+synapse,taste_sugar,SLP,superior lateral protocerebrum,0.0,False,,,,,,,
+synapse,taste_sugar,SMP,superior medial protocerebrum,1.4333333,False,,,,0.2329999953508377,0.0,0.0,0.0
+synapse,taste_sugar,SPS,superior posterior slope (steering),12.533334,False,,,,0.9309999942779541,0.0,0.0,0.0
+synapse,taste_sugar,VES,vest,4.233333,False,,,,0.39399999380111694,0.0,0.0,0.0
+synapse,taste_sugar,WED,wedge,0.0,False,,,,,,,
+synapse,taste_water,AL,antennal lobe (smell),0.0,False,,,,,,,
+synapse,taste_water,AME,accessory medulla,0.0,False,,,,,,,
+synapse,taste_water,AMMC,antennal mechanosensory and motor centre,0.0,False,,,,,,,
+synapse,taste_water,AOTU,anterior optic tubercle,0.0,False,,,,,,,
+synapse,taste_water,ATL,antler,0.0,False,,,,,,,
+synapse,taste_water,AVLP,anterior ventrolateral protocerebrum,0.0,False,,,,,,,
+synapse,taste_water,BU,bulb,0.0,False,,,,,,,
+synapse,taste_water,CAN,cantle,0.0,False,,,,,,,
+synapse,taste_water,CRE,crepine,0.0,False,,,,,,,
+synapse,taste_water,EB,ellipsoid body (heading),0.0,False,,,,,,,
+synapse,taste_water,EPA,epaulette,0.0,False,,,,,,,
+synapse,taste_water,FB,fan-shaped body (navigation),0.0,False,,,,,,,
+synapse,taste_water,FLA,flange,0.0,False,,,,,,,
+synapse,taste_water,GA,gall,0.0,False,,,,,,,
+synapse,taste_water,GNG,"gnathal ganglia (taste, feeding, motor output)",851.73334,True,0.5,,,0.8339999914169312,0.47600001096725464,0.17100000381469727,0.0
+synapse,taste_water,GOR,gorget,0.0,False,,,,,,,
+synapse,taste_water,IB,inferior bridge,0.0,False,,,,,,,
+synapse,taste_water,ICL,inferior clamp,0.06666667,False,,,,0.0,0.0,0.0,0.0
+synapse,taste_water,IPS,inferior posterior slope (steering),0.0,False,,,,,,,
+synapse,taste_water,LA,lamina (vision),0.0,False,,,,,,,
+synapse,taste_water,LAL,lateral accessory lobe (steering),0.0,False,,,,,,,
+synapse,taste_water,LH,lateral horn (innate smell),179.33333,True,0.5,,,0.5950000286102295,0.21199999749660492,0.0,0.0
+synapse,taste_water,LO,lobula (vision),0.0,False,,,,,,,
+synapse,taste_water,LOP,lobula plate (motion vision),0.0,False,,,,,,,
+synapse,taste_water,MB_CA,mushroom body calyx (memory input),0.0,False,,,,,,,
+synapse,taste_water,MB_ML,mushroom body medial lobe (memory),0.0,False,,,,,,,
+synapse,taste_water,MB_PED,mushroom body pedunculus,0.0,False,,,,,,,
+synapse,taste_water,MB_VL,mushroom body vertical lobe (memory),0.0,False,,,,,,,
+synapse,taste_water,ME,medulla (vision),0.0,False,,,,,,,
+synapse,taste_water,NO,noduli,0.0,False,,,,,,,
+synapse,taste_water,OCG,ocellar ganglion,0.0,False,,,,,,,
+synapse,taste_water,PB,protocerebral bridge,0.0,False,,,,,,,
+synapse,taste_water,PLP,posterior lateral protocerebrum,0.0,False,,,,,,,
+synapse,taste_water,PRW,"prow (taste, feeding)",43.8,True,0.5,,,0.5860000252723694,0.0,0.0,0.0
+synapse,taste_water,PVLP,posterior ventrolateral protocerebrum,0.0,False,,,,,,,
+synapse,taste_water,SAD,"saddle (antennal touch, hearing)",0.0,False,,,,,,,
+synapse,taste_water,SCL,superior clamp,76.9,True,0.5,,,0.5070000290870667,0.02199999988079071,0.0,0.0
+synapse,taste_water,SIP,superior intermediate protocerebrum,0.0,False,,,,,,,
+synapse,taste_water,SLP,superior lateral protocerebrum,16.433332,False,,,,0.7300000190734863,0.0,0.0,0.0
+synapse,taste_water,SMP,superior medial protocerebrum,0.0,False,,,,,,,
+synapse,taste_water,SPS,superior posterior slope (steering),0.0,False,,,,,,,
+synapse,taste_water,VES,vest,0.0,False,,,,,,,
+synapse,taste_water,WED,wedge,0.0,False,,,,,,,
+synapse,touch,AL,antennal lobe (smell),52.366665,True,0.5,,,0.7960000038146973,0.4650000035762787,0.0,0.0
+synapse,touch,AME,accessory medulla,0.0,False,,,,,,,
+synapse,touch,AMMC,antennal mechanosensory and motor centre,5.6,False,,,,0.9520000219345093,0.2980000078678131,0.0,0.0
+synapse,touch,AOTU,anterior optic tubercle,0.0,False,,,,,,,
+synapse,touch,ATL,antler,0.0,False,,,,,,,
+synapse,touch,AVLP,anterior ventrolateral protocerebrum,95.26667,True,0.5,,,0.9200000166893005,0.4059999883174896,0.0,0.0
+synapse,touch,BU,bulb,0.0,False,,,,,,,
+synapse,touch,CAN,cantle,0.0,False,,,,,,,
+synapse,touch,CRE,crepine,0.0,False,,,,,,,
+synapse,touch,EB,ellipsoid body (heading),0.0,False,,,,,,,
+synapse,touch,EPA,epaulette,0.0,False,,,,,,,
+synapse,touch,FB,fan-shaped body (navigation),0.0,False,,,,,,,
+synapse,touch,FLA,flange,0.0,False,,,,,,,
+synapse,touch,GA,gall,0.0,False,,,,,,,
+synapse,touch,GNG,"gnathal ganglia (taste, feeding, motor output)",595.86664,True,0.8,,,0.9409999847412109,0.5099999904632568,0.14900000393390656,0.0
+synapse,touch,GOR,gorget,0.0,False,,,,,,,
+synapse,touch,IB,inferior bridge,0.0,False,,,,,,,
+synapse,touch,ICL,inferior clamp,4.5666666,False,,,,0.36500000953674316,0.0,0.0,0.0
+synapse,touch,IPS,inferior posterior slope (steering),118.4,True,0.5,,,1.0110000371932983,0.48100000619888306,0.24799999594688416,0.006000000052154064
+synapse,touch,LA,lamina (vision),0.0,False,,,,,,,
+synapse,touch,LAL,lateral accessory lobe (steering),0.13333334,False,,,,0.0,0.0,0.0,0.0
+synapse,touch,LH,lateral horn (innate smell),0.0,False,,,,,,,
+synapse,touch,LO,lobula (vision),0.6333333,False,,,,2.631999969482422,0.0,0.0,0.0
+synapse,touch,LOP,lobula plate (motion vision),0.0,False,,,,,,,
+synapse,touch,MB_CA,mushroom body calyx (memory input),0.0,False,,,,,,,
+synapse,touch,MB_ML,mushroom body medial lobe (memory),0.0,False,,,,,,,
+synapse,touch,MB_PED,mushroom body pedunculus,0.0,False,,,,,,,
+synapse,touch,MB_VL,mushroom body vertical lobe (memory),0.0,False,,,,,,,
+synapse,touch,ME,medulla (vision),107.8,True,0.5,,,1.0850000381469727,0.09300000220537186,0.0,0.0
+synapse,touch,NO,noduli,0.0,False,,,,,,,
+synapse,touch,OCG,ocellar ganglion,0.0,False,,,,,,,
+synapse,touch,PB,protocerebral bridge,0.0,False,,,,,,,
+synapse,touch,PLP,posterior lateral protocerebrum,3.3666666,False,,,,0.0,0.0,0.0,0.0
+synapse,touch,PRW,"prow (taste, feeding)",0.0,False,,,,,,,
+synapse,touch,PVLP,posterior ventrolateral protocerebrum,57.2,True,0.5,,,0.8740000128746033,0.3440000116825104,0.017000000923871994,0.0
+synapse,touch,SAD,"saddle (antennal touch, hearing)",1750.1666,True,0.8,,,1.0099999904632568,0.7369999885559082,0.34200000762939453,0.04899999871850014
+synapse,touch,SCL,superior clamp,0.0,False,,,,,,,
+synapse,touch,SIP,superior intermediate protocerebrum,0.0,False,,,,,,,
+synapse,touch,SLP,superior lateral protocerebrum,0.0,False,,,,,,,
+synapse,touch,SMP,superior medial protocerebrum,0.16666667,False,,,,0.0,0.0,0.0,0.0
+synapse,touch,SPS,superior posterior slope (steering),125.066666,True,0.8,,,1.0260000228881836,0.7329999804496765,0.4099999964237213,0.0
+synapse,touch,VES,vest,66.166664,True,0.5,,,0.6800000071525574,0.31700000166893005,0.0,0.0
+synapse,touch,WED,wedge,205.36667,True,0.5,,,0.9430000185966492,0.41200000047683716,0.05999999865889549,0.0020000000949949026
+synapse,smell,AL,antennal lobe (smell),77543.93,True,0.8,,,0.8479999899864197,0.5979999899864197,0.11999999731779099,0.0
+synapse,smell,AME,accessory medulla,16.333334,False,,,,0.0,0.0,0.0,0.0
+synapse,smell,AMMC,antennal mechanosensory and motor centre,20.166666,True,0.5,,,0.5950000286102295,0.0,0.0,0.0
+synapse,smell,AOTU,anterior optic tubercle,263.16666,True,0.5,,,0.7379999756813049,0.2240000069141388,0.0,0.0
+synapse,smell,ATL,antler,1037.9,True,0.5,,,0.7149999737739563,0.3009999990463257,0.0,0.0
+synapse,smell,AVLP,anterior ventrolateral protocerebrum,3887.2666,True,0.5,,,0.7009999752044678,0.21699999272823334,0.0,0.0
+synapse,smell,BU,bulb,0.0,False,,,,,,,
+synapse,smell,CAN,cantle,0.0,False,,,,,,,
+synapse,smell,CRE,crepine,11031.866,True,0.5,,,0.5289999842643738,0.0860000029206276,0.0010000000474974513,0.0
+synapse,smell,EB,ellipsoid body (heading),0.0,False,,,,,,,
+synapse,smell,EPA,epaulette,0.0,False,,,,,,,
+synapse,smell,FB,fan-shaped body (navigation),734.4667,True,0.2,,,0.3179999887943268,0.0020000000949949026,0.0,0.0
+synapse,smell,FLA,flange,18.9,False,,,,0.0,0.0,0.0,0.0
+synapse,smell,GA,gall,0.0,False,,,,,,,
+synapse,smell,GNG,"gnathal ganglia (taste, feeding, motor output)",4203.967,True,0.5,,,0.7179999947547913,0.12999999523162842,0.0,0.0
+synapse,smell,GOR,gorget,22.833334,True,0.2,,,0.057999998331069946,0.0,0.0,0.0
+synapse,smell,IB,inferior bridge,386.26666,True,0.2,,,0.47999998927116394,0.012000000104308128,0.0,0.0
+synapse,smell,ICL,inferior clamp,259.13333,True,0.5,,,0.5929999947547913,0.02199999988079071,0.0,0.0
+synapse,smell,IPS,inferior posterior slope (steering),478.96667,True,0.5,,,0.7149999737739563,0.18700000643730164,0.0,0.0
+synapse,smell,LA,lamina (vision),0.8666667,False,,,,0.0,0.0,0.0,0.0
+synapse,smell,LAL,lateral accessory lobe (steering),5068.6,True,0.5,,,0.7310000061988831,0.2199999988079071,0.0020000000949949026,0.0
+synapse,smell,LH,lateral horn (innate smell),107459.87,True,0.5,,,0.8289999961853027,0.49399998784065247,0.04399999976158142,0.0
+synapse,smell,LO,lobula (vision),506.6,True,0.5,,,0.6629999876022339,0.17599999904632568,0.0,0.0
+synapse,smell,LOP,lobula plate (motion vision),1.8,False,,,,0.0,0.0,0.0,0.0
+synapse,smell,MB_CA,mushroom body calyx (memory input),55496.566,True,0.5,,,0.6129999756813049,0.11599999666213989,0.0010000000474974513,0.0
+synapse,smell,MB_ML,mushroom body medial lobe (memory),83747.8,True,0.2,,,0.4959999918937683,0.04600000008940697,0.0010000000474974513,0.0
+synapse,smell,MB_PED,mushroom body pedunculus,1465.7,True,0.5,,,0.5410000085830688,0.014999999664723873,0.0,0.0
+synapse,smell,MB_VL,mushroom body vertical lobe (memory),5988.2666,True,0.2,,,0.4410000145435333,0.024000000208616257,0.0,0.0
+synapse,smell,ME,medulla (vision),915.9,True,0.2,,,0.492000013589859,0.03799999877810478,0.0,0.0
+synapse,smell,NO,noduli,0.0,False,,,,,,,
+synapse,smell,OCG,ocellar ganglion,0.0,False,,,,,,,
+synapse,smell,PB,protocerebral bridge,0.0,False,,,,,,,
+synapse,smell,PLP,posterior lateral protocerebrum,8701.066,True,0.5,,,0.7429999709129333,0.3089999854564667,0.019999999552965164,0.0
+synapse,smell,PRW,"prow (taste, feeding)",201.36667,True,0.2,,,0.32100000977516174,0.0,0.0,0.0
+synapse,smell,PVLP,posterior ventrolateral protocerebrum,1184.1333,True,0.5,,,0.8140000104904175,0.44999998807907104,0.028999999165534973,0.0
+synapse,smell,SAD,"saddle (antennal touch, hearing)",248.36667,True,0.5,,,0.6470000147819519,0.027000000700354576,0.0,0.0
+synapse,smell,SCL,superior clamp,720.93335,True,0.5,,,0.6010000109672546,0.1289999932050705,0.0,0.0
+synapse,smell,SIP,superior intermediate protocerebrum,2641.5334,True,0.5,,,0.5910000205039978,0.16300000250339508,0.004999999888241291,0.0
+synapse,smell,SLP,superior lateral protocerebrum,23861.133,True,0.5,,,0.6980000138282776,0.26100000739097595,0.00800000037997961,0.0
+synapse,smell,SMP,superior medial protocerebrum,13133.533,True,0.5,,,0.6230000257492065,0.12800000607967377,0.0020000000949949026,0.0
+synapse,smell,SPS,superior posterior slope (steering),2244.7,True,0.5,,,0.7450000047683716,0.1809999942779541,0.007000000216066837,0.0
+synapse,smell,VES,vest,2580.0,True,0.5,,,0.8090000152587891,0.32100000977516174,0.009999999776482582,0.0
+synapse,smell,WED,wedge,593.3333,True,0.5,,,0.7919999957084656,0.36899998784065247,0.004000000189989805,0.0
+synapse,vision,AL,antennal lobe (smell),0.0,False,,,,,,,
+synapse,vision,AME,accessory medulla,0.0,False,,,,,,,
+synapse,vision,AMMC,antennal mechanosensory and motor centre,0.0,False,,,,,,,
+synapse,vision,AOTU,anterior optic tubercle,0.0,False,,,,,,,
+synapse,vision,ATL,antler,0.0,False,,,,,,,
+synapse,vision,AVLP,anterior ventrolateral protocerebrum,0.0,False,,,,,,,
+synapse,vision,BU,bulb,0.0,False,,,,,,,
+synapse,vision,CAN,cantle,0.0,False,,,,,,,
+synapse,vision,CRE,crepine,0.0,False,,,,,,,
+synapse,vision,EB,ellipsoid body (heading),0.0,False,,,,,,,
+synapse,vision,EPA,epaulette,0.0,False,,,,,,,
+synapse,vision,FB,fan-shaped body (navigation),0.0,False,,,,,,,
+synapse,vision,FLA,flange,0.0,False,,,,,,,
+synapse,vision,GA,gall,0.0,False,,,,,,,
+synapse,vision,GNG,"gnathal ganglia (taste, feeding, motor output)",4.4666667,False,,,,0.671999990940094,0.0,0.0,0.0
+synapse,vision,GOR,gorget,0.0,False,,,,,,,
+synapse,vision,IB,inferior bridge,0.0,False,,,,,,,
+synapse,vision,ICL,inferior clamp,0.0,False,,,,,,,
+synapse,vision,IPS,inferior posterior slope (steering),828.9667,True,0.8,,,0.9950000047683716,0.8240000009536743,0.43799999356269836,0.12399999797344208
+synapse,vision,LA,lamina (vision),19632.1,True,,,,0.9990000128746033,1.0019999742507935,0.9959999918937683,0.8370000123977661
+synapse,vision,LAL,lateral accessory lobe (steering),0.0,False,,,,,,,
+synapse,vision,LH,lateral horn (innate smell),0.0,False,,,,,,,
+synapse,vision,LO,lobula (vision),49.0,True,1.0,,,1.0140000581741333,0.9860000014305115,0.6460000276565552,0.0
+synapse,vision,LOP,lobula plate (motion vision),0.0,False,,,,,,,
+synapse,vision,MB_CA,mushroom body calyx (memory input),0.0,False,,,,,,,
+synapse,vision,MB_ML,mushroom body medial lobe (memory),0.0,False,,,,,,,
+synapse,vision,MB_PED,mushroom body pedunculus,0.0,False,,,,,,,
+synapse,vision,MB_VL,mushroom body vertical lobe (memory),0.0,False,,,,,,,
+synapse,vision,ME,medulla (vision),22355.934,True,,,,1.0010000467300415,0.9900000095367432,0.9229999780654907,0.6019999980926514
+synapse,vision,NO,noduli,0.0,False,,,,,,,
+synapse,vision,OCG,ocellar ganglion,128.83333,True,0.8,,,1.00600004196167,0.796999990940094,0.492000013589859,0.3160000145435333
+synapse,vision,PB,protocerebral bridge,0.0,False,,,,,,,
+synapse,vision,PLP,posterior lateral protocerebrum,8.766666,False,,,,0.4560000002384186,0.0,0.0,0.0
+synapse,vision,PRW,"prow (taste, feeding)",0.0,False,,,,,,,
+synapse,vision,PVLP,posterior ventrolateral protocerebrum,0.0,False,,,,,,,
+synapse,vision,SAD,"saddle (antennal touch, hearing)",0.0,False,,,,,,,
+synapse,vision,SCL,superior clamp,0.0,False,,,,,,,
+synapse,vision,SIP,superior intermediate protocerebrum,0.0,False,,,,,,,
+synapse,vision,SLP,superior lateral protocerebrum,0.0,False,,,,,,,
+synapse,vision,SMP,superior medial protocerebrum,0.0,False,,,,,,,
+synapse,vision,SPS,superior posterior slope (steering),547.3,True,0.8,,,0.9850000143051147,0.7120000123977661,0.3050000071525574,0.04500000178813934
+synapse,vision,VES,vest,0.0,False,,,,,,,
+synapse,vision,WED,wedge,0.0,False,,,,,,,
+synapse,ocelli,AL,antennal lobe (smell),0.0,False,,,,,,,
+synapse,ocelli,AME,accessory medulla,0.0,False,,,,,,,
+synapse,ocelli,AMMC,antennal mechanosensory and motor centre,3.1666667,False,,,,0.8420000076293945,0.0,0.0,0.0
+synapse,ocelli,AOTU,anterior optic tubercle,0.0,False,,,,,,,
+synapse,ocelli,ATL,antler,0.0,False,,,,,,,
+synapse,ocelli,AVLP,anterior ventrolateral protocerebrum,6.1,False,,,,0.5460000038146973,0.0,0.0,0.0
+synapse,ocelli,BU,bulb,0.0,False,,,,,,,
+synapse,ocelli,CAN,cantle,0.0,False,,,,,,,
+synapse,ocelli,CRE,crepine,0.0,False,,,,,,,
+synapse,ocelli,EB,ellipsoid body (heading),0.0,False,,,,,,,
+synapse,ocelli,EPA,epaulette,0.0,False,,,,,,,
+synapse,ocelli,FB,fan-shaped body (navigation),0.0,False,,,,,,,
+synapse,ocelli,FLA,flange,0.0,False,,,,,,,
+synapse,ocelli,GA,gall,0.0,False,,,,,,,
+synapse,ocelli,GNG,"gnathal ganglia (taste, feeding, motor output)",61.9,True,0.5,,,0.8989999890327454,0.3720000088214874,0.0430000014603138,0.0
+synapse,ocelli,GOR,gorget,0.16666667,False,,,,2.0,0.0,0.0,0.0
+synapse,ocelli,IB,inferior bridge,0.0,False,,,,,,,
+synapse,ocelli,ICL,inferior clamp,4.1666665,False,,,,0.1599999964237213,0.07999999821186066,0.0,0.0
+synapse,ocelli,IPS,inferior posterior slope (steering),323.96667,True,0.8,,,0.9919999837875366,0.7509999871253967,0.4650000035762787,0.2630000114440918
+synapse,ocelli,LA,lamina (vision),0.0,False,,,,,,,
+synapse,ocelli,LAL,lateral accessory lobe (steering),0.13333334,False,,,,0.0,0.0,0.0,0.0
+synapse,ocelli,LH,lateral horn (innate smell),0.0,False,,,,,,,
+synapse,ocelli,LO,lobula (vision),101.4,True,0.5,,,0.7889999747276306,0.32199999690055847,0.0,0.0
+synapse,ocelli,LOP,lobula plate (motion vision),0.0,False,,,,,,,
+synapse,ocelli,MB_CA,mushroom body calyx (memory input),0.0,False,,,,,,,
+synapse,ocelli,MB_ML,mushroom body medial lobe (memory),0.0,False,,,,,,,
+synapse,ocelli,MB_PED,mushroom body pedunculus,0.0,False,,,,,,,
+synapse,ocelli,MB_VL,mushroom body vertical lobe (memory),0.0,False,,,,,,,
+synapse,ocelli,ME,medulla (vision),108.066666,True,0.5,,,0.8270000219345093,0.17900000512599945,0.0,0.0
+synapse,ocelli,NO,noduli,0.0,False,,,,,,,
+synapse,ocelli,OCG,ocellar ganglion,0.0,False,,,,,,,
+synapse,ocelli,PB,protocerebral bridge,0.0,False,,,,,,,
+synapse,ocelli,PLP,posterior lateral protocerebrum,73.36667,True,0.5,,,0.5270000100135803,0.07699999958276749,0.0,0.0
+synapse,ocelli,PRW,"prow (taste, feeding)",0.0,False,,,,,,,
+synapse,ocelli,PVLP,posterior ventrolateral protocerebrum,2.1333334,False,,,,0.9369999766349792,0.0,0.0,0.0
+synapse,ocelli,SAD,"saddle (antennal touch, hearing)",99.7,True,0.5,,,1.0360000133514404,0.48500001430511475,0.2070000022649765,0.06700000166893005
+synapse,ocelli,SCL,superior clamp,0.0,False,,,,,,,
+synapse,ocelli,SIP,superior intermediate protocerebrum,0.0,False,,,,,,,
+synapse,ocelli,SLP,superior lateral protocerebrum,0.033333335,False,,,,0.0,0.0,0.0,0.0
+synapse,ocelli,SMP,superior medial protocerebrum,0.1,False,,,,0.0,0.0,0.0,0.0
+synapse,ocelli,SPS,superior posterior slope (steering),655.86664,True,0.8,,,0.9869999885559082,0.6359999775886536,0.2939999997615814,0.13699999451637268
+synapse,ocelli,VES,vest,0.16666667,False,,,,0.0,0.0,0.0,0.0
+synapse,ocelli,WED,wedge,0.0,False,,,,,,,
+synapse,all_senses,AL,antennal lobe (smell),77520.47,True,0.8,,,0.8479999899864197,0.5989999771118164,0.11400000005960464,0.0
+synapse,all_senses,AME,accessory medulla,12.466666,False,,,,0.0,0.0,0.0,0.0
+synapse,all_senses,AMMC,antennal mechanosensory and motor centre,28.3,True,0.5,,,0.7419999837875366,0.03500000014901161,0.0,0.0
+synapse,all_senses,AOTU,anterior optic tubercle,263.33334,True,0.5,,,0.7229999899864197,0.22499999403953552,0.0,0.0
+synapse,all_senses,ATL,antler,1028.3334,True,0.5,,,0.7210000157356262,0.2980000078678131,0.0,0.0
+synapse,all_senses,AVLP,anterior ventrolateral protocerebrum,4001.9666,True,0.5,,,0.6990000009536743,0.2199999988079071,0.0,0.0
+synapse,all_senses,BU,bulb,0.0,False,,,,,,,
+synapse,all_senses,CAN,cantle,0.0,False,,,,,,,
+synapse,all_senses,CRE,crepine,10984.767,True,0.5,,,0.5360000133514404,0.08299999684095383,0.0,0.0
+synapse,all_senses,EB,ellipsoid body (heading),0.0,False,,,,,,,
+synapse,all_senses,EPA,epaulette,0.0,False,,,,,,,
+synapse,all_senses,FB,fan-shaped body (navigation),722.7,True,0.2,,,0.3330000042915344,0.0,0.0,0.0
+synapse,all_senses,FLA,flange,19.3,False,,,,0.0,0.0,0.0,0.0
+synapse,all_senses,GA,gall,0.0,False,,,,,,,
+synapse,all_senses,GNG,"gnathal ganglia (taste, feeding, motor output)",7843.9,True,0.5,,,0.9269999861717224,0.28600001335144043,0.05999999865889549,0.00800000037997961
+synapse,all_senses,GOR,gorget,11.433333,False,,,,0.0,0.0,0.0,0.0
+synapse,all_senses,IB,inferior bridge,381.7,True,0.2,,,0.4909999966621399,0.006000000052154064,0.0,0.0
+synapse,all_senses,ICL,inferior clamp,244.56667,True,0.5,,,0.6110000014305115,0.017999999225139618,0.0,0.0
+synapse,all_senses,IPS,inferior posterior slope (steering),1448.1666,True,0.8,,,0.8970000147819519,0.5759999752044678,0.27799999713897705,0.07100000232458115
+synapse,all_senses,LA,lamina (vision),19628.0,True,,,,1.0010000467300415,0.9990000128746033,0.9980000257492065,0.8370000123977661
+synapse,all_senses,LAL,lateral accessory lobe (steering),5048.1,True,0.5,,,0.7310000061988831,0.2150000035762787,0.0020000000949949026,0.0
+synapse,all_senses,LH,lateral horn (innate smell),107414.97,True,0.5,,,0.8289999961853027,0.49300000071525574,0.041999999433755875,0.0
+synapse,all_senses,LO,lobula (vision),475.76666,True,0.5,,,0.6880000233650208,0.28700000047683716,0.06599999964237213,0.0
+synapse,all_senses,LOP,lobula plate (motion vision),2.6333334,False,,,,0.0,0.0,0.0,0.0
+synapse,all_senses,MB_CA,mushroom body calyx (memory input),55448.934,True,0.5,,,0.6140000224113464,0.11599999666213989,0.0010000000474974513,0.0
+synapse,all_senses,MB_ML,mushroom body medial lobe (memory),83633.97,True,0.2,,,0.4959999918937683,0.04600000008940697,0.0010000000474974513,0.0
+synapse,all_senses,MB_PED,mushroom body pedunculus,1463.8334,True,0.5,,,0.5389999747276306,0.014999999664723873,0.0,0.0
+synapse,all_senses,MB_VL,mushroom body vertical lobe (memory),5971.1,True,0.2,,,0.44699999690055847,0.024000000208616257,0.0,0.0
+synapse,all_senses,ME,medulla (vision),23276.066,True,,,,0.9850000143051147,0.9520000219345093,0.8889999985694885,0.578000009059906
+synapse,all_senses,NO,noduli,0.0,False,,,,,,,
+synapse,all_senses,OCG,ocellar ganglion,142.6,True,0.8,,,1.0140000581741333,0.7200000286102295,0.453000009059906,0.2849999964237213
+synapse,all_senses,PB,protocerebral bridge,0.0,False,,,,,,,
+synapse,all_senses,PLP,posterior lateral protocerebrum,8655.8,True,0.5,,,0.7419999837875366,0.31200000643730164,0.01899999938905239,0.0
+synapse,all_senses,PRW,"prow (taste, feeding)",370.53333,True,0.5,,,0.8119999766349792,0.08500000089406967,0.0010000000474974513,0.0
+synapse,all_senses,PVLP,posterior ventrolateral protocerebrum,1235.7667,True,0.5,,,0.8349999785423279,0.4580000042915344,0.027000000700354576,0.0
+synapse,all_senses,SAD,"saddle (antennal touch, hearing)",2013.1,True,0.8,,,0.949999988079071,0.6690000295639038,0.28600001335144043,0.04500000178813934
+synapse,all_senses,SCL,superior clamp,713.06665,True,0.5,,,0.5960000157356262,0.12600000202655792,0.0,0.0
+synapse,all_senses,SIP,superior intermediate protocerebrum,2624.5,True,0.5,,,0.5920000076293945,0.16300000250339508,0.004999999888241291,0.0
+synapse,all_senses,SLP,superior lateral protocerebrum,23850.367,True,0.5,,,0.699999988079071,0.25999999046325684,0.007000000216066837,0.0
+synapse,all_senses,SMP,superior medial protocerebrum,13115.733,True,0.5,,,0.628000020980835,0.12600000202655792,0.0020000000949949026,0.0
+synapse,all_senses,SPS,superior posterior slope (steering),2879.4666,True,0.5,,,0.796999990940094,0.33399999141693115,0.07999999821186066,0.010999999940395355
+synapse,all_senses,VES,vest,2726.8333,True,0.5,,,0.8259999752044678,0.3319999873638153,0.008999999612569809,0.0
+synapse,all_senses,WED,wedge,682.93335,True,0.5,,,0.8320000171661377,0.4169999957084656,0.019999999552965164,0.0010000000474974513
+gaba,taste_sugar,AL,antennal lobe (smell),0.0,False,,,1.0,,,,
+gaba,taste_sugar,AME,accessory medulla,0.0,False,,,1.0,,,,
+gaba,taste_sugar,AMMC,antennal mechanosensory and motor centre,0.0,False,,,1.0,,,,
+gaba,taste_sugar,AOTU,anterior optic tubercle,0.0,False,,,1.0,,,,
+gaba,taste_sugar,ATL,antler,0.0,False,,,1.0,,,,
+gaba,taste_sugar,AVLP,anterior ventrolateral protocerebrum,0.0,False,,,1.0,,,,
+gaba,taste_sugar,BU,bulb,0.0,False,,,,,,,
+gaba,taste_sugar,CAN,cantle,0.0,False,,,,,,,
+gaba,taste_sugar,CRE,crepine,0.0,False,,,1.0,,,,
+gaba,taste_sugar,EB,ellipsoid body (heading),0.0,False,,,1.0,,,,
+gaba,taste_sugar,EPA,epaulette,0.0,False,,,,,,,
+gaba,taste_sugar,FB,fan-shaped body (navigation),0.0,False,,,1.0,,,,
+gaba,taste_sugar,FLA,flange,0.0,False,,,1.0,,,,
+gaba,taste_sugar,GA,gall,0.0,False,,,1.0,,,,
+gaba,taste_sugar,GNG,"gnathal ganglia (taste, feeding, motor output)",5147.5,True,,1.0,,1.2660000324249268,1.7760000228881836,2.683000087738037,8.47700023651123
+gaba,taste_sugar,GOR,gorget,0.0,False,,,1.0,,,,
+gaba,taste_sugar,IB,inferior bridge,0.0,False,,,1.0,,,,
+gaba,taste_sugar,ICL,inferior clamp,0.0,False,,,1.0,,,,
+gaba,taste_sugar,IPS,inferior posterior slope (steering),3.4666667,False,,,0.8,6.3460001945495605,19.135000228881836,57.01900100708008,2035.095947265625
+gaba,taste_sugar,LA,lamina (vision),0.0,False,,,1.0,,,,
+gaba,taste_sugar,LAL,lateral accessory lobe (steering),3.2,False,,,1.0,2.812000036239624,14.479000091552734,16.45800018310547,5478.22998046875
+gaba,taste_sugar,LH,lateral horn (innate smell),0.0,False,,,1.0,,,,
+gaba,taste_sugar,LO,lobula (vision),1.6,False,,,1.0,4.583000183105469,17.5,26.04199981689453,3467.7080078125
+gaba,taste_sugar,LOP,lobula plate (motion vision),0.0,False,,,1.0,,,,
+gaba,taste_sugar,MB_CA,mushroom body calyx (memory input),0.0,False,,,1.0,,,,
+gaba,taste_sugar,MB_ML,mushroom body medial lobe (memory),0.0,False,,,1.0,,,,
+gaba,taste_sugar,MB_PED,mushroom body pedunculus,0.0,False,,,1.0,,,,
+gaba,taste_sugar,MB_VL,mushroom body vertical lobe (memory),0.0,False,,,1.0,,,,
+gaba,taste_sugar,ME,medulla (vision),0.0,False,,,0.8,,,,
+gaba,taste_sugar,NO,noduli,0.0,False,,,,,,,
+gaba,taste_sugar,OCG,ocellar ganglion,0.0,False,,,,,,,
+gaba,taste_sugar,PB,protocerebral bridge,0.0,False,,,1.0,,,,
+gaba,taste_sugar,PLP,posterior lateral protocerebrum,0.0,False,,,1.0,,,,
+gaba,taste_sugar,PRW,"prow (taste, feeding)",282.23334,True,,1.0,,1.225000023841858,1.628999948501587,2.3359999656677246,4.339000225067139
+gaba,taste_sugar,PVLP,posterior ventrolateral protocerebrum,0.0,False,,,1.0,,,,
+gaba,taste_sugar,SAD,"saddle (antennal touch, hearing)",0.0,False,,,1.0,,,,
+gaba,taste_sugar,SCL,superior clamp,0.0,False,,,1.0,,,,
+gaba,taste_sugar,SIP,superior intermediate protocerebrum,0.0,False,,,1.0,,,,
+gaba,taste_sugar,SLP,superior lateral protocerebrum,0.0,False,,,1.0,,,,
+gaba,taste_sugar,SMP,superior medial protocerebrum,1.4333333,False,,,1.0,3.0230000019073486,8.836999893188477,9.302000045776367,23474.185546875
+gaba,taste_sugar,SPS,superior posterior slope (steering),12.533334,False,,,0.8,2.0739998817443848,5.638000011444092,19.468000411987305,1236.781982421875
+gaba,taste_sugar,VES,vest,4.233333,False,,,0.8,3.1500000953674316,18.97599983215332,48.11000061035156,2489.134033203125
+gaba,taste_sugar,WED,wedge,0.0,False,,,1.0,,,,
+gaba,taste_water,AL,antennal lobe (smell),0.0,False,,,,,,,
+gaba,taste_water,AME,accessory medulla,0.0,False,,,,,,,
+gaba,taste_water,AMMC,antennal mechanosensory and motor centre,0.0,False,,,,,,,
+gaba,taste_water,AOTU,anterior optic tubercle,0.0,False,,,,,,,
+gaba,taste_water,ATL,antler,0.0,False,,,,,,,
+gaba,taste_water,AVLP,anterior ventrolateral protocerebrum,0.0,False,,,,,,,
+gaba,taste_water,BU,bulb,0.0,False,,,,,,,
+gaba,taste_water,CAN,cantle,0.0,False,,,,,,,
+gaba,taste_water,CRE,crepine,0.0,False,,,,,,,
+gaba,taste_water,EB,ellipsoid body (heading),0.0,False,,,,,,,
+gaba,taste_water,EPA,epaulette,0.0,False,,,,,,,
+gaba,taste_water,FB,fan-shaped body (navigation),0.0,False,,,,,,,
+gaba,taste_water,FLA,flange,0.0,False,,,,,,,
+gaba,taste_water,GA,gall,0.0,False,,,,,,,
+gaba,taste_water,GNG,"gnathal ganglia (taste, feeding, motor output)",851.73334,True,,1.0,,0.9639999866485596,0.9089999794960022,1.2549999952316284,5.613999843597412
+gaba,taste_water,GOR,gorget,0.0,False,,,,,,,
+gaba,taste_water,IB,inferior bridge,0.0,False,,,,,,,
+gaba,taste_water,ICL,inferior clamp,0.06666667,False,,,,0.0,0.0,0.0,45.0
+gaba,taste_water,IPS,inferior posterior slope (steering),0.0,False,,,1.0,,,,
+gaba,taste_water,LA,lamina (vision),0.0,False,,,,,,,
+gaba,taste_water,LAL,lateral accessory lobe (steering),0.0,False,,,,,,,
+gaba,taste_water,LH,lateral horn (innate smell),179.33333,True,,,,1.0540000200271606,1.0479999780654907,1.0499999523162842,1.0609999895095825
+gaba,taste_water,LO,lobula (vision),0.0,False,,,,,,,
+gaba,taste_water,LOP,lobula plate (motion vision),0.0,False,,,,,,,
+gaba,taste_water,MB_CA,mushroom body calyx (memory input),0.0,False,,,,,,,
+gaba,taste_water,MB_ML,mushroom body medial lobe (memory),0.0,False,,,,,,,
+gaba,taste_water,MB_PED,mushroom body pedunculus,0.0,False,,,,,,,
+gaba,taste_water,MB_VL,mushroom body vertical lobe (memory),0.0,False,,,,,,,
+gaba,taste_water,ME,medulla (vision),0.0,False,,,1.0,,,,
+gaba,taste_water,NO,noduli,0.0,False,,,,,,,
+gaba,taste_water,OCG,ocellar ganglion,0.0,False,,,,,,,
+gaba,taste_water,PB,protocerebral bridge,0.0,False,,,,,,,
+gaba,taste_water,PLP,posterior lateral protocerebrum,0.0,False,,,,,,,
+gaba,taste_water,PRW,"prow (taste, feeding)",43.8,True,,1.0,,1.0429999828338623,1.1260000467300415,1.1640000343322754,4.177999973297119
+gaba,taste_water,PVLP,posterior ventrolateral protocerebrum,0.0,False,,,,,,,
+gaba,taste_water,SAD,"saddle (antennal touch, hearing)",0.0,False,,,,,,,
+gaba,taste_water,SCL,superior clamp,76.9,True,,,,1.097000002861023,1.1139999628067017,1.065999984741211,1.0490000247955322
+gaba,taste_water,SIP,superior intermediate protocerebrum,0.0,False,,,,,,,
+gaba,taste_water,SLP,superior lateral protocerebrum,16.433332,False,,,,1.034000039100647,1.034000039100647,1.034000039100647,1.1360000371932983
+gaba,taste_water,SMP,superior medial protocerebrum,0.0,False,,,,,,,
+gaba,taste_water,SPS,superior posterior slope (steering),0.0,False,,,1.0,,,,
+gaba,taste_water,VES,vest,0.0,False,,,1.0,,,,
+gaba,taste_water,WED,wedge,0.0,False,,,,,,,
+gaba,touch,AL,antennal lobe (smell),52.366665,True,,0.8,,1.1269999742507935,1.1710000038146973,3.424999952316284,1171.22802734375
+gaba,touch,AME,accessory medulla,0.0,False,,,1.0,,,,
+gaba,touch,AMMC,antennal mechanosensory and motor centre,5.6,False,,,1.0,3.0360000133514404,3.3929998874664307,5.89300012588501,67.7979965209961
+gaba,touch,AOTU,anterior optic tubercle,0.0,False,,,1.0,,,,
+gaba,touch,ATL,antler,0.0,False,,,0.8,,,,
+gaba,touch,AVLP,anterior ventrolateral protocerebrum,95.26667,True,,0.5,,1.690000057220459,3.380000114440918,47.194000244140625,1283.3590087890625
+gaba,touch,BU,bulb,0.0,False,,,,,,,
+gaba,touch,CAN,cantle,0.0,False,,,,,,,
+gaba,touch,CRE,crepine,0.0,False,,,0.8,,,,
+gaba,touch,EB,ellipsoid body (heading),0.0,False,,,1.0,,,,
+gaba,touch,EPA,epaulette,0.0,False,,,,,,,
+gaba,touch,FB,fan-shaped body (navigation),0.0,False,,,0.8,,,,
+gaba,touch,FLA,flange,0.0,False,,,1.0,,,,
+gaba,touch,GA,gall,0.0,False,,,1.0,,,,
+gaba,touch,GNG,"gnathal ganglia (taste, feeding, motor output)",595.86664,True,,0.8,,1.4149999618530273,2.052000045776367,17.594999313354492,87.59100341796875
+gaba,touch,GOR,gorget,0.0,False,,,1.0,,,,
+gaba,touch,IB,inferior bridge,0.0,False,,,0.8,,,,
+gaba,touch,ICL,inferior clamp,4.5666666,False,,,0.8,2.190000057220459,4.380000114440918,97.37200164794922,4364.52587890625
+gaba,touch,IPS,inferior posterior slope (steering),118.4,True,,0.8,,1.3960000276565552,1.7619999647140503,16.28700065612793,102.54499816894531
+gaba,touch,LA,lamina (vision),0.0,False,,,0.8,,,,
+gaba,touch,LAL,lateral accessory lobe (steering),0.13333334,False,,,0.8,5.0,265.0,30722.5,191395.015625
+gaba,touch,LH,lateral horn (innate smell),0.0,False,,,0.8,,,,
+gaba,touch,LO,lobula (vision),0.6333333,False,,,0.8,2.1050000190734863,6.8420000076293945,1093.6839599609375,15292.630859375
+gaba,touch,LOP,lobula plate (motion vision),0.0,False,,,1.0,,,,
+gaba,touch,MB_CA,mushroom body calyx (memory input),0.0,False,,,1.0,,,,
+gaba,touch,MB_ML,mushroom body medial lobe (memory),0.0,False,,,1.0,,,,
+gaba,touch,MB_PED,mushroom body pedunculus,0.0,False,,,1.0,,,,
+gaba,touch,MB_VL,mushroom body vertical lobe (memory),0.0,False,,,1.0,,,,
+gaba,touch,ME,medulla (vision),107.8,True,,0.8,,1.2280000448226929,1.7009999752044678,12.501999855041504,136.2239990234375
+gaba,touch,NO,noduli,0.0,False,,,1.0,,,,
+gaba,touch,OCG,ocellar ganglion,0.0,False,,,,,,,
+gaba,touch,PB,protocerebral bridge,0.0,False,,,1.0,,,,
+gaba,touch,PLP,posterior lateral protocerebrum,3.3666666,False,,,0.8,3.8610000610351562,12.37600040435791,261.7820129394531,5902.673828125
+gaba,touch,PRW,"prow (taste, feeding)",0.0,False,,,1.0,,,,
+gaba,touch,PVLP,posterior ventrolateral protocerebrum,57.2,True,,0.8,,1.1770000457763672,2.0799999237060547,11.486000061035156,196.6959991455078
+gaba,touch,SAD,"saddle (antennal touch, hearing)",1750.1666,True,,,,1.0449999570846558,1.0399999618530273,1.2059999704360962,2.5209999084472656
+gaba,touch,SCL,superior clamp,0.0,False,,,0.8,,,,
+gaba,touch,SIP,superior intermediate protocerebrum,0.0,False,,,0.8,,,,
+gaba,touch,SLP,superior lateral protocerebrum,0.0,False,,,0.8,,,,
+gaba,touch,SMP,superior medial protocerebrum,0.16666667,False,,,0.8,8.0,40.0,18709.998046875,352777.96875
+gaba,touch,SPS,superior posterior slope (steering),125.066666,True,,0.8,,1.8389999866485596,2.9130001068115234,18.69099998474121,226.19900512695312
+gaba,touch,VES,vest,66.166664,True,,0.5,,1.6829999685287476,3.2950000762939453,44.53900146484375,230.08599853515625
+gaba,touch,WED,wedge,205.36667,True,,0.8,,1.7890000343322754,2.309999942779541,3.312999963760376,14.060999870300293
+gaba,smell,AL,antennal lobe (smell),77543.93,True,,,,1.0390000343322754,1.218999981880188,1.0010000467300415,0.9240000247955322
+gaba,smell,AME,accessory medulla,16.333334,False,,,0.8,1.5709999799728394,2.4079999923706055,9.265000343322754,12.550999641418457
+gaba,smell,AMMC,antennal mechanosensory and motor centre,20.166666,True,,0.8,,1.2070000171661377,2.115999937057495,5.091000080108643,17.900999069213867
+gaba,smell,AOTU,anterior optic tubercle,263.16666,True,,,,1.0740000009536743,1.13100004196167,1.402999997138977,2.5999999046325684
+gaba,smell,ATL,antler,1037.9,True,,,,1.1349999904632568,1.3799999952316284,1.7740000486373901,2.250999927520752
+gaba,smell,AVLP,anterior ventrolateral protocerebrum,3887.2666,True,,0.8,,1.4299999475479126,2.5850000381469727,9.717000007629395,32.0
+gaba,smell,BU,bulb,0.0,False,,,,,,,
+gaba,smell,CAN,cantle,0.0,False,,,,,,,
+gaba,smell,CRE,crepine,11031.866,True,,,,1.340000033378601,1.850000023841858,2.171999931335449,2.6459999084472656
+gaba,smell,EB,ellipsoid body (heading),0.0,False,,,1.0,,,,
+gaba,smell,EPA,epaulette,0.0,False,,,,,,,
+gaba,smell,FB,fan-shaped body (navigation),734.4667,True,,0.8,,1.593000054359436,2.6600000858306885,4.672999858856201,10.276000022888184
+gaba,smell,FLA,flange,18.9,False,,,0.5,4.938000202178955,16.031999588012695,23.986000061035156,36.577999114990234
+gaba,smell,GA,gall,0.0,False,,,1.0,,,,
+gaba,smell,GNG,"gnathal ganglia (taste, feeding, motor output)",4203.967,True,,0.8,,1.156000018119812,2.5980000495910645,6.940999984741211,12.711999893188477
+gaba,smell,GOR,gorget,22.833334,True,,0.5,,0.8180000185966492,5.751999855041504,31.19700050354004,112.01499938964844
+gaba,smell,IB,inferior bridge,386.26666,True,,0.8,,1.1369999647140503,2.009000062942505,4.789999961853027,12.220000267028809
+gaba,smell,ICL,inferior clamp,259.13333,True,,0.5,,1.4520000219345093,4.078000068664551,19.038999557495117,81.83000183105469
+gaba,smell,IPS,inferior posterior slope (steering),478.96667,True,,0.5,,1.3949999809265137,3.4660000801086426,9.282999992370605,24.882999420166016
+gaba,smell,LA,lamina (vision),0.8666667,False,,,0.5,76.9229965209961,474.2309875488281,7971.15380859375,15842.69140625
+gaba,smell,LAL,lateral accessory lobe (steering),5068.6,True,,0.8,,1.1080000400543213,1.5850000381469727,3.015000104904175,5.435999870300293
+gaba,smell,LH,lateral horn (innate smell),107459.87,True,,,,1.0449999570846558,1.159000039100647,1.1540000438690186,1.1369999647140503
+gaba,smell,LO,lobula (vision),506.6,True,,0.8,,1.2949999570846558,2.756999969482422,7.236000061035156,20.39900016784668
+gaba,smell,LOP,lobula plate (motion vision),1.8,False,,,0.8,6.8520002365112305,25.0,116.11100006103516,307.0369873046875
+gaba,smell,MB_CA,mushroom body calyx (memory input),55496.566,True,,,,1.2489999532699585,1.6699999570846558,1.6920000314712524,1.7070000171661377
+gaba,smell,MB_ML,mushroom body medial lobe (memory),83747.8,True,,,,1.6349999904632568,2.875999927520752,2.940999984741211,2.986999988555908
+gaba,smell,MB_PED,mushroom body pedunculus,1465.7,True,,,,1.3489999771118164,1.8569999933242798,1.86899995803833,1.815999984741211
+gaba,smell,MB_VL,mushroom body vertical lobe (memory),5988.2666,True,,,,1.7029999494552612,2.7899999618530273,2.821000099182129,2.8540000915527344
+gaba,smell,ME,medulla (vision),915.9,True,,0.8,,1.4010000228881836,2.190999984741211,7.306000232696533,16.524999618530273
+gaba,smell,NO,noduli,0.0,False,,,1.0,,,,
+gaba,smell,OCG,ocellar ganglion,0.0,False,,,,,,,
+gaba,smell,PB,protocerebral bridge,0.0,False,,,1.0,,,,
+gaba,smell,PLP,posterior lateral protocerebrum,8701.066,True,,,,1.0920000076293945,1.3940000534057617,1.781000018119812,2.5369999408721924
+gaba,smell,PRW,"prow (taste, feeding)",201.36667,True,,0.8,,1.475000023841858,2.619999885559082,5.1529998779296875,7.119999885559082
+gaba,smell,PVLP,posterior ventrolateral protocerebrum,1184.1333,True,,0.8,,1.2519999742507935,1.8359999656677246,3.687999963760376,9.91100025177002
+gaba,smell,SAD,"saddle (antennal touch, hearing)",248.36667,True,,0.8,,1.1469999551773071,1.7680000066757202,3.9549999237060547,8.458000183105469
+gaba,smell,SCL,superior clamp,720.93335,True,,1.0,,1.2790000438690186,1.6690000295639038,2.805000066757202,6.867000102996826
+gaba,smell,SIP,superior intermediate protocerebrum,2641.5334,True,,0.8,,1.3270000219345093,2.186000108718872,3.2049999237060547,4.510000228881836
+gaba,smell,SLP,superior lateral protocerebrum,23861.133,True,,1.0,,1.2589999437332153,1.996999979019165,2.7200000286102295,3.552999973297119
+gaba,smell,SMP,superior medial protocerebrum,13133.533,True,,0.8,,1.277999997138977,1.9279999732971191,3.197000026702881,5.078000068664551
+gaba,smell,SPS,superior posterior slope (steering),2244.7,True,,0.8,,1.284000039100647,2.2219998836517334,5.078999996185303,13.119999885559082
+gaba,smell,VES,vest,2580.0,True,,0.8,,1.125,1.8339999914169312,3.671999931335449,6.249000072479248
+gaba,smell,WED,wedge,593.3333,True,,,,0.9359999895095825,1.13100004196167,1.3839999437332153,2.8970000743865967
+gaba,vision,AL,antennal lobe (smell),0.0,False,,,,,,,
+gaba,vision,AME,accessory medulla,0.0,False,,,,,,,
+gaba,vision,AMMC,antennal mechanosensory and motor centre,0.0,False,,,,,,,
+gaba,vision,AOTU,anterior optic tubercle,0.0,False,,,,,,,
+gaba,vision,ATL,antler,0.0,False,,,,,,,
+gaba,vision,AVLP,anterior ventrolateral protocerebrum,0.0,False,,,,,,,
+gaba,vision,BU,bulb,0.0,False,,,,,,,
+gaba,vision,CAN,cantle,0.0,False,,,,,,,
+gaba,vision,CRE,crepine,0.0,False,,,,,,,
+gaba,vision,EB,ellipsoid body (heading),0.0,False,,,,,,,
+gaba,vision,EPA,epaulette,0.0,False,,,,,,,
+gaba,vision,FB,fan-shaped body (navigation),0.0,False,,,,,,,
+gaba,vision,FLA,flange,0.0,False,,,,,,,
+gaba,vision,GA,gall,0.0,False,,,,,,,
+gaba,vision,GNG,"gnathal ganglia (taste, feeding, motor output)",4.4666667,False,,,,0.8209999799728394,0.14900000393390656,0.37299999594688416,0.0
+gaba,vision,GOR,gorget,0.0,False,,,,,,,
+gaba,vision,IB,inferior bridge,0.0,False,,,,,,,
+gaba,vision,ICL,inferior clamp,0.0,False,,,,,,,
+gaba,vision,IPS,inferior posterior slope (steering),828.9667,True,,,,0.9919999837875366,0.9959999918937683,0.9929999709129333,1.0160000324249268
+gaba,vision,LA,lamina (vision),19632.1,True,,,,0.9599999785423279,0.9169999957084656,0.8820000290870667,0.8519999980926514
+gaba,vision,LAL,lateral accessory lobe (steering),0.0,False,,,,,,,
+gaba,vision,LH,lateral horn (innate smell),0.0,False,,,,,,,
+gaba,vision,LO,lobula (vision),49.0,True,0.5,,,1.0540000200271606,0.421999990940094,0.0,0.0
+gaba,vision,LOP,lobula plate (motion vision),0.0,False,,,,,,,
+gaba,vision,MB_CA,mushroom body calyx (memory input),0.0,False,,,,,,,
+gaba,vision,MB_ML,mushroom body medial lobe (memory),0.0,False,,,,,,,
+gaba,vision,MB_PED,mushroom body pedunculus,0.0,False,,,,,,,
+gaba,vision,MB_VL,mushroom body vertical lobe (memory),0.0,False,,,,,,,
+gaba,vision,ME,medulla (vision),22355.934,True,,,,0.9869999885559082,0.9660000205039978,0.9679999947547913,0.9559999704360962
+gaba,vision,NO,noduli,0.0,False,,,,,,,
+gaba,vision,OCG,ocellar ganglion,128.83333,True,,,,1.0010000467300415,0.9649999737739563,0.9829999804496765,0.9160000085830688
+gaba,vision,PB,protocerebral bridge,0.0,False,,,,,,,
+gaba,vision,PLP,posterior lateral protocerebrum,8.766666,False,,,,0.9129999876022339,0.9129999876022339,1.065000057220459,1.2170000076293945
+gaba,vision,PRW,"prow (taste, feeding)",0.0,False,,,,,,,
+gaba,vision,PVLP,posterior ventrolateral protocerebrum,0.0,False,,,,,,,
+gaba,vision,SAD,"saddle (antennal touch, hearing)",0.0,False,,,,,,,
+gaba,vision,SCL,superior clamp,0.0,False,,,,,,,
+gaba,vision,SIP,superior intermediate protocerebrum,0.0,False,,,,,,,
+gaba,vision,SLP,superior lateral protocerebrum,0.0,False,,,,,,,
+gaba,vision,SMP,superior medial protocerebrum,0.0,False,,,,,,,
+gaba,vision,SPS,superior posterior slope (steering),547.3,True,,,,0.9959999918937683,0.9879999756813049,0.9909999966621399,0.9929999709129333
+gaba,vision,VES,vest,0.0,False,,,,,,,
+gaba,vision,WED,wedge,0.0,False,,,,,,,
+gaba,ocelli,AL,antennal lobe (smell),0.0,False,,,,,,,
+gaba,ocelli,AME,accessory medulla,0.0,False,,,,,,,
+gaba,ocelli,AMMC,antennal mechanosensory and motor centre,3.1666667,False,,,,1.0529999732971191,1.5789999961853027,1.0529999732971191,0.9470000267028809
+gaba,ocelli,AOTU,anterior optic tubercle,0.0,False,,,,,,,
+gaba,ocelli,ATL,antler,0.0,False,,,,,,,
+gaba,ocelli,AVLP,anterior ventrolateral protocerebrum,6.1,False,,,,0.8199999928474426,1.0379999876022339,1.3109999895095825,0.7649999856948853
+gaba,ocelli,BU,bulb,0.0,False,,,,,,,
+gaba,ocelli,CAN,cantle,0.0,False,,,,,,,
+gaba,ocelli,CRE,crepine,0.0,False,,,,,,,
+gaba,ocelli,EB,ellipsoid body (heading),0.0,False,,,,,,,
+gaba,ocelli,EPA,epaulette,0.0,False,,,,,,,
+gaba,ocelli,FB,fan-shaped body (navigation),0.0,False,,,,,,,
+gaba,ocelli,FLA,flange,0.0,False,,,,,,,
+gaba,ocelli,GA,gall,0.0,False,,,,,,,
+gaba,ocelli,GNG,"gnathal ganglia (taste, feeding, motor output)",61.9,True,1.0,,,0.9589999914169312,0.5920000076293945,0.527999997138977,0.3659999966621399
+gaba,ocelli,GOR,gorget,0.16666667,False,,,,2.0,2.0,6.0,0.0
+gaba,ocelli,IB,inferior bridge,0.0,False,,,,,,,
+gaba,ocelli,ICL,inferior clamp,4.1666665,False,,,,0.8799999952316284,0.6399999856948853,1.2799999713897705,1.1200000047683716
+gaba,ocelli,IPS,inferior posterior slope (steering),323.96667,True,,,,1.0099999904632568,1.0230000019073486,0.9890000224113464,1.0579999685287476
+gaba,ocelli,LA,lamina (vision),0.0,False,,,,,,,
+gaba,ocelli,LAL,lateral accessory lobe (steering),0.13333334,False,,,,0.0,5.0,2.5,0.0
+gaba,ocelli,LH,lateral horn (innate smell),0.0,False,,,,,,,
+gaba,ocelli,LO,lobula (vision),101.4,True,,,,1.0160000324249268,1.0520000457763672,1.0089999437332153,0.9660000205039978
+gaba,ocelli,LOP,lobula plate (motion vision),0.0,False,,,,,,,
+gaba,ocelli,MB_CA,mushroom body calyx (memory input),0.0,False,,,,,,,
+gaba,ocelli,MB_ML,mushroom body medial lobe (memory),0.0,False,,,,,,,
+gaba,ocelli,MB_PED,mushroom body pedunculus,0.0,False,,,,,,,
+gaba,ocelli,MB_VL,mushroom body vertical lobe (memory),0.0,False,,,,,,,
+gaba,ocelli,ME,medulla (vision),108.066666,True,,,,0.9470000267028809,0.9869999885559082,0.8360000252723694,0.8199999928474426
+gaba,ocelli,NO,noduli,0.0,False,,,,,,,
+gaba,ocelli,OCG,ocellar ganglion,0.0,False,,,,,,,
+gaba,ocelli,PB,protocerebral bridge,0.0,False,,,,,,,
+gaba,ocelli,PLP,posterior lateral protocerebrum,73.36667,True,,,,0.9399999976158142,0.8859999775886536,0.7540000081062317,0.550000011920929
+gaba,ocelli,PRW,"prow (taste, feeding)",0.0,False,,,,,,,
+gaba,ocelli,PVLP,posterior ventrolateral protocerebrum,2.1333334,False,,,,0.9369999766349792,0.781000018119812,1.406000018119812,0.625
+gaba,ocelli,SAD,"saddle (antennal touch, hearing)",99.7,True,,,,1.00600004196167,0.859000027179718,0.9599999785423279,0.7960000038146973
+gaba,ocelli,SCL,superior clamp,0.0,False,,,,,,,
+gaba,ocelli,SIP,superior intermediate protocerebrum,0.0,False,,,,,,,
+gaba,ocelli,SLP,superior lateral protocerebrum,0.033333335,False,,,,0.0,0.0,0.0,0.0
+gaba,ocelli,SMP,superior medial protocerebrum,0.1,False,,,,0.0,0.0,0.0,0.0
+gaba,ocelli,SPS,superior posterior slope (steering),655.86664,True,,,,0.996999979019165,0.9819999933242798,0.9829999804496765,0.9129999876022339
+gaba,ocelli,VES,vest,0.16666667,False,,,,2.0,2.0,2.0,2.0
+gaba,ocelli,WED,wedge,0.0,False,,,,,,,
+gaba,all_senses,AL,antennal lobe (smell),77520.47,True,,,,1.0390000343322754,1.2200000286102295,1.0010000467300415,0.9240000247955322
+gaba,all_senses,AME,accessory medulla,12.466666,False,,,0.8,1.871999979019165,2.888000011444092,12.673999786376953,16.871999740600586
+gaba,all_senses,AMMC,antennal mechanosensory and motor centre,28.3,True,,0.8,,1.5429999828338623,1.7899999618530273,4.629000186920166,15.029000282287598
+gaba,all_senses,AOTU,anterior optic tubercle,263.33334,True,,1.0,,1.0720000267028809,1.1339999437332153,1.468000054359436,3.065999984741211
+gaba,all_senses,ATL,antler,1028.3334,True,,,,1.1299999952316284,1.3910000324249268,1.7990000247955322,2.2820000648498535
+gaba,all_senses,AVLP,anterior ventrolateral protocerebrum,4001.9666,True,,0.8,,1.4179999828338623,2.565999984741211,9.762999534606934,34.5880012512207
+gaba,all_senses,BU,bulb,0.0,False,,,,,,,
+gaba,all_senses,CAN,cantle,0.0,False,,,,,,,
+gaba,all_senses,CRE,crepine,10984.767,True,,,,1.3420000076293945,1.8550000190734863,2.180000066757202,2.684000015258789
+gaba,all_senses,EB,ellipsoid body (heading),0.0,False,,,1.0,,,,
+gaba,all_senses,EPA,epaulette,0.0,False,,,,,,,
+gaba,all_senses,FB,fan-shaped body (navigation),722.7,True,,0.8,,1.6089999675750732,2.7219998836517334,4.816999912261963,11.182999610900879
+gaba,all_senses,FLA,flange,19.3,False,,,0.5,4.90500020980835,16.14900016784668,23.229999542236328,37.51300048828125
+gaba,all_senses,GA,gall,0.0,False,,,1.0,,,,
+gaba,all_senses,GNG,"gnathal ganglia (taste, feeding, motor output)",7843.9,True,,0.8,,1.190000057220459,1.86899995803833,4.443999767303467,7.834000110626221
+gaba,all_senses,GOR,gorget,11.433333,False,,,0.5,1.2239999771118164,12.215999603271484,67.9010009765625,239.9709930419922
+gaba,all_senses,IB,inferior bridge,381.7,True,,0.8,,1.1519999504089355,2.069000005722046,4.864999771118164,13.260000228881836
+gaba,all_senses,ICL,inferior clamp,244.56667,True,,0.5,,1.472000002861023,4.410999774932861,20.444000244140625,93.9229965209961
+gaba,all_senses,IPS,inferior posterior slope (steering),1448.1666,True,,0.8,,1.1440000534057617,1.878999948501587,3.938999891281128,9.930000305175781
+gaba,all_senses,LA,lamina (vision),19628.0,True,,,,0.968999981880188,0.9440000057220459,1.3020000457763672,1.6030000448226929
+gaba,all_senses,LAL,lateral accessory lobe (steering),5048.1,True,,0.8,,1.11899995803833,1.6019999980926514,3.055000066757202,5.639999866485596
+gaba,all_senses,LH,lateral horn (innate smell),107414.97,True,,,,1.0440000295639038,1.159999966621399,1.1540000438690186,1.1390000581741333
+gaba,all_senses,LO,lobula (vision),475.76666,True,,0.8,,1.4520000219345093,2.947999954223633,7.955999851226807,23.33300018310547
+gaba,all_senses,LOP,lobula plate (motion vision),2.6333334,False,,,0.8,9.494000434875488,18.733999252319336,83.41799926757812,210.0
+gaba,all_senses,MB_CA,mushroom body calyx (memory input),55448.934,True,,,,1.25,1.6720000505447388,1.6929999589920044,1.7089999914169312
+gaba,all_senses,MB_ML,mushroom body medial lobe (memory),83633.97,True,,,,1.6369999647140503,2.882999897003174,2.944999933242798,2.990999937057495
+gaba,all_senses,MB_PED,mushroom body pedunculus,1463.8334,True,,,,1.3530000448226929,1.8609999418258667,1.871000051498413,1.8200000524520874
+gaba,all_senses,MB_VL,mushroom body vertical lobe (memory),5971.1,True,,,,1.7089999914169312,2.8010001182556152,2.8289999961853027,2.86299991607666
+gaba,all_senses,ME,medulla (vision),23276.066,True,,,,1.0140000581741333,1.0230000019073486,1.246999979019165,1.6430000066757202
+gaba,all_senses,NO,noduli,0.0,False,,,1.0,,,,
+gaba,all_senses,OCG,ocellar ganglion,142.6,True,,,,1.0379999876022339,1.149999976158142,1.4630000591278076,1.8259999752044678
+gaba,all_senses,PB,protocerebral bridge,0.0,False,,,1.0,,,,
+gaba,all_senses,PLP,posterior lateral protocerebrum,8655.8,True,,,,1.0989999771118164,1.4019999504089355,1.8209999799728394,2.697000026702881
+gaba,all_senses,PRW,"prow (taste, feeding)",370.53333,True,,0.8,,1.3849999904632568,1.7450000047683716,3.4149999618530273,4.625999927520752
+gaba,all_senses,PVLP,posterior ventrolateral protocerebrum,1235.7667,True,,0.8,,1.2359999418258667,1.809000015258789,3.9010000228881836,10.498000144958496
+gaba,all_senses,SAD,"saddle (antennal touch, hearing)",2013.1,True,,,,1.034999966621399,1.1019999980926514,1.4819999933242798,2.296999931335449
+gaba,all_senses,SCL,superior clamp,713.06665,True,,1.0,,1.2990000247955322,1.684000015258789,2.8299999237060547,7.60099983215332
+gaba,all_senses,SIP,superior intermediate protocerebrum,2624.5,True,,0.8,,1.3270000219345093,2.191999912261963,3.2360000610351562,4.640999794006348
+gaba,all_senses,SLP,superior lateral protocerebrum,23850.367,True,,1.0,,1.2589999437332153,1.9950000047683716,2.7239999771118164,3.61899995803833
+gaba,all_senses,SMP,superior medial protocerebrum,13115.733,True,,0.8,,1.2769999504089355,1.9329999685287476,3.2009999752044678,5.224999904632568
+gaba,all_senses,SPS,superior posterior slope (steering),2879.4666,True,,0.8,,1.2879999876022339,2.0139999389648438,4.419000148773193,11.359999656677246
+gaba,all_senses,VES,vest,2726.8333,True,,0.8,,1.128999948501587,1.8660000562667847,3.621000051498413,6.160999774932861
+gaba,all_senses,WED,wedge,682.93335,True,,1.0,,1.1480000019073486,1.5410000085830688,2.190999984741211,4.635000228881836
+motor,taste_sugar,AL,antennal lobe (smell),0.0,False,,,,,,,
+motor,taste_sugar,AME,accessory medulla,0.0,False,,,,,,,
+motor,taste_sugar,AMMC,antennal mechanosensory and motor centre,0.0,False,,,,,,,
+motor,taste_sugar,AOTU,anterior optic tubercle,0.0,False,,,,,,,
+motor,taste_sugar,ATL,antler,0.0,False,,,,,,,
+motor,taste_sugar,AVLP,anterior ventrolateral protocerebrum,0.0,False,,,,,,,
+motor,taste_sugar,BU,bulb,0.0,False,,,,,,,
+motor,taste_sugar,CAN,cantle,0.0,False,,,,,,,
+motor,taste_sugar,CRE,crepine,0.0,False,,,,,,,
+motor,taste_sugar,EB,ellipsoid body (heading),0.0,False,,,,,,,
+motor,taste_sugar,EPA,epaulette,0.0,False,,,,,,,
+motor,taste_sugar,FB,fan-shaped body (navigation),0.0,False,,,,,,,
+motor,taste_sugar,FLA,flange,0.0,False,,,,,,,
+motor,taste_sugar,GA,gall,0.0,False,,,,,,,
+motor,taste_sugar,GNG,"gnathal ganglia (taste, feeding, motor output)",5147.5,True,,,,0.9359999895095825,0.8970000147819519,0.8479999899864197,0.7319999933242798
+motor,taste_sugar,GOR,gorget,0.0,False,,,,,,,
+motor,taste_sugar,IB,inferior bridge,0.0,False,,,,,,,
+motor,taste_sugar,ICL,inferior clamp,0.0,False,,,,,,,
+motor,taste_sugar,IPS,inferior posterior slope (steering),3.4666667,False,,,,1.0579999685287476,0.09600000083446503,0.0,0.0
+motor,taste_sugar,LA,lamina (vision),0.0,False,,,,,,,
+motor,taste_sugar,LAL,lateral accessory lobe (steering),3.2,False,,,,0.20800000429153442,0.7289999723434448,1.4579999446868896,1.3539999723434448
+motor,taste_sugar,LH,lateral horn (innate smell),0.0,False,,,,,,,
+motor,taste_sugar,LO,lobula (vision),1.6,False,,,,0.4169999957084656,1.6670000553131104,0.8330000042915344,1.6670000553131104
+motor,taste_sugar,LOP,lobula plate (motion vision),0.0,False,,,,,,,
+motor,taste_sugar,MB_CA,mushroom body calyx (memory input),0.0,False,,,,,,,
+motor,taste_sugar,MB_ML,mushroom body medial lobe (memory),0.0,False,,,,,,,
+motor,taste_sugar,MB_PED,mushroom body pedunculus,0.0,False,,,,,,,
+motor,taste_sugar,MB_VL,mushroom body vertical lobe (memory),0.0,False,,,,,,,
+motor,taste_sugar,ME,medulla (vision),0.0,False,,,,,,,
+motor,taste_sugar,NO,noduli,0.0,False,,,,,,,
+motor,taste_sugar,OCG,ocellar ganglion,0.0,False,,,,,,,
+motor,taste_sugar,PB,protocerebral bridge,0.0,False,,,,,,,
+motor,taste_sugar,PLP,posterior lateral protocerebrum,0.0,False,,,,,,,
+motor,taste_sugar,PRW,"prow (taste, feeding)",282.23334,True,,,,0.9380000233650208,0.9769999980926514,1.1100000143051147,0.9990000128746033
+motor,taste_sugar,PVLP,posterior ventrolateral protocerebrum,0.0,False,,,,,,,
+motor,taste_sugar,SAD,"saddle (antennal touch, hearing)",0.0,False,,,,,,,
+motor,taste_sugar,SCL,superior clamp,0.0,False,,,,,,,
+motor,taste_sugar,SIP,superior intermediate protocerebrum,0.0,False,,,,,,,
+motor,taste_sugar,SLP,superior lateral protocerebrum,0.0,False,,,,,,,
+motor,taste_sugar,SMP,superior medial protocerebrum,1.4333333,False,,,,1.3949999809265137,0.6980000138282776,0.4650000035762787,1.3949999809265137
+motor,taste_sugar,SPS,superior posterior slope (steering),12.533334,False,,,,0.878000020980835,1.1440000534057617,1.25,1.3029999732971191
+motor,taste_sugar,VES,vest,4.233333,False,,,,1.0240000486373901,2.2049999237060547,2.125999927520752,2.5980000495910645
+motor,taste_sugar,WED,wedge,0.0,False,,,,,,,
+motor,taste_water,AL,antennal lobe (smell),0.0,False,,,,,,,
+motor,taste_water,AME,accessory medulla,0.0,False,,,,,,,
+motor,taste_water,AMMC,antennal mechanosensory and motor centre,0.0,False,,,,,,,
+motor,taste_water,AOTU,anterior optic tubercle,0.0,False,,,,,,,
+motor,taste_water,ATL,antler,0.0,False,,,,,,,
+motor,taste_water,AVLP,anterior ventrolateral protocerebrum,0.0,False,,,,,,,
+motor,taste_water,BU,bulb,0.0,False,,,,,,,
+motor,taste_water,CAN,cantle,0.0,False,,,,,,,
+motor,taste_water,CRE,crepine,0.0,False,,,,,,,
+motor,taste_water,EB,ellipsoid body (heading),0.0,False,,,,,,,
+motor,taste_water,EPA,epaulette,0.0,False,,,,,,,
+motor,taste_water,FB,fan-shaped body (navigation),0.0,False,,,,,,,
+motor,taste_water,FLA,flange,0.0,False,,,,,,,
+motor,taste_water,GA,gall,0.0,False,,,,,,,
+motor,taste_water,GNG,"gnathal ganglia (taste, feeding, motor output)",851.73334,True,,,,0.9800000190734863,0.7850000262260437,0.7490000128746033,0.7160000205039978
+motor,taste_water,GOR,gorget,0.0,False,,,,,,,
+motor,taste_water,IB,inferior bridge,0.0,False,,,,,,,
+motor,taste_water,ICL,inferior clamp,0.06666667,False,,,,0.0,0.0,0.0,0.0
+motor,taste_water,IPS,inferior posterior slope (steering),0.0,False,,,,,,,
+motor,taste_water,LA,lamina (vision),0.0,False,,,,,,,
+motor,taste_water,LAL,lateral accessory lobe (steering),0.0,False,,,,,,,
+motor,taste_water,LH,lateral horn (innate smell),179.33333,True,,,,0.9649999737739563,0.8159999847412109,0.7770000100135803,0.7639999985694885
+motor,taste_water,LO,lobula (vision),0.0,False,,,,,,,
+motor,taste_water,LOP,lobula plate (motion vision),0.0,False,,,,,,,
+motor,taste_water,MB_CA,mushroom body calyx (memory input),0.0,False,,,,,,,
+motor,taste_water,MB_ML,mushroom body medial lobe (memory),0.0,False,,,,,,,
+motor,taste_water,MB_PED,mushroom body pedunculus,0.0,False,,,,,,,
+motor,taste_water,MB_VL,mushroom body vertical lobe (memory),0.0,False,,,,,,,
+motor,taste_water,ME,medulla (vision),0.0,False,,,,,,,
+motor,taste_water,NO,noduli,0.0,False,,,,,,,
+motor,taste_water,OCG,ocellar ganglion,0.0,False,,,,,,,
+motor,taste_water,PB,protocerebral bridge,0.0,False,,,,,,,
+motor,taste_water,PLP,posterior lateral protocerebrum,0.0,False,,,,,,,
+motor,taste_water,PRW,"prow (taste, feeding)",43.8,True,,,,0.906000018119812,0.609000027179718,0.593999981880188,0.6010000109672546
+motor,taste_water,PVLP,posterior ventrolateral protocerebrum,0.0,False,,,,,,,
+motor,taste_water,SAD,"saddle (antennal touch, hearing)",0.0,False,,,,,,,
+motor,taste_water,SCL,superior clamp,76.9,True,,,,0.9710000157356262,0.75,0.6980000138282776,0.6850000023841858
+motor,taste_water,SIP,superior intermediate protocerebrum,0.0,False,,,,,,,
+motor,taste_water,SLP,superior lateral protocerebrum,16.433332,False,,,,0.8920000195503235,0.7099999785423279,0.6690000295639038,0.6899999976158142
+motor,taste_water,SMP,superior medial protocerebrum,0.0,False,,,,,,,
+motor,taste_water,SPS,superior posterior slope (steering),0.0,False,,,,,,,
+motor,taste_water,VES,vest,0.0,False,,,,,,,
+motor,taste_water,WED,wedge,0.0,False,,,,,,,
+motor,touch,AL,antennal lobe (smell),52.366665,True,,,,0.9990000128746033,0.9480000138282776,0.9039999842643738,0.9480000138282776
+motor,touch,AME,accessory medulla,0.0,False,,,,,,,
+motor,touch,AMMC,antennal mechanosensory and motor centre,5.6,False,,,,1.4290000200271606,0.8330000042915344,0.8930000066757202,1.190000057220459
+motor,touch,AOTU,anterior optic tubercle,0.0,False,,,,,,,
+motor,touch,ATL,antler,0.0,False,,,,,,,
+motor,touch,AVLP,anterior ventrolateral protocerebrum,95.26667,True,0.5,,,1.1160000562667847,0.4860000014305115,0.5460000038146973,0.39899998903274536
+motor,touch,BU,bulb,0.0,False,,,,,,,
+motor,touch,CAN,cantle,0.0,False,,,,,,,
+motor,touch,CRE,crepine,0.0,False,,,,,,,
+motor,touch,EB,ellipsoid body (heading),0.0,False,,,,,,,
+motor,touch,EPA,epaulette,0.0,False,,,,,,,
+motor,touch,FB,fan-shaped body (navigation),0.0,False,,,,,,,
+motor,touch,FLA,flange,0.0,False,,,,,,,
+motor,touch,GA,gall,0.0,False,,,,,,,
+motor,touch,GNG,"gnathal ganglia (taste, feeding, motor output)",595.86664,True,0.5,,,0.9490000009536743,0.4569999873638153,0.35199999809265137,0.3330000042915344
+motor,touch,GOR,gorget,0.0,False,,,,,,,
+motor,touch,IB,inferior bridge,0.0,False,,,,,,,
+motor,touch,ICL,inferior clamp,4.5666666,False,,,,1.1679999828338623,0.0,0.0,0.0
+motor,touch,IPS,inferior posterior slope (steering),118.4,True,,,,0.9570000171661377,0.8389999866485596,0.8309999704360962,0.824999988079071
+motor,touch,LA,lamina (vision),0.0,False,,,,,,,
+motor,touch,LAL,lateral accessory lobe (steering),0.13333334,False,,,,0.0,0.0,0.0,0.0
+motor,touch,LH,lateral horn (innate smell),0.0,False,,,,,,,
+motor,touch,LO,lobula (vision),0.6333333,False,,,,1.5789999961853027,1.0529999732971191,1.0529999732971191,0.0
+motor,touch,LOP,lobula plate (motion vision),0.0,False,,,,,,,
+motor,touch,MB_CA,mushroom body calyx (memory input),0.0,False,,,,,,,
+motor,touch,MB_ML,mushroom body medial lobe (memory),0.0,False,,,,,,,
+motor,touch,MB_PED,mushroom body pedunculus,0.0,False,,,,,,,
+motor,touch,MB_VL,mushroom body vertical lobe (memory),0.0,False,,,,,,,
+motor,touch,ME,medulla (vision),107.8,True,,,,0.9679999947547913,1.0850000381469727,1.0169999599456787,1.159999966621399
+motor,touch,NO,noduli,0.0,False,,,,,,,
+motor,touch,OCG,ocellar ganglion,0.0,False,,,,,,,
+motor,touch,PB,protocerebral bridge,0.0,False,,,,,,,
+motor,touch,PLP,posterior lateral protocerebrum,3.3666666,False,,,,0.9900000095367432,0.0989999994635582,0.0,0.0
+motor,touch,PRW,"prow (taste, feeding)",0.0,False,,,,,,,
+motor,touch,PVLP,posterior ventrolateral protocerebrum,57.2,True,0.5,,,1.0720000267028809,0.38999998569488525,0.367000013589859,0.40799999237060547
+motor,touch,SAD,"saddle (antennal touch, hearing)",1750.1666,True,,,,1.0,0.9419999718666077,0.9160000085830688,0.8889999985694885
+motor,touch,SCL,superior clamp,0.0,False,,,,,,,
+motor,touch,SIP,superior intermediate protocerebrum,0.0,False,,,,,,,
+motor,touch,SLP,superior lateral protocerebrum,0.0,False,,,,,,,
+motor,touch,SMP,superior medial protocerebrum,0.16666667,False,,,,2.0,0.0,0.0,0.0
+motor,touch,SPS,superior posterior slope (steering),125.066666,True,,,,0.8930000066757202,0.8080000281333923,0.722000002861023,0.5460000038146973
+motor,touch,VES,vest,66.166664,True,0.5,,,1.0180000066757202,0.3630000054836273,0.36800000071525574,0.3779999911785126
+motor,touch,WED,wedge,205.36667,True,,,,1.0829999446868896,0.7300000190734863,0.7559999823570251,0.7139999866485596
+motor,smell,AL,antennal lobe (smell),77543.93,True,,,,0.9990000128746033,1.0,0.9990000128746033,0.9980000257492065
+motor,smell,AME,accessory medulla,16.333334,False,,,,0.8980000019073486,0.652999997138977,0.7549999952316284,0.6729999780654907
+motor,smell,AMMC,antennal mechanosensory and motor centre,20.166666,True,0.2,,,0.4959999918937683,0.4129999876022339,0.0,0.0
+motor,smell,AOTU,anterior optic tubercle,263.16666,True,,,,0.9879999756813049,0.9739999771118164,0.9660000205039978,0.9490000009536743
+motor,smell,ATL,antler,1037.9,True,,,,0.9940000176429749,0.9890000224113464,0.9869999885559082,0.9890000224113464
+motor,smell,AVLP,anterior ventrolateral protocerebrum,3887.2666,True,,,,0.9900000095367432,0.9919999837875366,0.9940000176429749,0.9860000014305115
+motor,smell,BU,bulb,0.0,False,,,,,,,
+motor,smell,CAN,cantle,0.0,False,,,,,,,
+motor,smell,CRE,crepine,11031.866,True,,,,0.9980000257492065,0.9980000257492065,0.9929999709129333,0.9940000176429749
+motor,smell,EB,ellipsoid body (heading),0.0,False,,,,,,,
+motor,smell,EPA,epaulette,0.0,False,,,,,,,
+motor,smell,FB,fan-shaped body (navigation),734.4667,True,,,,0.9810000061988831,0.972000002861023,0.996999979019165,0.972000002861023
+motor,smell,FLA,flange,18.9,False,,,,0.7049999833106995,0.3880000114440918,0.08799999952316284,0.08799999952316284
+motor,smell,GA,gall,0.0,False,,,,,,,
+motor,smell,GNG,"gnathal ganglia (taste, feeding, motor output)",4203.967,True,0.8,,,0.8450000286102295,0.6110000014305115,0.39500001072883606,0.3199999928474426
+motor,smell,GOR,gorget,22.833334,True,,,,1.0360000133514404,1.152999997138977,1.2410000562667847,1.152999997138977
+motor,smell,IB,inferior bridge,386.26666,True,,,,1.0149999856948853,1.00600004196167,1.0019999742507935,0.9480000138282776
+motor,smell,ICL,inferior clamp,259.13333,True,,,,0.984000027179718,0.9700000286102295,1.090999960899353,1.0679999589920044
+motor,smell,IPS,inferior posterior slope (steering),478.96667,True,,,,0.9309999942779541,0.9100000262260437,0.9490000009536743,0.9179999828338623
+motor,smell,LA,lamina (vision),0.8666667,False,,,,0.38499999046325684,1.5379999876022339,0.7689999938011169,0.0
+motor,smell,LAL,lateral accessory lobe (steering),5068.6,True,,,,0.9980000257492065,0.9869999885559082,0.9869999885559082,0.9890000224113464
+motor,smell,LH,lateral horn (innate smell),107459.87,True,,,,1.0,1.0,0.9990000128746033,0.9990000128746033
+motor,smell,LO,lobula (vision),506.6,True,,,,1.003999948501587,0.9750000238418579,0.9520000219345093,0.9279999732971191
+motor,smell,LOP,lobula plate (motion vision),1.8,False,,,,1.8519999980926514,1.8519999980926514,0.5559999942779541,0.0
+motor,smell,MB_CA,mushroom body calyx (memory input),55496.566,True,,,,1.0010000467300415,1.0010000467300415,0.9990000128746033,0.9980000257492065
+motor,smell,MB_ML,mushroom body medial lobe (memory),83747.8,True,,,,1.0010000467300415,1.0,0.9990000128746033,0.996999979019165
+motor,smell,MB_PED,mushroom body pedunculus,1465.7,True,,,,0.9980000257492065,0.9990000128746033,0.9959999918937683,0.9950000047683716
+motor,smell,MB_VL,mushroom body vertical lobe (memory),5988.2666,True,,,,1.003000020980835,1.003999948501587,0.9950000047683716,0.996999979019165
+motor,smell,ME,medulla (vision),915.9,True,,,,0.9430000185966492,0.7900000214576721,0.7960000038146973,0.7149999737739563
+motor,smell,NO,noduli,0.0,False,,,,,,,
+motor,smell,OCG,ocellar ganglion,0.0,False,,,,,,,
+motor,smell,PB,protocerebral bridge,0.0,False,,,,,,,
+motor,smell,PLP,posterior lateral protocerebrum,8701.066,True,,,,1.0,0.9879999756813049,0.9750000238418579,0.9729999899864197
+motor,smell,PRW,"prow (taste, feeding)",201.36667,True,,,,0.9150000214576721,0.8759999871253967,0.8240000009536743,0.7900000214576721
+motor,smell,PVLP,posterior ventrolateral protocerebrum,1184.1333,True,,,,0.9879999756813049,1.003999948501587,0.9909999966621399,0.9829999804496765
+motor,smell,SAD,"saddle (antennal touch, hearing)",248.36667,True,0.8,,,0.7929999828338623,0.6240000128746033,0.24799999594688416,0.20499999821186066
+motor,smell,SCL,superior clamp,720.93335,True,,,,0.9879999756813049,0.9810000061988831,0.9670000076293945,0.9620000123977661
+motor,smell,SIP,superior intermediate protocerebrum,2641.5334,True,,,,1.0,0.9950000047683716,1.003999948501587,0.996999979019165
+motor,smell,SLP,superior lateral protocerebrum,23861.133,True,,,,0.9980000257492065,0.996999979019165,0.9959999918937683,0.9909999966621399
+motor,smell,SMP,superior medial protocerebrum,13133.533,True,,,,0.9990000128746033,0.9959999918937683,0.9990000128746033,0.996999979019165
+motor,smell,SPS,superior posterior slope (steering),2244.7,True,1.0,,,0.8949999809265137,0.7549999952316284,0.5849999785423279,0.4959999918937683
+motor,smell,VES,vest,2580.0,True,,,,0.9520000219345093,0.9200000166893005,0.8659999966621399,0.8379999995231628
+motor,smell,WED,wedge,593.3333,True,,,,0.9919999837875366,0.9980000257492065,1.0119999647140503,0.8820000290870667
+motor,vision,AL,antennal lobe (smell),0.0,False,,,,,,,
+motor,vision,AME,accessory medulla,0.0,False,,,,,,,
+motor,vision,AMMC,antennal mechanosensory and motor centre,0.0,False,,,,,,,
+motor,vision,AOTU,anterior optic tubercle,0.0,False,,,,,,,
+motor,vision,ATL,antler,0.0,False,,,,,,,
+motor,vision,AVLP,anterior ventrolateral protocerebrum,0.0,False,,,,,,,
+motor,vision,BU,bulb,0.0,False,,,,,,,
+motor,vision,CAN,cantle,0.0,False,,,,,,,
+motor,vision,CRE,crepine,0.0,False,,,,,,,
+motor,vision,EB,ellipsoid body (heading),0.0,False,,,,,,,
+motor,vision,EPA,epaulette,0.0,False,,,,,,,
+motor,vision,FB,fan-shaped body (navigation),0.0,False,,,,,,,
+motor,vision,FLA,flange,0.0,False,,,,,,,
+motor,vision,GA,gall,0.0,False,,,,,,,
+motor,vision,GNG,"gnathal ganglia (taste, feeding, motor output)",4.4666667,False,,,,0.2240000069141388,0.4480000138282776,0.29899999499320984,0.0
+motor,vision,GOR,gorget,0.0,False,,,,,,,
+motor,vision,IB,inferior bridge,0.0,False,,,,,,,
+motor,vision,ICL,inferior clamp,0.0,False,,,,,,,
+motor,vision,IPS,inferior posterior slope (steering),828.9667,True,,,,0.9150000214576721,0.7360000014305115,0.7210000157356262,0.7059999704360962
+motor,vision,LA,lamina (vision),19632.1,True,,,,1.0,0.9990000128746033,1.0,1.0
+motor,vision,LAL,lateral accessory lobe (steering),0.0,False,,,,,,,
+motor,vision,LH,lateral horn (innate smell),0.0,False,,,,,,,
+motor,vision,LO,lobula (vision),49.0,True,,,,1.0,1.0,1.0069999694824219,1.0
+motor,vision,LOP,lobula plate (motion vision),0.0,False,,,,,,,
+motor,vision,MB_CA,mushroom body calyx (memory input),0.0,False,,,,,,,
+motor,vision,MB_ML,mushroom body medial lobe (memory),0.0,False,,,,,,,
+motor,vision,MB_PED,mushroom body pedunculus,0.0,False,,,,,,,
+motor,vision,MB_VL,mushroom body vertical lobe (memory),0.0,False,,,,,,,
+motor,vision,ME,medulla (vision),22355.934,True,,,,0.9950000047683716,0.9990000128746033,0.9959999918937683,1.0010000467300415
+motor,vision,NO,noduli,0.0,False,,,,,,,
+motor,vision,OCG,ocellar ganglion,128.83333,True,0.2,,,0.4790000021457672,0.49900001287460327,0.492000013589859,0.24799999594688416
+motor,vision,PB,protocerebral bridge,0.0,False,,,,,,,
+motor,vision,PLP,posterior lateral protocerebrum,8.766666,False,,,,0.875,0.9509999752044678,0.7599999904632568,1.1790000200271606
+motor,vision,PRW,"prow (taste, feeding)",0.0,False,,,,,,,
+motor,vision,PVLP,posterior ventrolateral protocerebrum,0.0,False,,,,,,,
+motor,vision,SAD,"saddle (antennal touch, hearing)",0.0,False,,,,,,,
+motor,vision,SCL,superior clamp,0.0,False,,,,,,,
+motor,vision,SIP,superior intermediate protocerebrum,0.0,False,,,,,,,
+motor,vision,SLP,superior lateral protocerebrum,0.0,False,,,,,,,
+motor,vision,SMP,superior medial protocerebrum,0.0,False,,,,,,,
+motor,vision,SPS,superior posterior slope (steering),547.3,True,1.0,,,0.9419999718666077,0.8640000224113464,0.7139999866485596,0.49399998784065247
+motor,vision,VES,vest,0.0,False,,,,,,,
+motor,vision,WED,wedge,0.0,False,,,,,,,
+motor,ocelli,AL,antennal lobe (smell),0.0,False,,,,,,,
+motor,ocelli,AME,accessory medulla,0.0,False,,,,,,,
+motor,ocelli,AMMC,antennal mechanosensory and motor centre,3.1666667,False,,,,0.5260000228881836,0.6320000290870667,0.0,0.10499999672174454
+motor,ocelli,AOTU,anterior optic tubercle,0.0,False,,,,,,,
+motor,ocelli,ATL,antler,0.0,False,,,,,,,
+motor,ocelli,AVLP,anterior ventrolateral protocerebrum,6.1,False,,,,0.9290000200271606,0.984000027179718,0.9290000200271606,0.9290000200271606
+motor,ocelli,BU,bulb,0.0,False,,,,,,,
+motor,ocelli,CAN,cantle,0.0,False,,,,,,,
+motor,ocelli,CRE,crepine,0.0,False,,,,,,,
+motor,ocelli,EB,ellipsoid body (heading),0.0,False,,,,,,,
+motor,ocelli,EPA,epaulette,0.0,False,,,,,,,
+motor,ocelli,FB,fan-shaped body (navigation),0.0,False,,,,,,,
+motor,ocelli,FLA,flange,0.0,False,,,,,,,
+motor,ocelli,GA,gall,0.0,False,,,,,,,
+motor,ocelli,GNG,"gnathal ganglia (taste, feeding, motor output)",61.9,True,0.5,,,0.6840000152587891,0.49000000953674316,0.40400001406669617,0.2639999985694885
+motor,ocelli,GOR,gorget,0.16666667,False,,,,6.0,2.0,2.0,4.0
+motor,ocelli,IB,inferior bridge,0.0,False,,,,,,,
+motor,ocelli,ICL,inferior clamp,4.1666665,False,,,,1.2799999713897705,0.7200000286102295,1.2799999713897705,0.800000011920929
+motor,ocelli,IPS,inferior posterior slope (steering),323.96667,True,0.8,,,0.7739999890327454,0.5189999938011169,0.41999998688697815,0.30300000309944153
+motor,ocelli,LA,lamina (vision),0.0,False,,,,,,,
+motor,ocelli,LAL,lateral accessory lobe (steering),0.13333334,False,,,,0.0,0.0,0.0,0.0
+motor,ocelli,LH,lateral horn (innate smell),0.0,False,,,,,,,
+motor,ocelli,LO,lobula (vision),101.4,True,,,,0.9599999785423279,0.9599999785423279,1.065000057220459,0.9729999899864197
+motor,ocelli,LOP,lobula plate (motion vision),0.0,False,,,,,,,
+motor,ocelli,MB_CA,mushroom body calyx (memory input),0.0,False,,,,,,,
+motor,ocelli,MB_ML,mushroom body medial lobe (memory),0.0,False,,,,,,,
+motor,ocelli,MB_PED,mushroom body pedunculus,0.0,False,,,,,,,
+motor,ocelli,MB_VL,mushroom body vertical lobe (memory),0.0,False,,,,,,,
+motor,ocelli,ME,medulla (vision),108.066666,True,,,,0.9810000061988831,0.9440000057220459,1.0329999923706055,0.949999988079071
+motor,ocelli,NO,noduli,0.0,False,,,,,,,
+motor,ocelli,OCG,ocellar ganglion,0.0,False,,,,,,,
+motor,ocelli,PB,protocerebral bridge,0.0,False,,,,,,,
+motor,ocelli,PLP,posterior lateral protocerebrum,73.36667,True,,,,0.9679999947547913,0.9179999828338623,0.9860000014305115,0.921999990940094
+motor,ocelli,PRW,"prow (taste, feeding)",0.0,False,,,,,,,
+motor,ocelli,PVLP,posterior ventrolateral protocerebrum,2.1333334,False,,,,0.781000018119812,0.4690000116825104,0.15600000321865082,0.0
+motor,ocelli,SAD,"saddle (antennal touch, hearing)",99.7,True,,,,0.949999988079071,0.9259999990463257,0.8320000171661377,0.7960000038146973
+motor,ocelli,SCL,superior clamp,0.0,False,,,,,,,
+motor,ocelli,SIP,superior intermediate protocerebrum,0.0,False,,,,,,,
+motor,ocelli,SLP,superior lateral protocerebrum,0.033333335,False,,,,0.0,0.0,0.0,0.0
+motor,ocelli,SMP,superior medial protocerebrum,0.1,False,,,,0.0,0.0,0.0,0.0
+motor,ocelli,SPS,superior posterior slope (steering),655.86664,True,1.0,,,0.9350000023841858,0.7789999842643738,0.5600000023841858,0.3319999873638153
+motor,ocelli,VES,vest,0.16666667,False,,,,0.0,0.0,0.0,0.0
+motor,ocelli,WED,wedge,0.0,False,,,,,,,
+motor,all_senses,AL,antennal lobe (smell),77520.47,True,,,,1.0010000467300415,1.0010000467300415,1.0,1.0010000467300415
+motor,all_senses,AME,accessory medulla,12.466666,False,,,,1.0160000324249268,0.7490000128746033,0.7490000128746033,0.8019999861717224
+motor,all_senses,AMMC,antennal mechanosensory and motor centre,28.3,True,0.8,,,0.5649999976158142,0.6949999928474426,0.2590000033378601,0.11800000071525574
+motor,all_senses,AOTU,anterior optic tubercle,263.33334,True,,,,0.9769999980926514,0.9620000123977661,0.9570000171661377,0.9559999704360962
+motor,all_senses,ATL,antler,1028.3334,True,,,,1.003000020980835,1.0,1.0,0.996999979019165
+motor,all_senses,AVLP,anterior ventrolateral protocerebrum,4001.9666,True,,,,0.9980000257492065,0.9819999933242798,0.972000002861023,0.9639999866485596
+motor,all_senses,BU,bulb,0.0,False,,,,,,,
+motor,all_senses,CAN,cantle,0.0,False,,,,,,,
+motor,all_senses,CRE,crepine,10984.767,True,,,,1.0049999952316284,0.9990000128746033,1.003000020980835,1.0019999742507935
+motor,all_senses,EB,ellipsoid body (heading),0.0,False,,,,,,,
+motor,all_senses,EPA,epaulette,0.0,False,,,,,,,
+motor,all_senses,FB,fan-shaped body (navigation),722.7,True,,,,1.0049999952316284,0.9909999966621399,0.9789999723434448,0.9819999933242798
+motor,all_senses,FLA,flange,19.3,False,,,,0.7429999709129333,0.41499999165534973,0.0860000029206276,0.052000001072883606
+motor,all_senses,GA,gall,0.0,False,,,,,,,
+motor,all_senses,GNG,"gnathal ganglia (taste, feeding, motor output)",7843.9,True,,,,1.0299999713897705,0.925000011920929,0.7710000276565552,0.6759999990463257
+motor,all_senses,GOR,gorget,11.433333,False,,,,1.2239999771118164,1.5160000324249268,1.6330000162124634,1.4290000200271606
+motor,all_senses,IB,inferior bridge,381.7,True,,,,0.9850000143051147,0.996999979019165,1.0110000371932983,0.9700000286102295
+motor,all_senses,ICL,inferior clamp,244.56667,True,,,,1.0019999742507935,0.9940000176429749,1.1160000562667847,1.1180000305175781
+motor,all_senses,IPS,inferior posterior slope (steering),1448.1666,True,,,,0.9290000200271606,0.800000011920929,0.7919999957084656,0.7720000147819519
+motor,all_senses,LA,lamina (vision),19628.0,True,,,,0.996999979019165,0.9990000128746033,1.003000020980835,1.0
+motor,all_senses,LAL,lateral accessory lobe (steering),5048.1,True,,,,0.996999979019165,0.9950000047683716,0.9940000176429749,0.9940000176429749
+motor,all_senses,LH,lateral horn (innate smell),107414.97,True,,,,1.0010000467300415,1.0,1.0,1.0
+motor,all_senses,LO,lobula (vision),475.76666,True,,,,1.0329999923706055,1.0490000247955322,1.031000018119812,1.0089999437332153
+motor,all_senses,LOP,lobula plate (motion vision),2.6333334,False,,,,1.3919999599456787,0.7590000033378601,0.12700000405311584,0.12700000405311584
+motor,all_senses,MB_CA,mushroom body calyx (memory input),55448.934,True,,,,1.0010000467300415,1.0010000467300415,1.0010000467300415,1.0010000467300415
+motor,all_senses,MB_ML,mushroom body medial lobe (memory),83633.97,True,,,,1.0019999742507935,1.0019999742507935,1.0,1.003000020980835
+motor,all_senses,MB_PED,mushroom body pedunculus,1463.8334,True,,,,1.0019999742507935,1.0,0.9990000128746033,1.0
+motor,all_senses,MB_VL,mushroom body vertical lobe (memory),5971.1,True,,,,1.00600004196167,1.0019999742507935,1.0010000467300415,1.003999948501587
+motor,all_senses,ME,medulla (vision),23276.066,True,,,,0.9980000257492065,1.0,0.9950000047683716,0.9879999756813049
+motor,all_senses,NO,noduli,0.0,False,,,,,,,
+motor,all_senses,OCG,ocellar ganglion,142.6,True,1.0,,,0.5419999957084656,0.5519999861717224,0.5770000219345093,0.36500000953674316
+motor,all_senses,PB,protocerebral bridge,0.0,False,,,,,,,
+motor,all_senses,PLP,posterior lateral protocerebrum,8655.8,True,,,,1.0019999742507935,0.9929999709129333,0.9750000238418579,0.9739999771118164
+motor,all_senses,PRW,"prow (taste, feeding)",370.53333,True,,,,1.0460000038146973,1.215000033378601,1.2610000371932983,1.2599999904632568
+motor,all_senses,PVLP,posterior ventrolateral protocerebrum,1235.7667,True,,,,1.003999948501587,1.0099999904632568,0.9980000257492065,0.9909999966621399
+motor,all_senses,SAD,"saddle (antennal touch, hearing)",2013.1,True,,,,0.9639999866485596,0.9240000247955322,0.8299999833106995,0.7990000247955322
+motor,all_senses,SCL,superior clamp,713.06665,True,,,,0.9879999756813049,0.9950000047683716,0.9660000205039978,0.9670000076293945
+motor,all_senses,SIP,superior intermediate protocerebrum,2624.5,True,,,,1.0049999952316284,1.0080000162124634,1.00600004196167,1.0089999437332153
+motor,all_senses,SLP,superior lateral protocerebrum,23850.367,True,,,,1.0,0.9990000128746033,0.9959999918937683,0.9929999709129333
+motor,all_senses,SMP,superior medial protocerebrum,13115.733,True,,,,1.0010000467300415,1.0,0.9990000128746033,1.003000020980835
+motor,all_senses,SPS,superior posterior slope (steering),2879.4666,True,,,,0.8960000276565552,0.8069999814033508,0.6320000290870667,0.5220000147819519
+motor,all_senses,VES,vest,2726.8333,True,,,,0.9399999976158142,0.8980000019073486,0.8650000095367432,0.8149999976158142
+motor,all_senses,WED,wedge,682.93335,True,,,,1.0099999904632568,1.0,1.0440000295639038,0.8970000147819519

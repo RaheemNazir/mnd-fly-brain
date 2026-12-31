@@ -1,0 +1,24 @@
+{
+ "lines": [
+  {
+   "pattern": "dopamine",
+   "title": "Parkinson's-type: quieter, but still readable",
+   "text": "Silencing every dopamine neuron cut activity by 21%. The fan-shaped body (navigation) lost half its activity first, at 60% damage. The output stayed 100% readable."
+  },
+  {
+   "pattern": "gaba",
+   "title": "Epilepsy-type: runaway activity",
+   "text": "The first region overshot at 20% damage. At 90%, a touch or a taste set off activity 50 to 240 times stronger than healthy, and different stimuli blurred into one state."
+  },
+  {
+   "pattern": "synapse",
+   "title": "Alzheimer's-type: the memory centre goes first",
+   "text": "Parts of the mushroom body and the fan-shaped body lost half their activity at 20% damage. Signals got weaker before they got scrambled. Vision held out longest."
+  },
+  {
+   "pattern": "motor",
+   "title": "MND-type: the signal is there, but cannot get out",
+   "text": "Inside the brain, activity stayed at 99% and stimuli stayed 100% readable. The output read-out fell to 57% at 50% damage and to chance at 90%."
+  }
+ ]
+}

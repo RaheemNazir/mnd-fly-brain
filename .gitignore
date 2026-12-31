@@ -1,0 +1,14 @@
+.venv/
+.venv_tts/
+/external/
+/data/
+/work/
+__pycache__/
+*.pyc
+# can be rebuilt, and large
+results/video/*_silent.mp4
+results/video/mnd_film_sound.wav
+# a full copy of the FlyWire annotation columns: get it from its source (build_populations.py rebuilds it)
+results/data/populations/neuron_table.csv
+# personal drafts
+results/linkedin_post*.md

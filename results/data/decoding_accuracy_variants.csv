@@ -1,0 +1,325 @@
+read_from,reader,pattern,damage_level,accuracy,n_trials,n_neurons_read
+output neurons,fixed reader,healthy,0.0,1.0,105,1409
+output neurons,fixed reader,dopamine,0.1,1.0,35,1409
+output neurons,fixed reader,dopamine,0.2,1.0,35,1409
+output neurons,fixed reader,dopamine,0.3,1.0,35,1409
+output neurons,fixed reader,dopamine,0.4,1.0,35,1409
+output neurons,fixed reader,dopamine,0.5,1.0,35,1409
+output neurons,fixed reader,dopamine,0.6,1.0,35,1409
+output neurons,fixed reader,dopamine,0.7,1.0,35,1409
+output neurons,fixed reader,dopamine,0.8,1.0,35,1409
+output neurons,fixed reader,dopamine,0.9,1.0,35,1409
+output neurons,fixed reader,dopamine,1.0,1.0,35,1409
+output neurons,fixed reader,gaba,0.1,1.0,35,1409
+output neurons,fixed reader,gaba,0.2,1.0,35,1409
+output neurons,fixed reader,gaba,0.3,1.0,35,1409
+output neurons,fixed reader,gaba,0.4,0.9714,35,1409
+output neurons,fixed reader,gaba,0.5,1.0,35,1409
+output neurons,fixed reader,gaba,0.6,0.9714,35,1409
+output neurons,fixed reader,gaba,0.7,0.9429,35,1409
+output neurons,fixed reader,gaba,0.8,0.7429,35,1409
+output neurons,fixed reader,gaba,0.9,0.6571,35,1409
+output neurons,fixed reader,gaba,1.0,0.5714,35,1409
+output neurons,fixed reader,motor,0.1,1.0,35,1409
+output neurons,fixed reader,motor,0.2,1.0,35,1409
+output neurons,fixed reader,motor,0.3,0.9714,35,1409
+output neurons,fixed reader,motor,0.4,0.9143,35,1409
+output neurons,fixed reader,motor,0.5,0.5714,35,1409
+output neurons,fixed reader,motor,0.6,0.2857,35,1409
+output neurons,fixed reader,motor,0.7,0.2571,35,1409
+output neurons,fixed reader,motor,0.8,0.1714,35,1409
+output neurons,fixed reader,motor,0.9,0.1429,35,1409
+output neurons,fixed reader,motor,1.0,0.1429,35,1409
+output neurons,fixed reader,rand_dopamine,0.1,1.0,35,1409
+output neurons,fixed reader,rand_dopamine,0.2,1.0,35,1409
+output neurons,fixed reader,rand_dopamine,0.3,1.0,35,1409
+output neurons,fixed reader,rand_dopamine,0.4,1.0,35,1409
+output neurons,fixed reader,rand_dopamine,0.5,1.0,35,1409
+output neurons,fixed reader,rand_dopamine,0.6,1.0,35,1409
+output neurons,fixed reader,rand_dopamine,0.7,1.0,35,1409
+output neurons,fixed reader,rand_dopamine,0.8,1.0,35,1409
+output neurons,fixed reader,rand_dopamine,0.9,1.0,35,1409
+output neurons,fixed reader,rand_dopamine,1.0,1.0,35,1409
+output neurons,fixed reader,rand_gaba,0.1,1.0,35,1409
+output neurons,fixed reader,rand_gaba,0.2,1.0,35,1409
+output neurons,fixed reader,rand_gaba,0.3,0.9714,35,1409
+output neurons,fixed reader,rand_gaba,0.4,0.9714,35,1409
+output neurons,fixed reader,rand_gaba,0.5,0.9714,35,1409
+output neurons,fixed reader,rand_gaba,0.6,0.9714,35,1409
+output neurons,fixed reader,rand_gaba,0.7,0.9714,35,1409
+output neurons,fixed reader,rand_gaba,0.8,0.9429,35,1409
+output neurons,fixed reader,rand_gaba,0.9,0.9429,35,1409
+output neurons,fixed reader,rand_gaba,1.0,0.9143,35,1409
+output neurons,fixed reader,rand_motor,0.1,1.0,35,1409
+output neurons,fixed reader,rand_motor,0.2,1.0,35,1409
+output neurons,fixed reader,rand_motor,0.3,1.0,35,1409
+output neurons,fixed reader,rand_motor,0.4,1.0,35,1409
+output neurons,fixed reader,rand_motor,0.5,1.0,35,1409
+output neurons,fixed reader,rand_motor,0.6,1.0,35,1409
+output neurons,fixed reader,rand_motor,0.7,1.0,35,1409
+output neurons,fixed reader,rand_motor,0.8,1.0,35,1409
+output neurons,fixed reader,rand_motor,0.9,1.0,35,1409
+output neurons,fixed reader,rand_motor,1.0,1.0,35,1409
+output neurons,fixed reader,rand_synapse,0.1,1.0,35,1409
+output neurons,fixed reader,rand_synapse,0.2,1.0,35,1409
+output neurons,fixed reader,rand_synapse,0.3,1.0,35,1409
+output neurons,fixed reader,rand_synapse,0.4,0.9714,35,1409
+output neurons,fixed reader,rand_synapse,0.5,0.8286,35,1409
+output neurons,fixed reader,rand_synapse,0.6,0.7714,35,1409
+output neurons,fixed reader,rand_synapse,0.7,0.5143,35,1409
+output neurons,fixed reader,rand_synapse,0.8,0.4286,35,1409
+output neurons,fixed reader,rand_synapse,0.9,0.3143,35,1409
+output neurons,fixed reader,rand_synapse,1.0,0.1429,35,1409
+output neurons,fixed reader,synapse,0.1,1.0,35,1409
+output neurons,fixed reader,synapse,0.2,1.0,35,1409
+output neurons,fixed reader,synapse,0.3,1.0,35,1409
+output neurons,fixed reader,synapse,0.4,0.9143,35,1409
+output neurons,fixed reader,synapse,0.5,0.5429,35,1409
+output neurons,fixed reader,synapse,0.6,0.4286,35,1409
+output neurons,fixed reader,synapse,0.7,0.4286,35,1409
+output neurons,fixed reader,synapse,0.8,0.4286,35,1409
+output neurons,fixed reader,synapse,0.9,0.2857,35,1409
+output neurons,fixed reader,synapse,1.0,0.1429,35,1409
+output neurons,pattern only,healthy,0.0,1.0,105,1409
+output neurons,pattern only,dopamine,0.1,1.0,35,1409
+output neurons,pattern only,dopamine,0.2,1.0,35,1409
+output neurons,pattern only,dopamine,0.3,1.0,35,1409
+output neurons,pattern only,dopamine,0.4,1.0,35,1409
+output neurons,pattern only,dopamine,0.5,1.0,35,1409
+output neurons,pattern only,dopamine,0.6,1.0,35,1409
+output neurons,pattern only,dopamine,0.7,1.0,35,1409
+output neurons,pattern only,dopamine,0.8,1.0,35,1409
+output neurons,pattern only,dopamine,0.9,1.0,35,1409
+output neurons,pattern only,dopamine,1.0,1.0,35,1409
+output neurons,pattern only,gaba,0.1,1.0,35,1409
+output neurons,pattern only,gaba,0.2,1.0,35,1409
+output neurons,pattern only,gaba,0.3,0.9714,35,1409
+output neurons,pattern only,gaba,0.4,0.9714,35,1409
+output neurons,pattern only,gaba,0.5,0.9429,35,1409
+output neurons,pattern only,gaba,0.6,0.9143,35,1409
+output neurons,pattern only,gaba,0.7,0.7429,35,1409
+output neurons,pattern only,gaba,0.8,0.7143,35,1409
+output neurons,pattern only,gaba,0.9,0.6286,35,1409
+output neurons,pattern only,gaba,1.0,0.5714,35,1409
+output neurons,pattern only,motor,0.1,1.0,35,1409
+output neurons,pattern only,motor,0.2,1.0,35,1409
+output neurons,pattern only,motor,0.3,1.0,35,1409
+output neurons,pattern only,motor,0.4,1.0,35,1409
+output neurons,pattern only,motor,0.5,1.0,35,1409
+output neurons,pattern only,motor,0.6,0.9714,35,1409
+output neurons,pattern only,motor,0.7,0.9714,35,1409
+output neurons,pattern only,motor,0.8,0.9143,35,1409
+output neurons,pattern only,motor,0.9,0.8571,35,1409
+output neurons,pattern only,motor,1.0,0.0,35,1409
+output neurons,pattern only,rand_dopamine,0.1,1.0,35,1409
+output neurons,pattern only,rand_dopamine,0.2,1.0,35,1409
+output neurons,pattern only,rand_dopamine,0.3,1.0,35,1409
+output neurons,pattern only,rand_dopamine,0.4,1.0,35,1409
+output neurons,pattern only,rand_dopamine,0.5,1.0,35,1409
+output neurons,pattern only,rand_dopamine,0.6,1.0,35,1409
+output neurons,pattern only,rand_dopamine,0.7,1.0,35,1409
+output neurons,pattern only,rand_dopamine,0.8,1.0,35,1409
+output neurons,pattern only,rand_dopamine,0.9,1.0,35,1409
+output neurons,pattern only,rand_dopamine,1.0,1.0,35,1409
+output neurons,pattern only,rand_gaba,0.1,1.0,35,1409
+output neurons,pattern only,rand_gaba,0.2,1.0,35,1409
+output neurons,pattern only,rand_gaba,0.3,0.9714,35,1409
+output neurons,pattern only,rand_gaba,0.4,0.9714,35,1409
+output neurons,pattern only,rand_gaba,0.5,0.9714,35,1409
+output neurons,pattern only,rand_gaba,0.6,0.9714,35,1409
+output neurons,pattern only,rand_gaba,0.7,0.9714,35,1409
+output neurons,pattern only,rand_gaba,0.8,1.0,35,1409
+output neurons,pattern only,rand_gaba,0.9,0.9714,35,1409
+output neurons,pattern only,rand_gaba,1.0,1.0,35,1409
+output neurons,pattern only,rand_motor,0.1,1.0,35,1409
+output neurons,pattern only,rand_motor,0.2,1.0,35,1409
+output neurons,pattern only,rand_motor,0.3,1.0,35,1409
+output neurons,pattern only,rand_motor,0.4,1.0,35,1409
+output neurons,pattern only,rand_motor,0.5,1.0,35,1409
+output neurons,pattern only,rand_motor,0.6,1.0,35,1409
+output neurons,pattern only,rand_motor,0.7,1.0,35,1409
+output neurons,pattern only,rand_motor,0.8,1.0,35,1409
+output neurons,pattern only,rand_motor,0.9,1.0,35,1409
+output neurons,pattern only,rand_motor,1.0,1.0,35,1409
+output neurons,pattern only,rand_synapse,0.1,1.0,35,1409
+output neurons,pattern only,rand_synapse,0.2,1.0,35,1409
+output neurons,pattern only,rand_synapse,0.3,1.0,35,1409
+output neurons,pattern only,rand_synapse,0.4,1.0,35,1409
+output neurons,pattern only,rand_synapse,0.5,1.0,35,1409
+output neurons,pattern only,rand_synapse,0.6,0.9714,35,1409
+output neurons,pattern only,rand_synapse,0.7,0.9143,35,1409
+output neurons,pattern only,rand_synapse,0.8,0.8571,35,1409
+output neurons,pattern only,rand_synapse,0.9,0.8286,35,1409
+output neurons,pattern only,rand_synapse,1.0,0.7143,35,1409
+output neurons,pattern only,synapse,0.1,1.0,35,1409
+output neurons,pattern only,synapse,0.2,1.0,35,1409
+output neurons,pattern only,synapse,0.3,1.0,35,1409
+output neurons,pattern only,synapse,0.4,1.0,35,1409
+output neurons,pattern only,synapse,0.5,1.0,35,1409
+output neurons,pattern only,synapse,0.6,0.8571,35,1409
+output neurons,pattern only,synapse,0.7,0.7143,35,1409
+output neurons,pattern only,synapse,0.8,0.7143,35,1409
+output neurons,pattern only,synapse,0.9,0.3143,35,1409
+output neurons,pattern only,synapse,1.0,0.2857,35,1409
+inside the brain,fixed reader,healthy,0.0,1.0,105,12211
+inside the brain,fixed reader,dopamine,0.1,1.0,35,12211
+inside the brain,fixed reader,dopamine,0.2,1.0,35,12211
+inside the brain,fixed reader,dopamine,0.3,1.0,35,12211
+inside the brain,fixed reader,dopamine,0.4,1.0,35,12211
+inside the brain,fixed reader,dopamine,0.5,1.0,35,12211
+inside the brain,fixed reader,dopamine,0.6,1.0,35,12211
+inside the brain,fixed reader,dopamine,0.7,1.0,35,12211
+inside the brain,fixed reader,dopamine,0.8,1.0,35,12211
+inside the brain,fixed reader,dopamine,0.9,1.0,35,12211
+inside the brain,fixed reader,dopamine,1.0,1.0,35,12211
+inside the brain,fixed reader,gaba,0.1,1.0,35,12211
+inside the brain,fixed reader,gaba,0.2,1.0,35,12211
+inside the brain,fixed reader,gaba,0.3,1.0,35,12211
+inside the brain,fixed reader,gaba,0.4,1.0,35,12211
+inside the brain,fixed reader,gaba,0.5,1.0,35,12211
+inside the brain,fixed reader,gaba,0.6,1.0,35,12211
+inside the brain,fixed reader,gaba,0.7,0.9714,35,12211
+inside the brain,fixed reader,gaba,0.8,0.9714,35,12211
+inside the brain,fixed reader,gaba,0.9,0.7429,35,12211
+inside the brain,fixed reader,gaba,1.0,0.5714,35,12211
+inside the brain,fixed reader,motor,0.1,1.0,35,12211
+inside the brain,fixed reader,motor,0.2,1.0,35,12211
+inside the brain,fixed reader,motor,0.3,1.0,35,12211
+inside the brain,fixed reader,motor,0.4,1.0,35,12211
+inside the brain,fixed reader,motor,0.5,1.0,35,12211
+inside the brain,fixed reader,motor,0.6,1.0,35,12211
+inside the brain,fixed reader,motor,0.7,1.0,35,12211
+inside the brain,fixed reader,motor,0.8,1.0,35,12211
+inside the brain,fixed reader,motor,0.9,1.0,35,12211
+inside the brain,fixed reader,motor,1.0,1.0,35,12211
+inside the brain,fixed reader,rand_dopamine,0.1,1.0,35,12211
+inside the brain,fixed reader,rand_dopamine,0.2,1.0,35,12211
+inside the brain,fixed reader,rand_dopamine,0.3,1.0,35,12211
+inside the brain,fixed reader,rand_dopamine,0.4,1.0,35,12211
+inside the brain,fixed reader,rand_dopamine,0.5,1.0,35,12211
+inside the brain,fixed reader,rand_dopamine,0.6,1.0,35,12211
+inside the brain,fixed reader,rand_dopamine,0.7,1.0,35,12211
+inside the brain,fixed reader,rand_dopamine,0.8,1.0,35,12211
+inside the brain,fixed reader,rand_dopamine,0.9,1.0,35,12211
+inside the brain,fixed reader,rand_dopamine,1.0,1.0,35,12211
+inside the brain,fixed reader,rand_gaba,0.1,1.0,35,12211
+inside the brain,fixed reader,rand_gaba,0.2,1.0,35,12211
+inside the brain,fixed reader,rand_gaba,0.3,1.0,35,12211
+inside the brain,fixed reader,rand_gaba,0.4,1.0,35,12211
+inside the brain,fixed reader,rand_gaba,0.5,1.0,35,12211
+inside the brain,fixed reader,rand_gaba,0.6,1.0,35,12211
+inside the brain,fixed reader,rand_gaba,0.7,1.0,35,12211
+inside the brain,fixed reader,rand_gaba,0.8,0.9714,35,12211
+inside the brain,fixed reader,rand_gaba,0.9,0.9714,35,12211
+inside the brain,fixed reader,rand_gaba,1.0,0.9714,35,12211
+inside the brain,fixed reader,rand_motor,0.1,1.0,35,12211
+inside the brain,fixed reader,rand_motor,0.2,1.0,35,12211
+inside the brain,fixed reader,rand_motor,0.3,1.0,35,12211
+inside the brain,fixed reader,rand_motor,0.4,1.0,35,12211
+inside the brain,fixed reader,rand_motor,0.5,1.0,35,12211
+inside the brain,fixed reader,rand_motor,0.6,1.0,35,12211
+inside the brain,fixed reader,rand_motor,0.7,1.0,35,12211
+inside the brain,fixed reader,rand_motor,0.8,1.0,35,12211
+inside the brain,fixed reader,rand_motor,0.9,1.0,35,12211
+inside the brain,fixed reader,rand_motor,1.0,1.0,35,12211
+inside the brain,fixed reader,rand_synapse,0.1,1.0,35,12211
+inside the brain,fixed reader,rand_synapse,0.2,1.0,35,12211
+inside the brain,fixed reader,rand_synapse,0.3,1.0,35,12211
+inside the brain,fixed reader,rand_synapse,0.4,1.0,35,12211
+inside the brain,fixed reader,rand_synapse,0.5,0.9429,35,12211
+inside the brain,fixed reader,rand_synapse,0.6,0.8571,35,12211
+inside the brain,fixed reader,rand_synapse,0.7,0.7143,35,12211
+inside the brain,fixed reader,rand_synapse,0.8,0.4286,35,12211
+inside the brain,fixed reader,rand_synapse,0.9,0.4,35,12211
+inside the brain,fixed reader,rand_synapse,1.0,0.2857,35,12211
+inside the brain,fixed reader,synapse,0.1,1.0,35,12211
+inside the brain,fixed reader,synapse,0.2,1.0,35,12211
+inside the brain,fixed reader,synapse,0.3,1.0,35,12211
+inside the brain,fixed reader,synapse,0.4,1.0,35,12211
+inside the brain,fixed reader,synapse,0.5,0.5714,35,12211
+inside the brain,fixed reader,synapse,0.6,0.5714,35,12211
+inside the brain,fixed reader,synapse,0.7,0.5714,35,12211
+inside the brain,fixed reader,synapse,0.8,0.5714,35,12211
+inside the brain,fixed reader,synapse,0.9,0.4286,35,12211
+inside the brain,fixed reader,synapse,1.0,0.4286,35,12211
+inside the brain,pattern only,healthy,0.0,1.0,105,12211
+inside the brain,pattern only,dopamine,0.1,1.0,35,12211
+inside the brain,pattern only,dopamine,0.2,1.0,35,12211
+inside the brain,pattern only,dopamine,0.3,1.0,35,12211
+inside the brain,pattern only,dopamine,0.4,1.0,35,12211
+inside the brain,pattern only,dopamine,0.5,1.0,35,12211
+inside the brain,pattern only,dopamine,0.6,1.0,35,12211
+inside the brain,pattern only,dopamine,0.7,1.0,35,12211
+inside the brain,pattern only,dopamine,0.8,1.0,35,12211
+inside the brain,pattern only,dopamine,0.9,1.0,35,12211
+inside the brain,pattern only,dopamine,1.0,1.0,35,12211
+inside the brain,pattern only,gaba,0.1,1.0,35,12211
+inside the brain,pattern only,gaba,0.2,1.0,35,12211
+inside the brain,pattern only,gaba,0.3,1.0,35,12211
+inside the brain,pattern only,gaba,0.4,1.0,35,12211
+inside the brain,pattern only,gaba,0.5,1.0,35,12211
+inside the brain,pattern only,gaba,0.6,0.9714,35,12211
+inside the brain,pattern only,gaba,0.7,0.9714,35,12211
+inside the brain,pattern only,gaba,0.8,0.9429,35,12211
+inside the brain,pattern only,gaba,0.9,0.6857,35,12211
+inside the brain,pattern only,gaba,1.0,0.5714,35,12211
+inside the brain,pattern only,motor,0.1,1.0,35,12211
+inside the brain,pattern only,motor,0.2,1.0,35,12211
+inside the brain,pattern only,motor,0.3,1.0,35,12211
+inside the brain,pattern only,motor,0.4,1.0,35,12211
+inside the brain,pattern only,motor,0.5,1.0,35,12211
+inside the brain,pattern only,motor,0.6,1.0,35,12211
+inside the brain,pattern only,motor,0.7,1.0,35,12211
+inside the brain,pattern only,motor,0.8,1.0,35,12211
+inside the brain,pattern only,motor,0.9,1.0,35,12211
+inside the brain,pattern only,motor,1.0,1.0,35,12211
+inside the brain,pattern only,rand_dopamine,0.1,1.0,35,12211
+inside the brain,pattern only,rand_dopamine,0.2,1.0,35,12211
+inside the brain,pattern only,rand_dopamine,0.3,1.0,35,12211
+inside the brain,pattern only,rand_dopamine,0.4,1.0,35,12211
+inside the brain,pattern only,rand_dopamine,0.5,1.0,35,12211
+inside the brain,pattern only,rand_dopamine,0.6,1.0,35,12211
+inside the brain,pattern only,rand_dopamine,0.7,1.0,35,12211
+inside the brain,pattern only,rand_dopamine,0.8,1.0,35,12211
+inside the brain,pattern only,rand_dopamine,0.9,1.0,35,12211
+inside the brain,pattern only,rand_dopamine,1.0,1.0,35,12211
+inside the brain,pattern only,rand_gaba,0.1,1.0,35,12211
+inside the brain,pattern only,rand_gaba,0.2,1.0,35,12211
+inside the brain,pattern only,rand_gaba,0.3,1.0,35,12211
+inside the brain,pattern only,rand_gaba,0.4,1.0,35,12211
+inside the brain,pattern only,rand_gaba,0.5,1.0,35,12211
+inside the brain,pattern only,rand_gaba,0.6,1.0,35,12211
+inside the brain,pattern only,rand_gaba,0.7,1.0,35,12211
+inside the brain,pattern only,rand_gaba,0.8,1.0,35,12211
+inside the brain,pattern only,rand_gaba,0.9,1.0,35,12211
+inside the brain,pattern only,rand_gaba,1.0,1.0,35,12211
+inside the brain,pattern only,rand_motor,0.1,1.0,35,12211
+inside the brain,pattern only,rand_motor,0.2,1.0,35,12211
+inside the brain,pattern only,rand_motor,0.3,1.0,35,12211
+inside the brain,pattern only,rand_motor,0.4,1.0,35,12211
+inside the brain,pattern only,rand_motor,0.5,1.0,35,12211
+inside the brain,pattern only,rand_motor,0.6,1.0,35,12211
+inside the brain,pattern only,rand_motor,0.7,1.0,35,12211
+inside the brain,pattern only,rand_motor,0.8,1.0,35,12211
+inside the brain,pattern only,rand_motor,0.9,1.0,35,12211
+inside the brain,pattern only,rand_motor,1.0,1.0,35,12211
+inside the brain,pattern only,rand_synapse,0.1,1.0,35,12211
+inside the brain,pattern only,rand_synapse,0.2,1.0,35,12211
+inside the brain,pattern only,rand_synapse,0.3,1.0,35,12211
+inside the brain,pattern only,rand_synapse,0.4,1.0,35,12211
+inside the brain,pattern only,rand_synapse,0.5,1.0,35,12211
+inside the brain,pattern only,rand_synapse,0.6,1.0,35,12211
+inside the brain,pattern only,rand_synapse,0.7,1.0,35,12211
+inside the brain,pattern only,rand_synapse,0.8,1.0,35,12211
+inside the brain,pattern only,rand_synapse,0.9,1.0,35,12211
+inside the brain,pattern only,rand_synapse,1.0,0.9429,35,12211
+inside the brain,pattern only,synapse,0.1,1.0,35,12211
+inside the brain,pattern only,synapse,0.2,1.0,35,12211
+inside the brain,pattern only,synapse,0.3,1.0,35,12211
+inside the brain,pattern only,synapse,0.4,1.0,35,12211
+inside the brain,pattern only,synapse,0.5,1.0,35,12211
+inside the brain,pattern only,synapse,0.6,1.0,35,12211
+inside the brain,pattern only,synapse,0.7,0.8571,35,12211
+inside the brain,pattern only,synapse,0.8,0.8571,35,12211
+inside the brain,pattern only,synapse,0.9,0.8571,35,12211
+inside the brain,pattern only,synapse,1.0,0.6286,35,12211

@@ -1,0 +1,69 @@
+read_from,reader,pattern,damage_level,accuracy,n_trials,n_neurons_read
+output neurons,fixed reader,healthy,0.0,1.0,105,1409
+output neurons,fixed reader,dopamine,0.2,1.0,21,1409
+output neurons,fixed reader,dopamine,0.5,1.0,21,1409
+output neurons,fixed reader,dopamine,0.8,1.0,21,1409
+output neurons,fixed reader,dopamine,1.0,1.0,21,1409
+output neurons,fixed reader,gaba,0.2,0.9524,21,1409
+output neurons,fixed reader,gaba,0.5,0.9524,21,1409
+output neurons,fixed reader,gaba,0.8,0.7143,21,1409
+output neurons,fixed reader,gaba,1.0,0.4286,21,1409
+output neurons,fixed reader,motor,0.2,1.0,21,1409
+output neurons,fixed reader,motor,0.5,0.5238,21,1409
+output neurons,fixed reader,motor,0.8,0.1905,21,1409
+output neurons,fixed reader,motor,1.0,0.1429,21,1409
+output neurons,fixed reader,synapse,0.2,1.0,21,1409
+output neurons,fixed reader,synapse,0.5,0.619,21,1409
+output neurons,fixed reader,synapse,0.8,0.381,21,1409
+output neurons,fixed reader,synapse,1.0,0.1429,21,1409
+output neurons,pattern only,healthy,0.0,1.0,105,1409
+output neurons,pattern only,dopamine,0.2,1.0,21,1409
+output neurons,pattern only,dopamine,0.5,1.0,21,1409
+output neurons,pattern only,dopamine,0.8,1.0,21,1409
+output neurons,pattern only,dopamine,1.0,1.0,21,1409
+output neurons,pattern only,gaba,0.2,0.9524,21,1409
+output neurons,pattern only,gaba,0.5,0.8571,21,1409
+output neurons,pattern only,gaba,0.8,0.7143,21,1409
+output neurons,pattern only,gaba,1.0,0.4286,21,1409
+output neurons,pattern only,motor,0.2,1.0,21,1409
+output neurons,pattern only,motor,0.5,0.9524,21,1409
+output neurons,pattern only,motor,0.8,0.9048,21,1409
+output neurons,pattern only,motor,1.0,0.0,21,1409
+output neurons,pattern only,synapse,0.2,1.0,21,1409
+output neurons,pattern only,synapse,0.5,1.0,21,1409
+output neurons,pattern only,synapse,0.8,0.7143,21,1409
+output neurons,pattern only,synapse,1.0,0.2857,21,1409
+inside the brain,fixed reader,healthy,0.0,1.0,105,13312
+inside the brain,fixed reader,dopamine,0.2,1.0,21,13312
+inside the brain,fixed reader,dopamine,0.5,1.0,21,13312
+inside the brain,fixed reader,dopamine,0.8,1.0,21,13312
+inside the brain,fixed reader,dopamine,1.0,1.0,21,13312
+inside the brain,fixed reader,gaba,0.2,1.0,21,13312
+inside the brain,fixed reader,gaba,0.5,1.0,21,13312
+inside the brain,fixed reader,gaba,0.8,0.8571,21,13312
+inside the brain,fixed reader,gaba,1.0,0.4286,21,13312
+inside the brain,fixed reader,motor,0.2,1.0,21,13312
+inside the brain,fixed reader,motor,0.5,1.0,21,13312
+inside the brain,fixed reader,motor,0.8,1.0,21,13312
+inside the brain,fixed reader,motor,1.0,1.0,21,13312
+inside the brain,fixed reader,synapse,0.2,1.0,21,13312
+inside the brain,fixed reader,synapse,0.5,0.5714,21,13312
+inside the brain,fixed reader,synapse,0.8,0.5714,21,13312
+inside the brain,fixed reader,synapse,1.0,0.4286,21,13312
+inside the brain,pattern only,healthy,0.0,1.0,105,13312
+inside the brain,pattern only,dopamine,0.2,1.0,21,13312
+inside the brain,pattern only,dopamine,0.5,1.0,21,13312
+inside the brain,pattern only,dopamine,0.8,1.0,21,13312
+inside the brain,pattern only,dopamine,1.0,1.0,21,13312
+inside the brain,pattern only,gaba,0.2,1.0,21,13312
+inside the brain,pattern only,gaba,0.5,1.0,21,13312
+inside the brain,pattern only,gaba,0.8,0.7619,21,13312
+inside the brain,pattern only,gaba,1.0,0.4286,21,13312
+inside the brain,pattern only,motor,0.2,1.0,21,13312
+inside the brain,pattern only,motor,0.5,1.0,21,13312
+inside the brain,pattern only,motor,0.8,1.0,21,13312
+inside the brain,pattern only,motor,1.0,1.0,21,13312
+inside the brain,pattern only,synapse,0.2,1.0,21,13312
+inside the brain,pattern only,synapse,0.5,1.0,21,13312
+inside the brain,pattern only,synapse,0.8,0.8571,21,13312
+inside the brain,pattern only,synapse,1.0,0.7143,21,13312
