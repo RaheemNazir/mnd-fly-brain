@@ -18,12 +18,12 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import torch
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src'))
 from brainviz import BrainRenderer, project_points, trace_update  # noqa: E402
-from narration_script import schedule  # noqa: E402
+from narration_script import XFADE, schedule, starts  # noqa: E402
 
 FPS = 30
 FONT_DIR = Path('C:/Windows/Fonts')
@@ -35,6 +35,11 @@ DISCLAIMER = ('This is a computational model using insect neural wiring. It demo
 SHORT_NOTE = 'SIMULATED DAMAGE PATTERN IN A MODEL OF INSECT WIRING \u00b7 NOT A CLINICAL TOOL'
 RENDER = dict(act_gain=0.22, t_white=6.0, t_hot=14.0, exposure=1.15, base_gain=0.8, dmg_gain=1.2, hl_gain=1.6)
 SCENES, LINES = schedule()       # scene lengths follow the narration (narration_script.py)
+# How each scene arrives. 'mix' keeps the picture still while one brain dissolves into the next (same subject);
+# the others move the old picture out as the new one comes in from that side (new subject).
+ENTER = {'map': 'mix', 'senses': 'mix', 'wayout': 'mix', 'pattern': 'mix', 'damage': 'left', 'body': 'up', 'sugar': 'left',
+         'control': 'left', 'close': 'mix', 'open': 'up', 'outro': 'up'}
+RED = (255, 76, 66)
 BODY_LEAD, SEG = 54, 30          # film frames before the fly clips start; 20 ms brain frames per damage level
 # (the fly clips show each 20 ms brain frame for two film frames: 0.3 of real speed)
 
@@ -204,11 +209,8 @@ class Film:
             'al': cen(reg == 'AL_R'), 'gng': cen(reg == 'GNG'),
             'out': cen((z['desc'] | z['motor'])[pc['neuron']]),
         }
-        self.starts, s = {}, 0
-        for nme, n in SCENES:
-            self.starts[nme] = (s, n)
-            s += n
-        self.total = s
+        st, self.total = starts(SCENES)
+        self.starts = {nme: (st[nme], n) for nme, n in SCENES}
         self.clips = {}
         self.env, self.env_only = (0.0, 0.0), False
         sc = lambda b: min(b[2] / float(self.R.extent[0] + 40), b[3] / float(self.R.extent[1] + 30))
@@ -497,7 +499,7 @@ class Film:
         ly = Layer((self.W, self.H))
         st = self.stats
         pct = lambda v: f'{v * 100:.0f}%'
-        out_col = CORAL if st['out'][lv] < 0.5 else INK
+        out_col = RED if st['out'][lv] < 0.5 else INK
         # only the damaged brain carries numbers, and the ones the narrator is talking about are the bright ones
         lo = 0.45
         e_in = lo + (1 - lo) * (ease((f - t2) / 20) - ease((f - t3) / 20))
@@ -517,6 +519,26 @@ class Film:
                 self.stat(ly, x + w * (0.2 + 0.3 * j), self.L['pair_stat_y'], val, cap, a * e, col)
             else:
                 self.stat(ly, x + w * (0.18 + 0.32 * j), y + h + 6, val, cap, a * e, col)
+        # a red frame on what is being damaged, and later on the one number that it changes
+        if li > 0:
+            px, py = self.pt('out', bB)
+            bw, bh = w * (0.30 if self.land else 0.27), h * (0.50 if self.land else 0.56)
+            k = ease((f - per) / 14)
+            g = 1.0 + 0.25 * (1 - k)                                    # the frame closes in on its target
+            r0 = (px - bw / 2 * g, py - bh * 0.42 * g, px + bw / 2 * g, py + bh * 0.58 * g)
+            ly.dr.rounded_rectangle(r0, radius=10, outline=RED + (int(255 * a * k),), width=3)
+            ly.spaced(r0[0] + 2, r0[1] - (36 if self.land else 30), f'{li * 10}% SILENCED', font('semi', 22 if self.land else 18), RED,
+                      a * k, sp=4, align='l')
+            k3 = ease((f - t3) / 16)
+            if k3 > 0:
+                fs_, fc_ = font('italic', self.L['stat']), font('semi', self.L['stat_cap'])
+                cx3 = x + w * ((0.2 + 0.3 * 2) if self.land else (0.18 + 0.32 * 2))
+                y3 = self.L['pair_stat_y'] if self.land else y + h + 6
+                half = max(ly.spaced_width('READ FROM THE OUTPUT', fc_, 3), ly.dr.textlength('100%', font=fs_)) / 2 + 22
+                g3 = 1.0 + 0.25 * (1 - k3)
+                r3 = (cx3 - half * g3, y3 - 14 * g3, cx3 + half * g3, y3 + self.L['stat'] + 8 + self.L['stat_cap'] + 22 * g3)
+                ly.dr.rounded_rectangle(r3, radius=10, outline=RED + (int(255 * a * k3),), width=3)
+                ly.dr.line((px, r0[3], px, r0[3] + 14, cx3, r3[1] - 14, cx3, r3[1]), fill=RED + (int(150 * a * k3),), width=2)
         self.cues(ly, f, [(10, t2 - 8, 'Silenced, ten percent at a time', 'CYAN = OUTPUT NEURONS STILL WORKING'),
                           (t2, t3 - 8, 'Inside, the brain carries on', None),
                           (t3, n, 'At the output, the message fades',
@@ -828,14 +850,39 @@ class Film:
         self.set_cam(s + f)
         return getattr(self, 'sc_' + name)(f, n, s + f, draw)
 
+    def join(self, old, new, u, how):
+        """One frame of a scene change: the old picture leaves as the new one arrives. Both fade on black, so they add."""
+        if how == 'mix':
+            return ImageChops.add(old, new)
+        e = ease(u)
+        d = (0.16 * self.W, 0.0) if how == 'left' else (0.0, 0.14 * self.H)
+        out = Image.new('RGB', (self.W, self.H), (0, 0, 0))
+        out.paste(old, (int(round(-e * d[0])), int(round(-e * d[1]))))
+        nw = Image.new('RGB', (self.W, self.H), (0, 0, 0))
+        nw.paste(new, (int(round((1 - e) * d[0])), int(round((1 - e) * d[1]))))
+        return ImageChops.add(out, nw)
+
     def frames(self, draw=True):
+        """Every film frame in order. The last XFADE frames of a scene are held back and joined to the start of the next."""
         self.envs = []
-        for name, n in SCENES:
+        held = []
+        for si, (name, n) in enumerate(SCENES):
+            keep = []
             for f in range(n):
                 self.env = (0.0, 0.0)
                 im = self.scene_frame(name, f, draw)
-                self.envs.append(self.env)
+                env = self.env
+                if f < len(held):
+                    old, oenv = held[f]
+                    if draw:
+                        im = self.join(old, im, (f + 0.5) / XFADE, ENTER.get(name, 'mix'))
+                    env = (env[0] + oenv[0], env[1] + oenv[1])
+                if si < len(SCENES) - 1 and f >= n - XFADE:
+                    keep.append((im, env))
+                    continue
+                self.envs.append(env)
                 yield im
+            held = keep
 
     def write_env(self):
         """Spike counts per film frame, without drawing anything (fast). Used by make_sound.py."""

@@ -3,110 +3,110 @@
 What happens when a brain keeps working, but can no longer reach its body?
 
 2
-00:00:09,267 --> 00:00:15,550
-In 2024, scientists finished mapping every neuron in the brain of a fruit fly.
+00:00:08,667 --> 00:00:16,604
+Our story begins in 2024, when scientists finished mapping every neuron in the brain of a fruit fly.
 
 3
-00:00:16,000 --> 00:00:21,908
+00:00:17,067 --> 00:00:22,975
 Almost 140,000 neurons, joined by 15 million connections.
 
 4
-00:00:24,100 --> 00:00:28,170
-That same year, a computer model brought the wiring to life.
+00:00:24,567 --> 00:00:28,707
+That same year, researchers turned that map into a working model.
 
 5
-00:00:28,633 --> 00:00:32,860
-Switch on its senses, and activity spreads through the whole brain.
+00:00:29,167 --> 00:00:33,552
+When its senses are switched on, activity spreads through the whole brain,
 
 6
-00:00:33,300 --> 00:00:36,096
-Every spark is one neuron firing.
+00:00:34,000 --> 00:00:37,711
+and every spark you see is a single neuron firing.
 
 7
-00:00:38,300 --> 00:00:42,266
-In 2026, we asked that model a new question.
+00:00:39,300 --> 00:00:43,741
+In 2026, we asked that model a question of our own.
 
 8
-00:00:42,700 --> 00:00:47,741
-Only a small group of neurons carries orders out of the brain, to the body.
+00:00:44,200 --> 00:00:49,884
+Of all those neurons, only a small group carries the brain's orders down to the body.
 
 9
-00:00:48,200 --> 00:00:52,029
-About 1,400 cells. 1% of the brain.
+00:00:50,333 --> 00:00:54,279
+About 1,400 cells, just 1% of the brain.
 
 10
-00:00:54,233 --> 00:00:59,271
+00:00:55,867 --> 00:01:00,904
 Motor neuron disease damages the nerve cells that control movement.
 
 11
-00:00:59,733 --> 00:01:05,595
-So that is the damage we simulated. Not the disease itself. Only its pattern.
+00:01:01,367 --> 00:01:07,235
+So that is the damage we gave our model. Not the disease itself, only its pattern.
 
 12
-00:01:07,767 --> 00:01:10,652
-We silenced them, 10% at a time.
+00:01:08,833 --> 00:01:12,223
+We silenced those cells, 10% at a time,
 
 13
-00:01:11,100 --> 00:01:15,369
-One brain stays healthy. In the other, the damage grows.
+00:01:12,667 --> 00:01:15,612
+while a second brain stayed healthy beside it.
 
 14
-00:01:15,967 --> 00:01:20,395
-Inside, the brain carries on. Its activity barely changes.
+00:01:17,033 --> 00:01:24,323
+At first, almost nothing happens. Inside, the brain carries on, and its activity barely changes.
 
 15
-00:01:21,467 --> 00:01:25,812
-But at the output, the message fades. Until nothing gets out.
+00:01:24,767 --> 00:01:30,137
+But listen at the output, and the message is fading, until nothing gets out at all.
 
 16
-00:01:29,767 --> 00:01:34,682
-Then we gave each brain a body. A physics model of a real fly.
+00:01:31,733 --> 00:01:36,668
+Then we gave each brain a body, a physics model of a real fly.
 
 17
-00:01:35,133 --> 00:01:41,585
-Both get the same senses. But as the damage grows, one fly slows, and drifts off course.
+00:01:37,133 --> 00:01:44,042
+Both receive the same senses. But as the damage grows, one fly slows, and drifts off course.
 
 18
-00:01:42,033 --> 00:01:49,299
-One caution. The link from brain to legs is a simple rule that we set. It is not measured biology.
+00:01:44,467 --> 00:01:50,037
+Here, the legs follow a simple rule that we set, based on the brain's activity.
 
 19
-00:01:49,867 --> 00:01:54,562
-And then it stops. Its brain is still firing. The legs never hear it.
+00:01:51,833 --> 00:01:56,862
+And then it stops. Its brain is still firing, but the legs never hear it.
 
 20
-00:01:56,567 --> 00:02:00,582
-A drop of sugar makes a healthy fly reach out to feed.
+00:01:57,933 --> 00:02:02,095
+And a drop of sugar makes a healthy fly reach out to feed.
 
 21
-00:02:01,167 --> 00:02:04,808
-Once its feeding neuron is silenced, nothing moves.
+00:02:02,533 --> 00:02:06,398
+But once its feeding neuron is silenced, nothing moves.
 
 22
-00:02:07,000 --> 00:02:10,099
-Was it only because neurons were removed?
+00:02:08,000 --> 00:02:11,509
+So was it simply because neurons were removed?
 
 23
-00:02:10,533 --> 00:02:14,254
-We silenced the same number at random. Nothing broke.
+00:02:11,967 --> 00:02:16,662
+To find out, we silenced the same number at random, and nothing broke.
 
 24
-00:02:14,733 --> 00:02:17,556
+00:02:17,100 --> 00:02:19,922
 What matters is where the damage falls.
 
 25
-00:02:20,133 --> 00:02:21,789
+00:02:21,933 --> 00:02:23,589
 The brain still knew.
 
 26
-00:02:22,233 --> 00:02:24,024
+00:02:24,033 --> 00:02:25,824
 The body never heard it.
 
 27
-00:02:26,233 --> 00:02:30,174
-The method, the code and the data are open to everyone.
+00:02:27,433 --> 00:02:32,013
+The method, the code and the data are open, for anyone to test.
 
 28
-00:02:32,567 --> 00:02:41,290
+00:02:33,800 --> 00:02:42,523
 This is a computer model built on insect wiring. It is not a clinical tool, and it makes no claims about human disease.
 

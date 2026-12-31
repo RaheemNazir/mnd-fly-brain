@@ -22,11 +22,11 @@ from scipy.io import wavfile
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src'))
-from narration_script import NARRATION, schedule  # noqa: E402
+from narration_script import NARRATION, schedule, starts  # noqa: E402
 
 SR = 44100
-WRITTEN = [('In twenty twenty-four', 'In 2024'), ('In twenty twenty-six', 'In 2026'), ('Almost one hundred and forty thousand', 'Almost 140,000'),
-           ('fifteen million', '15 million'), ('About fourteen hundred', 'About 1,400'), ('One percent', '1%'), ('ten percent', '10%')]
+WRITTEN = [('twenty twenty-four', '2024'), ('twenty twenty-six', '2026'), ('one hundred and forty thousand', '140,000'),
+           ('fifteen million', '15 million'), ('fourteen hundred', '1,400'), ('one percent', '1%'), ('ten percent', '10%')]
 db = lambda v: 10 ** (v / 20.0)
 rms = lambda x: float(np.sqrt((x ** 2).mean()) + 1e-12)
 
@@ -80,8 +80,11 @@ def main():
 
     # the narrator: every line at the same loudness, in the centre
     scenes, lines = schedule()
-    voice, caps, start = np.zeros(n), [], 0
+    st0, total = starts(scenes)
+    assert total == nF, f'film_env.npz has {nF} frames but the narration schedule has {total}: run make_mnd_film.py --env'
+    voice, caps = np.zeros(n), []
     for name, k in scenes:
+        start = st0[name]
         for (a, b, path), (text, _) in zip(lines[name], NARRATION[name]):
             sr, x = wavfile.read(path)
             x = x.astype(np.float64) / (32768.0 if x.dtype == np.int16 else 1.0)
@@ -94,8 +97,6 @@ def main():
             for spoken, shown in WRITTEN:                        # captions show figures, the voice reads words
                 text = text.replace(spoken, shown)
             caps.append(((start + a) / fps, (start + a) / fps + len(x) / SR, text))
-        start += k
-    assert start == nF, f'film_env.npz has {nF} frames but the narration schedule has {start}: run make_mnd_film.py --env'
     speaking = smooth(np.clip(smooth(np.abs(voice), 30) / 0.02, 0, 1), 250)      # 0..1 while the voice is heard
     duck = 1.0 - 0.45 * np.clip(speaking, 0, 1)                                    # background dips about 5 dB under the voice
 
@@ -116,11 +117,10 @@ def main():
     print('wrote', out / 'mnd_film_captions.srt', len(caps), 'lines')
     st_bg = bg
     # background loudness per scene, so the levels can be checked without listening
-    a = 0
-    for nme, k in zip(z['scenes'], z['lengths']):
+    for nme, k in scenes:
+        a = st0[nme]
         seg = st_bg[int(a / fps * SR):int((a + k) / fps * SR)]
         print(f'  {nme:8s} {20 * np.log10(np.sqrt((seg ** 2).mean()) + 1e-9):6.1f} dBFS')
-        a += k
 
     import imageio_ffmpeg
     ff = imageio_ffmpeg.get_ffmpeg_exe()

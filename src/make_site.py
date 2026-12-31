@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / 'site'
 FPS = 30
 sys.path.insert(0, str(ROOT / 'src'))
-from narration_script import schedule  # noqa: E402
+from narration_script import schedule, starts  # noqa: E402
 
 SCENES, _ = schedule()                 # the same scene lengths as the film
 HERO = (260, 30, 1400, 790)            # the brain without the words under it
@@ -27,12 +27,7 @@ PAIR_R = (980, 190, 900, 500)
 
 
 def start(name):
-    s = 0
-    for n, k in SCENES:
-        if n == name:
-            return s
-        s += k
-    raise KeyError(name)
+    return starts(SCENES)[0][name]
 
 
 def data():

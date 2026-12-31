@@ -33,8 +33,8 @@ stayed at 100% and activity at 97%. Where the damage falls matters, not how much
 
 | You want | Open |
 |---|---|
-| The film (2 min 45 s, narrated) | `results/video/mnd_film_16x9.mp4` or `mnd_film_4x5.mp4` |
-| The interactive write-up | run `python site/serve.py` and open http://127.0.0.1:8765 |
+| The film (2 min 46 s, narrated) | `results/video/mnd_film_16x9.mp4` or `mnd_film_4x5.mp4` |
+| The interactive write-up | https://raheemnazir.github.io/mnd-fly-brain/ (or run `python site/serve.py` and open http://127.0.0.1:8765) |
 | The numbers | `results/data/` (start with `decoding_accuracy_variants.csv`, `body_walk_summary.csv`) |
 | The longer report, including three other damage patterns | `results/summary.pdf` |
 | The rule that links brain to body | `src/drive_rule.py` |
@@ -56,9 +56,9 @@ stayed at 100% and activity at 97%. Where the damage falls matters, not how much
 - It is a fly, not a person. Nothing here describes a human disease.
 - The brain model is simple: identical settings for every neuron, no learning, no background
   activity, no chemical modulation, no repair.
-- The wiring map stops at the neck. The link from brain to legs is a rule set for this project
-  (`src/drive_rule.py`): each side's legs step as strongly as the signal still leaving the brain
-  on that side, compared with the healthy brain. It is an illustration, not measured biology.
+- The wiring map stops at the neck. The link from brain to legs is a simple rule set for this
+  project, based on the brain's activity (`src/drive_rule.py`, explained in detail below). It shows
+  what the lost signal could mean for a body. It is not a measurement of leg-control biology.
 - Nothing flows back from the body to the brain.
 - The film and the body clips show one random damage order. The tables average five.
 - This map version contains one MN9 feeding motor neuron, so the sugar test is all or nothing
@@ -67,6 +67,55 @@ stayed at 100% and activity at 97%. Where the damage falls matters, not how much
   counts. Both were checked by their levels and timings, not by ear, when they were made.
 - The name: the project silences the kind of cells that motor neuron disease damages. It does not
   model the disease, how it starts, or how it progresses.
+
+## How the brain drives the body: the rule in detail
+
+The short version: each side's legs step as strongly as the signal that still leaves the brain on that
+side. This section is for readers who want the detail behind that sentence.
+
+**1. What is counted in the brain** (`src/make_body_drive.py`)
+
+- All senses are switched on. For each damage level the brain model runs for 1.2 simulated seconds.
+- The spikes of the descending neurons are counted, left side and right side separately, in 20 ms
+  frames. Descending neurons are the cells whose axons run down the neck towards the leg circuits.
+- A healthy brain runs alongside with the same senses, as the reference.
+- For feeding, the spikes of the feeding motor neuron MN9 are counted in the same way.
+
+**2. The rule** (`src/drive_rule.py`, about ten lines)
+
+```
+walking strength of one side (0 to 1)
+    = spikes still leaving the brain through that side's descending neurons
+      / the same count in the healthy brain,      averaged over 100 ms
+
+mouthpart extension (0 to 1)
+    = firing of the feeding motor neuron MN9
+      / its firing in the healthy brain,          averaged over 100 ms
+```
+
+**3. What the body does with those numbers** (`src/fly_body.py`)
+
+- The body is NeuroMechFly in MuJoCo physics, with the walking controller that ships with flygym,
+  used unchanged.
+- Six oscillators, one per leg, keep a fixed rhythm of 12 steps per second in a tripod pattern.
+  Each leg replays a step recorded from a real fly.
+- The walking strength sets the size of that step, never its rhythm. Strength 1 gives full-size
+  steps, 0.5 gives half-size steps, and 0 leaves the fly standing still.
+- Left and right are set separately. When one side gets a weaker signal, its steps are smaller and
+  the fly curves towards that side. This is why the damaged fly drifts off course before it stops.
+
+Measured walking speed for equal strength on both sides:
+
+| Strength | 0 | 0.1 | 0.25 | 0.4 | 0.5 | 0.75 | 1.0 |
+|---|---|---|---|---|---|---|---|
+| Speed (mm/s) | 0.0 | 0.7 | 3.2 | 5.6 | 7.2 | 11.1 | 14.4 |
+
+**4. Why a rule is needed at all**
+
+The wiring map covers the brain and stops at the neck. The leg circuits below it are not in the
+model, so something has to stand in for them. We chose the simplest link we could defend: more
+signal out, bigger steps. The rule is ours, and a different rule would give a different walk. It
+is one small file, so change it and watch what the fly does.
 
 ## How to run it again
 
